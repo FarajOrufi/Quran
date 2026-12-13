@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "date": "2026-12-11",
+  "dataset": "prophets-ui-quran-only.v1.json",
+  "dataset_sha256": "cf0b7125640eb73bed4de60946c4ebc306144430c80a82e0b26d238d9a29865a",
+  "builder_sha256": "299b89565c4e20116f0dc615918ec46256f7c08e4ee7e9e4d2c706f4f27defd8",
+  "cards": 25,
+  "events": 38,
+  "unique_full_verse_quotations": 141,
+  "source_verse_fields_compared": 6236,
+  "source_md_xml_differences": 0,
+  "quotation_differences": 0,
+  "invalid_evidence_references": 0,
+  "invalid_event_or_person_links": 0,
+  "source_hashes": {
+    "data/quran-hafs-uthmani.xml": "c5052534d63d3856ce25413ff464d0b609f90169a202a1615aa8707efec81244",
+    "data/quran-hafs-uthmani.md": "f3c4b30bdc8a96aaf06e10b3a3906874551c04965d5e8a3cb7fa2bba472c0422"
+  },
+  "previous_study_hashes_unchanged": {
+    "reports\\prophets-lineage-quran-only\\PROPHETS-LINEAGE-QURAN-ONLY-AR.md": "410678cf9aa2782aee3d249178ffb47bd3f2eafe81f7f27963d9ed2ddbb50169",
+    "reports\\prophets-lineage-quran-only\\relations.json": "d721ef0aec07ab9b6643da729d105dce2f45c5d3198bd6728a390e1274fd82d1",
+    "reports\\prophets-lineage-quran-only\\evidence.json": "266415e1e085d85d6f468789812d2cbe45d2bd4650281223f1149877743d9dc8",
+    "reports\\prophets-lineage-quran-only\\name-index.json": "8271848c7e30f64cefa9addf2c270cfb46d35e5ee196149277ae9723e3ba2b89",
+    "reports\\prophets-lineage-quran-only\\validation.json": "f826bfdb02b0267ab3fb622834b99e15d4c74981cba3d8fb35fe7d3081d5f552",
+    "reports\\prophets-lineage-quran-only\\report-template.md": "b97ac94400005b0727ae02030f5bfb1337cbe2ac6106718d481b6c971678b3f7",
+    "reports\\prophets-lineage-quran-only\\build_report.py": "9984ef03481badca55589eda08427a47e4362e1ccb56ed4752af3a09eb0977ff",
+    "reports\\prophets-lineage-quran-only\\README.md": "4d1a4c60a897b6fd7578824a3f5d47a10911c297a9ee108e7e102a78f77402d2"
+  },
+  "earlier_study_files_modified": false,
+  "sources_or_data_modified": false,
+  "project_verification_exit_code": 0,
+  "sulayman_primary_symbol": "hoopoe",
+  "empty_miracle_lists": [
+    "adam",
+    "idris",
+    "nuh",
+    "hud",
+    "lut",
+    "ismail",
+    "ishaq",
+    "shuayb",
+    "dhul_kifl",
+    "harun",
+    "ilyas",
+    "alyasa",
+    "yunus",
+    "yahya"
+  ],
+  "null_primary_symbols": [
+    "idris",
+    "hud",
+    "lut",
+    "ishaq",
+    "dhul_kifl",
+    "ilyas",
+    "alyasa"
+  ],
+  "scope_ar": "مطابقة تقنية وإحالات وبنية بيانات؛ لا شهادة علمية مستقلة على جميع الأوصاف أو التصنيفات التحريرية."
+}

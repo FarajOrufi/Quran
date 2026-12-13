@@ -1,0 +1,4080 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "prophets-ui-quran-only-v1",
+  "date": "2026-12-11",
+  "language": "ar",
+  "direction": "rtl",
+  "title_ar": "آيات ودلالات مختارة مرتبطة بالأنبياء المذكورين في القرآن",
+  "scope_ar": "مادة منتقاة للعرض من القرآن وحده؛ ليست حصرًا لجميع المعجزات أو كل الآيات المرتبطة بكل اسم. لا حديث أو تفسير أو تاريخ خارجي.",
+  "coverage_ar": "25 بطاقة رئيسية وفق ضوابط الدراسة، مع اسم أحمد في حقل إضافي؛ عدد البطاقات تنظيمي وليس حصرًا قرآنيًا عدديًا أو عدد أشخاص مستقلين مصرحًا به في آية.",
+  "source_hashes": {
+    "data/quran-hafs-uthmani.xml": "c5052534d63d3856ce25413ff464d0b609f90169a202a1615aa8707efec81244",
+    "data/quran-hafs-uthmani.md": "f3c4b30bdc8a96aaf06e10b3a3906874551c04965d5e8a3cb7fa2bba472c0422"
+  },
+  "editorial_order": {
+    "kind": "editorial_narrative",
+    "label_ar": "ترتيب عرض تحريري من آدم إلى محمد ﷺ",
+    "is_genealogy": false,
+    "is_verified_chronology": false,
+    "dates": null,
+    "note_ar": "مواضع البطاقات تسهل السرد، ولا تثبت تعاقب كل نبيين أو تزامنهما. لا تستخدم أرقام العرض كتواريخ أو أجيال نسب.",
+    "ids": [
+      "adam",
+      "idris",
+      "nuh",
+      "hud",
+      "salih",
+      "ibrahim",
+      "lut",
+      "ismail",
+      "ishaq",
+      "yaqub",
+      "yusuf",
+      "shuayb",
+      "ayyub",
+      "dhul_kifl",
+      "musa",
+      "harun",
+      "dawud",
+      "sulayman",
+      "ilyas",
+      "alyasa",
+      "yunus",
+      "zakariya",
+      "yahya",
+      "isa",
+      "muhammad"
+    ]
+  },
+  "categories": {
+    "miracle_sign": {
+      "label_ar": "آية / حدث خارق",
+      "explanation_ar": "تصنيف تحريري لآية خاصة أو حدث خارق يصفه النص؛ لا يعني أن لفظ معجزة ورد في كل دليل أو أن النبي أحدثه مستقلاً."
+    },
+    "divine_rescue": {
+      "label_ar": "نجاة بأمر الله",
+      "explanation_ar": "إنجاء يذكره القرآن في القصة؛ لا يسوى تلقائيًا بمعجزة حسية أداها النبي."
+    },
+    "blessing": {
+      "label_ar": "نعمة أو إيتاء أو بشارة",
+      "explanation_ar": "تعليم أو إيتاء أو رفع أو بشارة؛ لا يعرض كل عنصر منها كمعجزة منفصلة."
+    },
+    "event": {
+      "label_ar": "حدث في القصة",
+      "explanation_ar": "عمل أو حدث مذكور؛ لا يدعى أنه خارق بمجرد ارتباطه بنبي."
+    },
+    "teaching": {
+      "label_ar": "من دعوته",
+      "explanation_ar": "مضمون الدعوة أو التعليم، وليس معجزة حسية."
+    }
+  },
+  "cards": [
+    {
+      "id": "adam",
+      "name_ar": "آدم",
+      "honorific_ar": "عليه السلام",
+      "display_order": 1,
+      "brief_ar": "علّم الله آدم الأسماء، ويذكر القرآن اصطفاءه واجتباءه.",
+      "brief_refs": [
+        "2:31",
+        "3:33",
+        "20:122"
+      ],
+      "prophetic_status": {
+        "key": "election_and_guidance",
+        "refs": [
+          "3:33",
+          "20:122"
+        ],
+        "requires_visible_qualification": true,
+        "qualification_ar": "لا ترد في آياته عبارة فردية تصفه بلفظ نبي؛ يحفظ هذا الفرق في نوع الدليل."
+      },
+      "highlight_ids": [
+        "adam-names"
+      ],
+      "miracle_ids": [],
+      "primary_highlight_id": "adam-names",
+      "symbol_hint": {
+        "key": "learning_marks",
+        "label_ar": "علامات تعليم مجردة",
+        "basis_refs": [
+          "2:31"
+        ],
+        "suggested_form": "abstract_marks",
+        "editorial_note_ar": "رمز تحريري للتعليم؛ ليس كتابًا ماديًا منصوصًا عليه ولا شكلًا محفوظًا للأسماء.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "adam-names",
+        "event_category": "blessing",
+        "category_label_ar": "نعمة أو إيتاء أو بشارة",
+        "requires_category_label": true
+      },
+      "limits_ar": [
+        "لا ترد في آياته عبارة فردية تصفه بلفظ نبي؛ يحفظ هذا الفرق في نوع الدليل."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p01",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "idris",
+      "name_ar": "إدريس",
+      "honorific_ar": "عليه السلام",
+      "display_order": 2,
+      "brief_ar": "وُصف إدريس بالصديقية والنبوة، وذكر القرآن رفعه مكانًا عليًا.",
+      "brief_refs": [
+        "19:56",
+        "19:57"
+      ],
+      "prophetic_status": {
+        "key": "explicit_prophet",
+        "refs": [
+          "19:56"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "idris-raised"
+      ],
+      "miracle_ids": [],
+      "primary_highlight_id": null,
+      "symbol_hint": null,
+      "limits_ar": [
+        "لم تدرج لهذا الاسم معجزة حسية خاصة أو رمزها في هذا الإصدار."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p02",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "nuh",
+      "name_ar": "نوح",
+      "honorific_ar": "عليه السلام",
+      "display_order": 3,
+      "brief_ar": "رسول دعا قومه، وأمره الله بصنع السفينة ونجاه ومن آمن معه.",
+      "brief_refs": [
+        "7:59",
+        "11:37",
+        "11:40",
+        "11:48"
+      ],
+      "prophetic_status": {
+        "key": "explicit_messenger",
+        "refs": [
+          "7:59"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "nuh-ark"
+      ],
+      "miracle_ids": [],
+      "primary_highlight_id": "nuh-ark",
+      "symbol_hint": {
+        "key": "ship",
+        "label_ar": "سفينة",
+        "basis_refs": [
+          "11:37",
+          "54:13"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "أيقونة سفينة عامة تشير إلى القصة، دون ادعاء هيئة أثرية مطابقة.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "nuh-ark",
+        "event_category": "divine_rescue",
+        "category_label_ar": "نجاة بأمر الله",
+        "requires_category_label": true
+      },
+      "limits_ar": [],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p03",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "hud",
+      "name_ar": "هود",
+      "honorific_ar": "عليه السلام",
+      "display_order": 4,
+      "brief_ar": "أُرسل هود إلى عاد، ودعا قومه لعبادة الله، ونجاه الله والذين آمنوا معه.",
+      "brief_refs": [
+        "7:65",
+        "11:58"
+      ],
+      "prophetic_status": {
+        "key": "explicit_messenger_in_connected_passage",
+        "refs": [
+          "26:124",
+          "26:125"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "hud-rescue"
+      ],
+      "miracle_ids": [],
+      "primary_highlight_id": null,
+      "symbol_hint": null,
+      "limits_ar": [
+        "لا معجزة حسية خاصة أو رمز معجزة مثبت في المادة المختارة."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p04",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "salih",
+      "name_ar": "صالح",
+      "honorific_ar": "عليه السلام",
+      "display_order": 5,
+      "brief_ar": "أُرسل صالح إلى ثمود، وذكر القرآن الناقة آية لقومه.",
+      "brief_refs": [
+        "7:73"
+      ],
+      "prophetic_status": {
+        "key": "explicit_messenger_in_connected_passage",
+        "refs": [
+          "26:142",
+          "26:143"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "salih-camel"
+      ],
+      "miracle_ids": [
+        "salih-camel"
+      ],
+      "primary_highlight_id": "salih-camel",
+      "symbol_hint": {
+        "key": "camel_water",
+        "label_ar": "الناقة وشرب الماء",
+        "basis_refs": [
+          "7:73",
+          "26:155"
+        ],
+        "suggested_form": "abstract_object_marks",
+        "editorial_note_ar": "يمكن تمثيل الصلة بأثر خف وقطرة ماء دون إعادة تمثيل الواقعة.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "salih-camel",
+        "event_category": "miracle_sign",
+        "category_label_ar": "آية / حدث خارق",
+        "requires_category_label": true
+      },
+      "limits_ar": [],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p05",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "ibrahim",
+      "name_ar": "إبراهيم",
+      "honorific_ar": "عليه السلام",
+      "display_order": 6,
+      "brief_ar": "نبي، يذكر القرآن جعل النار بردًا وسلامًا عليه، وسؤاله ربه أن يريه كيف يحيي الموتى.",
+      "brief_refs": [
+        "19:41",
+        "21:69",
+        "2:260"
+      ],
+      "prophetic_status": {
+        "key": "explicit_prophet",
+        "refs": [
+          "19:41"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "ibrahim-fire",
+        "ibrahim-birds",
+        "ismail-foundations",
+        "ishaq-announced"
+      ],
+      "miracle_ids": [
+        "ibrahim-fire",
+        "ibrahim-birds"
+      ],
+      "primary_highlight_id": "ibrahim-fire",
+      "symbol_hint": {
+        "key": "flame",
+        "label_ar": "نار",
+        "basis_refs": [
+          "21:68",
+          "21:69"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "لهب رمزي منفرد، وعنوانه يبين النجاة بأمر الله.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "ibrahim-fire",
+        "event_category": "miracle_sign",
+        "category_label_ar": "آية / حدث خارق",
+        "requires_category_label": true
+      },
+      "limits_ar": [],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p06",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "lut",
+      "name_ar": "لوط",
+      "honorific_ar": "عليه السلام",
+      "display_order": 7,
+      "brief_ar": "رسول يخبر القرآن بإنجائه وأهله، مع استثناء امرأته في القصة.",
+      "brief_refs": [
+        "37:133",
+        "29:33"
+      ],
+      "prophetic_status": {
+        "key": "explicit_messenger",
+        "refs": [
+          "37:133"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "lut-rescue"
+      ],
+      "miracle_ids": [],
+      "primary_highlight_id": null,
+      "symbol_hint": null,
+      "limits_ar": [
+        "لا يثبت هذا الإصدار رمز معجزة حسية يؤديها لوط."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p07",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "ismail",
+      "name_ar": "إسماعيل",
+      "honorific_ar": "عليه السلام",
+      "display_order": 8,
+      "brief_ar": "رسول نبي صادق الوعد، شارك إبراهيم في رفع قواعد البيت، وكان يأمر أهله بالصلاة والزكاة.",
+      "brief_refs": [
+        "19:54",
+        "19:55",
+        "2:127"
+      ],
+      "prophetic_status": {
+        "key": "explicit_messenger_and_prophet",
+        "refs": [
+          "19:54"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "ismail-foundations"
+      ],
+      "miracle_ids": [],
+      "primary_highlight_id": "ismail-foundations",
+      "symbol_hint": {
+        "key": "foundation",
+        "label_ar": "قواعد بناء",
+        "basis_refs": [
+          "2:127"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "خطوط قواعد بناء مجردة تشير إلى العمل المشترك.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "ismail-foundations",
+        "event_category": "event",
+        "category_label_ar": "حدث في القصة",
+        "requires_category_label": true
+      },
+      "limits_ar": [
+        "رفع القواعد حدث وعمل؛ لا يصنف هنا معجزة.",
+        "لا يعين الغلام في قصة الذبح باسمه في تلك الآيات؛ فلا يختار منها رمز ذبح خاص بإسماعيل."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p08",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "ishaq",
+      "name_ar": "إسحاق",
+      "honorific_ar": "عليه السلام",
+      "display_order": 9,
+      "brief_ar": "نبي بُشرت به أسرة إبراهيم، وجاء ذكر يعقوب من ورائه في البشارة.",
+      "brief_refs": [
+        "37:112",
+        "11:69",
+        "11:71",
+        "11:72"
+      ],
+      "prophetic_status": {
+        "key": "explicit_prophet",
+        "refs": [
+          "37:112"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "ishaq-announced"
+      ],
+      "miracle_ids": [],
+      "primary_highlight_id": null,
+      "symbol_hint": null,
+      "limits_ar": [
+        "البشارة بمولده ليست معجزة أداها إسحاق."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p09",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "yaqub",
+      "name_ar": "يعقوب",
+      "honorific_ar": "عليه السلام",
+      "display_order": 10,
+      "brief_ar": "نبي يذكره يوسف من آبائه، وتعرض سورة يوسف حزن الأب على يوسف ثم ارتداد بصره في سياق القميص.",
+      "brief_refs": [
+        "19:49",
+        "12:38",
+        "12:68",
+        "12:84",
+        "12:93",
+        "12:96"
+      ],
+      "prophetic_status": {
+        "key": "explicit_prophet_in_connected_passage",
+        "refs": [
+          "19:49"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "yusuf-shirt-sight"
+      ],
+      "miracle_ids": [
+        "yusuf-shirt-sight"
+      ],
+      "primary_highlight_id": "yusuf-shirt-sight",
+      "symbol_hint": {
+        "key": "shirt",
+        "label_ar": "قميص",
+        "basis_refs": [
+          "12:93",
+          "12:96"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "أيقونة قميص دون شخص يرتديه؛ لا تدعي لونًا أو شكلًا تاريخيًا محددًا.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "yusuf-shirt-sight",
+        "event_category": "miracle_sign",
+        "category_label_ar": "آية / حدث خارق",
+        "requires_category_label": true
+      },
+      "limits_ar": [
+        "القميص واقعة مشتركة في قصتي يوسف وأبيه؛ لا يتكرر كحدثين مستقلين."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p10",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "yusuf",
+      "name_ar": "يوسف",
+      "honorific_ar": "عليه السلام",
+      "display_order": 11,
+      "brief_ar": "نبي يذكر القرآن قصته مع أبيه وإخوته، وتعليمه من تأويل الأحاديث.",
+      "brief_refs": [
+        "6:84",
+        "6:89",
+        "12:6",
+        "12:7"
+      ],
+      "prophetic_status": {
+        "key": "collective_prophetic_context",
+        "refs": [
+          "6:84",
+          "6:89"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "yusuf-shirt-sight",
+        "yusuf-interpretation"
+      ],
+      "miracle_ids": [
+        "yusuf-shirt-sight"
+      ],
+      "primary_highlight_id": "yusuf-shirt-sight",
+      "symbol_hint": {
+        "key": "shirt",
+        "label_ar": "قميص",
+        "basis_refs": [
+          "12:93",
+          "12:96"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "أيقونة قميص دون شخص يرتديه؛ لا تدعي لونًا أو شكلًا تاريخيًا محددًا.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "yusuf-shirt-sight",
+        "event_category": "miracle_sign",
+        "category_label_ar": "آية / حدث خارق",
+        "requires_category_label": true
+      },
+      "limits_ar": [],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p11",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "shuayb",
+      "name_ar": "شعيب",
+      "honorific_ar": "عليه السلام",
+      "display_order": 12,
+      "brief_ar": "رسول دعا قومه إلى عبادة الله والوفاء بالكيل والميزان.",
+      "brief_refs": [
+        "26:177",
+        "26:178",
+        "7:85"
+      ],
+      "prophetic_status": {
+        "key": "explicit_messenger_in_connected_passage",
+        "refs": [
+          "26:177",
+          "26:178"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "shuayb-measures"
+      ],
+      "miracle_ids": [],
+      "primary_highlight_id": "shuayb-measures",
+      "symbol_hint": {
+        "key": "scales",
+        "label_ar": "ميزان",
+        "basis_refs": [
+          "7:85"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "ميزان مجرد يرافق تصنيف «من دعوته»، ولا يعرض تحت تسمية معجزة.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "shuayb-measures",
+        "event_category": "teaching",
+        "category_label_ar": "من دعوته",
+        "requires_category_label": true
+      },
+      "limits_ar": [
+        "الميزان رمز لمضمون دعوته، لا لمعجزة حسية."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p12",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "ayyub",
+      "name_ar": "أيوب",
+      "honorific_ar": "عليه السلام",
+      "display_order": 13,
+      "brief_ar": "نبي ذكر القرآن دعاءه عند الضر واستجابة الله وكشف ضره.",
+      "brief_refs": [
+        "6:84",
+        "6:89",
+        "21:83",
+        "21:84"
+      ],
+      "prophetic_status": {
+        "key": "collective_prophetic_context",
+        "refs": [
+          "6:84",
+          "6:89"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "ayyub-relief"
+      ],
+      "miracle_ids": [
+        "ayyub-relief"
+      ],
+      "primary_highlight_id": "ayyub-relief",
+      "symbol_hint": {
+        "key": "water_ripples",
+        "label_ar": "ماء ومغتسل",
+        "basis_refs": [
+          "38:42"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "قطرة وحلقات ماء مجردة، دون جسد أو مشهد مرض.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "ayyub-relief",
+        "event_category": "miracle_sign",
+        "category_label_ar": "آية / حدث خارق",
+        "requires_category_label": true
+      },
+      "limits_ar": [],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p13",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "dhul_kifl",
+      "name_ar": "ذو الكفل",
+      "honorific_ar": "عليه السلام",
+      "display_order": 14,
+      "brief_ar": "ذكره القرآن مع الصابرين والصالحين والأخيار.",
+      "brief_refs": [
+        "21:85",
+        "21:86",
+        "38:48"
+      ],
+      "prophetic_status": {
+        "key": "virtue_context_without_individual_prophetic_label",
+        "refs": [
+          "21:85",
+          "21:86",
+          "38:48"
+        ],
+        "requires_visible_qualification": true,
+        "qualification_ar": "لا يصرح موضعا تسميته عليه منفردًا بلفظ نبي أو رسول."
+      },
+      "highlight_ids": [],
+      "miracle_ids": [],
+      "primary_highlight_id": null,
+      "symbol_hint": null,
+      "limits_ar": [
+        "لا يصرح موضعا تسميته عليه منفردًا بلفظ نبي أو رسول.",
+        "لا توجد قصة معجزة خاصة مدرجة له؛ تبقى الحقول الخاصة بها خالية."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p14",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "musa",
+      "name_ar": "موسى",
+      "honorific_ar": "عليه السلام",
+      "display_order": 15,
+      "brief_ar": "رسول نبي، أيده الله بالآيات، ومنها العصا وانفلاق البحر.",
+      "brief_refs": [
+        "19:51",
+        "20:17",
+        "20:20",
+        "20:23",
+        "26:63"
+      ],
+      "prophetic_status": {
+        "key": "explicit_messenger_and_prophet",
+        "refs": [
+          "19:51"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "musa-staff",
+        "musa-hand",
+        "musa-sea",
+        "musa-water",
+        "musa-harun-furqan"
+      ],
+      "miracle_ids": [
+        "musa-staff",
+        "musa-hand",
+        "musa-sea",
+        "musa-water"
+      ],
+      "primary_highlight_id": "musa-staff",
+      "symbol_hint": {
+        "key": "staff",
+        "label_ar": "عصا",
+        "basis_refs": [
+          "20:18",
+          "20:20"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "عصا منفردة دون يد أو هيئة بشرية.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "musa-staff",
+        "event_category": "miracle_sign",
+        "category_label_ar": "آية / حدث خارق",
+        "requires_category_label": true
+      },
+      "limits_ar": [],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p15",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "harun",
+      "name_ar": "هارون",
+      "honorific_ar": "عليه السلام",
+      "display_order": 16,
+      "brief_ar": "نبي وأخو موسى؛ وذكر القرآن إيتاءهما الفرقان والضياء والذكر.",
+      "brief_refs": [
+        "19:53",
+        "20:30",
+        "21:48"
+      ],
+      "prophetic_status": {
+        "key": "explicit_prophet",
+        "refs": [
+          "19:53"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "musa-harun-furqan"
+      ],
+      "miracle_ids": [],
+      "primary_highlight_id": "musa-harun-furqan",
+      "symbol_hint": {
+        "key": "open_book",
+        "label_ar": "كتاب مفتوح",
+        "basis_refs": [
+          "21:48"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "رمز تحريري للفرقان والذكر؛ دون كتابة مولدة توهم أنها نص منزل.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "musa-harun-furqan",
+        "event_category": "blessing",
+        "category_label_ar": "نعمة أو إيتاء أو بشارة",
+        "requires_category_label": true
+      },
+      "limits_ar": [
+        "لا تنسب آيات العصا واليد إلى هارون كأفعال فردية له.",
+        "رمز الكتاب هنا لنعمة مشتركة، لا لمعجزة حسية مستقلة."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p16",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "dawud",
+      "name_ar": "داود",
+      "honorific_ar": "عليه السلام",
+      "display_order": 17,
+      "brief_ar": "نبي آتاه الله زبورًا، وألان له الحديد وسخر معه الجبال والطير.",
+      "brief_refs": [
+        "6:84",
+        "6:89",
+        "4:163",
+        "34:10",
+        "21:79"
+      ],
+      "prophetic_status": {
+        "key": "collective_prophetic_context",
+        "refs": [
+          "6:84",
+          "6:89"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "dawud-iron",
+        "dawud-glorification"
+      ],
+      "miracle_ids": [
+        "dawud-iron",
+        "dawud-glorification"
+      ],
+      "primary_highlight_id": "dawud-iron",
+      "symbol_hint": {
+        "key": "bent_metal",
+        "label_ar": "شريط حديد منحني",
+        "basis_refs": [
+          "34:10"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "قطعة معدن مجردة تشير إلى الإلانة، وليست وصفًا تقنيًا لكيفيتها.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "dawud-iron",
+        "event_category": "miracle_sign",
+        "category_label_ar": "آية / حدث خارق",
+        "requires_category_label": true
+      },
+      "limits_ar": [],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p17",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "sulayman",
+      "name_ar": "سليمان",
+      "honorific_ar": "عليه السلام",
+      "display_order": 18,
+      "brief_ar": "نبي آتاه الله فهمًا وعلمًا، وسخر له الريح، وذكر تعليمه منطق الطير وقصته مع الهدهد والنملة.",
+      "brief_refs": [
+        "4:163",
+        "21:79",
+        "21:81",
+        "27:16",
+        "27:18",
+        "27:19",
+        "27:20",
+        "27:22"
+      ],
+      "prophetic_status": {
+        "key": "collective_prophetic_context",
+        "refs": [
+          "6:84",
+          "6:89"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "sulayman-hoopoe",
+        "sulayman-ant",
+        "sulayman-wind",
+        "sulayman-jinn",
+        "sulayman-throne"
+      ],
+      "miracle_ids": [
+        "sulayman-wind",
+        "sulayman-throne"
+      ],
+      "primary_highlight_id": "sulayman-hoopoe",
+      "symbol_hint": {
+        "key": "hoopoe",
+        "label_ar": "الهدهد",
+        "basis_refs": [
+          "27:16",
+          "27:20",
+          "27:22",
+          "27:28"
+        ],
+        "suggested_form": "symbolic_bird_outline",
+        "editorial_note_ar": "الرمز الرئيسي لسليمان باختيار المستخدم بين الهدهد والنملة: أيقونة خطية مبسطة للهدهد، دون تمثيل النبي.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "sulayman-hoopoe",
+        "event_category": "blessing",
+        "category_label_ar": "نعمة أو إيتاء أو بشارة",
+        "requires_category_label": true
+      },
+      "limits_ar": [
+        "الهدهد هو الرمز الرئيسي المختار بعد توجيه المستخدم، والنملة واقعة إضافية موثقة.",
+        "لا تعمم صلة الطير والنملة إلى معرفة لغات جميع الحيوانات."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p18",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "ilyas",
+      "name_ar": "إلياس",
+      "honorific_ar": "عليه السلام",
+      "display_order": 19,
+      "brief_ar": "رسول دعا قومه إلى التقوى وعبادة الله وترك دعاء بعل.",
+      "brief_refs": [
+        "37:123",
+        "37:124",
+        "37:125",
+        "37:126"
+      ],
+      "prophetic_status": {
+        "key": "explicit_messenger",
+        "refs": [
+          "37:123"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "ilyas-call"
+      ],
+      "miracle_ids": [],
+      "primary_highlight_id": null,
+      "symbol_hint": null,
+      "limits_ar": [
+        "لا تتضمن المادة المختارة قصة معجزة حسية خاصة له."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p19",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "alyasa",
+      "name_ar": "اليسع",
+      "honorific_ar": "عليه السلام",
+      "display_order": 20,
+      "brief_ar": "ورد في سياق الأسماء التي أُوتيت النبوة، ووصف مع المذكورين بأنه من الأخيار.",
+      "brief_refs": [
+        "6:86",
+        "6:89",
+        "38:48"
+      ],
+      "prophetic_status": {
+        "key": "collective_prophetic_context",
+        "refs": [
+          "6:86",
+          "6:89"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [],
+      "miracle_ids": [],
+      "primary_highlight_id": null,
+      "symbol_hint": null,
+      "limits_ar": [
+        "لا توجد قصة معجزة خاصة مدرجة له؛ تبقى حقولها خالية."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p20",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "yunus",
+      "name_ar": "يونس",
+      "honorific_ar": "عليه السلام",
+      "display_order": 21,
+      "brief_ar": "رسول ذكر القرآن التقام الحوت له ثم نبذه بالعراء وإنبات شجرة من يقطين عليه.",
+      "brief_refs": [
+        "37:139",
+        "37:142",
+        "37:145",
+        "37:146"
+      ],
+      "prophetic_status": {
+        "key": "explicit_messenger",
+        "refs": [
+          "37:139"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "yunus-rescue",
+        "yunus-gourd"
+      ],
+      "miracle_ids": [],
+      "primary_highlight_id": "yunus-rescue",
+      "symbol_hint": {
+        "key": "sea_waves",
+        "label_ar": "أمواج البحر",
+        "basis_refs": [
+          "37:140",
+          "37:142"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "رمز للمشهد البحري؛ لا يحدد نوع الحوت أو هيئته.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "yunus-rescue",
+        "event_category": "divine_rescue",
+        "category_label_ar": "نجاة بأمر الله",
+        "requires_category_label": true
+      },
+      "limits_ar": [
+        "رمز الموج يشير إلى القصة والنجاة، ولا يحدد نوع الحوت."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p21",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "zakariya",
+      "name_ar": "زكريا",
+      "honorific_ar": "عليه السلام",
+      "display_order": 22,
+      "brief_ar": "دعا بذرية طيبة فبُشر بيحيى، وجعل الله له آية في سياق البشارة.",
+      "brief_refs": [
+        "3:38",
+        "3:39",
+        "3:40",
+        "3:41",
+        "19:7"
+      ],
+      "prophetic_status": {
+        "key": "collective_prophetic_context",
+        "refs": [
+          "6:85",
+          "6:89"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "zakariya-yahya-birth",
+        "zakariya-sign"
+      ],
+      "miracle_ids": [
+        "zakariya-sign"
+      ],
+      "primary_highlight_id": "zakariya-sign",
+      "symbol_hint": {
+        "key": "three_marks",
+        "label_ar": "ثلاث علامات زمنية",
+        "basis_refs": [
+          "3:41",
+          "19:10"
+        ],
+        "suggested_form": "abstract_marks",
+        "editorial_note_ar": "ثلاث شرطات مجردة مع عنوان يفسرها؛ ليست تقويمًا تاريخيًا أو تاريخ ميلاد.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "zakariya-sign",
+        "event_category": "miracle_sign",
+        "category_label_ar": "آية / حدث خارق",
+        "requires_category_label": true
+      },
+      "limits_ar": [],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p22",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "yahya",
+      "name_ar": "يحيى",
+      "honorific_ar": "عليه السلام",
+      "display_order": 23,
+      "brief_ar": "نبي بُشر به زكريا، وآتاه الله الحكم صبيًا.",
+      "brief_refs": [
+        "3:39",
+        "19:7",
+        "19:12"
+      ],
+      "prophetic_status": {
+        "key": "explicit_prophet",
+        "refs": [
+          "3:39"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "zakariya-yahya-birth",
+        "yahya-childhood"
+      ],
+      "miracle_ids": [],
+      "primary_highlight_id": "yahya-childhood",
+      "symbol_hint": {
+        "key": "open_book",
+        "label_ar": "كتاب مفتوح",
+        "basis_refs": [
+          "19:12"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "رمز لأخذ الكتاب، دون تصوير يحيى طفلًا.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "yahya-childhood",
+        "event_category": "blessing",
+        "category_label_ar": "نعمة أو إيتاء أو بشارة",
+        "requires_category_label": true
+      },
+      "limits_ar": [
+        "رمز الكتاب يخص النعمة المذكورة؛ لا يعني إثبات معجزة حسية فردية."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p23",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "isa",
+      "name_ar": "عيسى",
+      "honorific_ar": "عليه السلام",
+      "display_order": 24,
+      "brief_ar": "عيسى ابن مريم، نبي ورسول، أيده الله بآيات منها الكلام في المهد والشفاء وإحياء الموتى بإذنه.",
+      "brief_refs": [
+        "19:30",
+        "19:34",
+        "4:171",
+        "5:110"
+      ],
+      "prophetic_status": {
+        "key": "explicit_messenger_and_prophet_in_connected_passages",
+        "refs": [
+          "19:30",
+          "19:34",
+          "4:171"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "isa-cradle",
+        "isa-clay-bird",
+        "isa-healing",
+        "isa-dead",
+        "isa-food"
+      ],
+      "miracle_ids": [
+        "isa-cradle",
+        "isa-clay-bird",
+        "isa-healing",
+        "isa-dead",
+        "isa-food"
+      ],
+      "primary_highlight_id": "isa-cradle",
+      "symbol_hint": {
+        "key": "empty_cradle",
+        "label_ar": "مهد خالٍ",
+        "basis_refs": [
+          "19:29",
+          "5:110"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "مهد رمزي دون طفل أو هيئة بشرية.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "isa-cradle",
+        "event_category": "miracle_sign",
+        "category_label_ar": "آية / حدث خارق",
+        "requires_category_label": true
+      },
+      "limits_ar": [
+        "تظل عبارة بإذن الله ملازمة لأوصاف الآيات التي قيدها النص بذلك."
+      ],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p24",
+        "relations_file": "relations.json"
+      }
+    },
+    {
+      "id": "muhammad",
+      "name_ar": "محمد",
+      "honorific_ar": "ﷺ",
+      "display_order": 25,
+      "brief_ar": "رسول الله وخاتم النبيين؛ أنزل الله عليه الكتاب، وفي القرآن التحدي بالإتيان بمثله.",
+      "brief_refs": [
+        "33:40",
+        "47:2",
+        "17:88"
+      ],
+      "prophetic_status": {
+        "key": "explicit_messenger_and_seal_of_prophets",
+        "refs": [
+          "33:40"
+        ],
+        "requires_visible_qualification": false,
+        "qualification_ar": null
+      },
+      "highlight_ids": [
+        "muhammad-quran"
+      ],
+      "miracle_ids": [
+        "muhammad-quran"
+      ],
+      "primary_highlight_id": "muhammad-quran",
+      "symbol_hint": {
+        "key": "open_book",
+        "label_ar": "القرآن المنزل",
+        "basis_refs": [
+          "47:2",
+          "29:51",
+          "17:88"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "كتاب مفتوح مجرد؛ النص القرآني يعرض منفصلًا من الحقل المحقق.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false,
+        "event_id": "muhammad-quran",
+        "event_category": "miracle_sign",
+        "category_label_ar": "آية / حدث خارق",
+        "requires_category_label": true
+      },
+      "limits_ar": [],
+      "lineage_study": {
+        "report_file": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+        "profile_id": "p25",
+        "relations_file": "relations.json"
+      }
+    }
+  ],
+  "events": {
+    "adam-names": {
+      "id": "adam-names",
+      "person_ids": [
+        "adam"
+      ],
+      "category": "blessing",
+      "title_ar": "تعليم الأسماء",
+      "description_ar": "علّم الله آدم الأسماء، ثم أنبأ آدم الملائكة بها.",
+      "refs": [
+        "2:31",
+        "2:32",
+        "2:33"
+      ],
+      "limits_ar": [
+        "تعليم وتكريم من الله؛ لا يعرض باعتباره معجزة أظهرها آدم لقومه.",
+        "لا يسمي النص هنا تفاصيل قائمة الأسماء."
+      ],
+      "symbol_hint": {
+        "key": "learning_marks",
+        "label_ar": "علامات تعليم مجردة",
+        "basis_refs": [
+          "2:31"
+        ],
+        "suggested_form": "abstract_marks",
+        "editorial_note_ar": "رمز تحريري للتعليم؛ ليس كتابًا ماديًا منصوصًا عليه ولا شكلًا محفوظًا للأسماء.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "adam": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "نعمة أو إيتاء أو بشارة"
+    },
+    "idris-raised": {
+      "id": "idris-raised",
+      "person_ids": [
+        "idris"
+      ],
+      "category": "blessing",
+      "title_ar": "الرفع إلى مكان علي",
+      "description_ar": "يصف القرآن إدريس بالنبوة، ويذكر رفعه مكانًا عليًا.",
+      "refs": [
+        "19:56",
+        "19:57"
+      ],
+      "limits_ar": [
+        "لا يحدد الموضع كيفية الرفع أو مكانًا جغرافيًا أو وسيلة انتقال.",
+        "لا يرسم مشهد صعود جسدي اعتمادًا على هذه العبارة وحدها."
+      ],
+      "symbol_hint": null,
+      "person_roles_ar": {
+        "idris": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "نعمة أو إيتاء أو بشارة"
+    },
+    "nuh-ark": {
+      "id": "nuh-ark",
+      "person_ids": [
+        "nuh"
+      ],
+      "category": "divine_rescue",
+      "title_ar": "السفينة والنجاة",
+      "description_ar": "أمر الله نوحًا بصنع السفينة، وحُمل فيها من آمن، ويصف القرآن السفينة ذات الألواح والدسر في سياق نجاته.",
+      "refs": [
+        "11:37",
+        "11:40",
+        "11:41",
+        "11:42",
+        "11:44",
+        "11:48",
+        "54:9",
+        "54:13",
+        "54:14",
+        "54:15"
+      ],
+      "limits_ar": [
+        "صنع السفينة فعل بأمر الله؛ لا تسمى صناعة القارب وحدها معجزة.",
+        "لا يثبت هذا الملف أبعادًا أو عدد طوابق أو تصميمًا تاريخيًا للسفينة."
+      ],
+      "symbol_hint": {
+        "key": "ship",
+        "label_ar": "سفينة",
+        "basis_refs": [
+          "11:37",
+          "54:13"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "أيقونة سفينة عامة تشير إلى القصة، دون ادعاء هيئة أثرية مطابقة.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "nuh": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "نجاة بأمر الله"
+    },
+    "hud-rescue": {
+      "id": "hud-rescue",
+      "person_ids": [
+        "hud"
+      ],
+      "category": "divine_rescue",
+      "title_ar": "نجاة هود ومن آمن معه",
+      "description_ar": "أخبر القرآن بإنجاء هود والذين آمنوا معه برحمة من الله.",
+      "refs": [
+        "7:65",
+        "11:58"
+      ],
+      "limits_ar": [
+        "خبر نجاة؛ لا يعيّن هذا السجل معجزة حسية خاصة أظهرها هود.",
+        "لا يوضع رمز للريح بوصفها أداة كان هود يتحكم بها."
+      ],
+      "symbol_hint": null,
+      "person_roles_ar": {
+        "hud": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "نجاة بأمر الله"
+    },
+    "salih-camel": {
+      "id": "salih-camel",
+      "person_ids": [
+        "salih"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "الناقة آية",
+      "description_ar": "يذكر القرآن الناقة آية لقوم صالح، ويبين أن لها شربًا ولهم شرب يوم معلوم.",
+      "refs": [
+        "7:73",
+        "11:64",
+        "26:142",
+        "26:155"
+      ],
+      "limits_ar": [
+        "لا تتضمن هذه الآيات وصف خروج الناقة من صخرة، فلا يضاف ذلك إلى العرض.",
+        "الآية من الله؛ لا تنسب إلى قدرة مستقلة لصالح."
+      ],
+      "symbol_hint": {
+        "key": "camel_water",
+        "label_ar": "الناقة وشرب الماء",
+        "basis_refs": [
+          "7:73",
+          "26:155"
+        ],
+        "suggested_form": "abstract_object_marks",
+        "editorial_note_ar": "يمكن تمثيل الصلة بأثر خف وقطرة ماء دون إعادة تمثيل الواقعة.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "salih": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "ibrahim-fire": {
+      "id": "ibrahim-fire",
+      "person_ids": [
+        "ibrahim"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "برد وسلام على إبراهيم",
+      "description_ar": "في سياق إرادة قومه إحراقه، أمر الله النار أن تكون بردًا وسلامًا على إبراهيم.",
+      "refs": [
+        "21:68",
+        "21:69",
+        "21:70"
+      ],
+      "limits_ar": [
+        "الأمر للنار من الله؛ لا يوصف إبراهيم بأنه يتحكم في النار.",
+        "لا تضاف مدة بقائه أو هيئة الموضع من خارج النص."
+      ],
+      "symbol_hint": {
+        "key": "flame",
+        "label_ar": "نار",
+        "basis_refs": [
+          "21:68",
+          "21:69"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "لهب رمزي منفرد، وعنوانه يبين النجاة بأمر الله.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "ibrahim": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "ibrahim-birds": {
+      "id": "ibrahim-birds",
+      "person_ids": [
+        "ibrahim"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "إراءة إبراهيم كيف يحيي الله الموتى",
+      "description_ar": "سأل إبراهيم أن يريه الله كيف يحيي الموتى، وجاء الجواب في سياق أربعة من الطير والجبال ودعائهن.",
+      "refs": [
+        "2:260"
+      ],
+      "limits_ar": [
+        "إبراهيم سائل ومتلقي الإراءة؛ الإحياء لله.",
+        "لا تضاف أنواع الطير أو أسماء الجبال أو تفاصيل غير منصوصة."
+      ],
+      "symbol_hint": null,
+      "person_roles_ar": {
+        "ibrahim": "سائل الله ومتلقّي إراءة الإحياء"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "lut-rescue": {
+      "id": "lut-rescue",
+      "person_ids": [
+        "lut"
+      ],
+      "category": "divine_rescue",
+      "title_ar": "إنجاء لوط وأهله",
+      "description_ar": "أخبر القرآن بإنجاء لوط وأهله، مع استثناء امرأته في القصة.",
+      "refs": [
+        "29:33",
+        "37:133",
+        "37:134",
+        "37:135"
+      ],
+      "limits_ar": [
+        "خبر نجاة في القصة؛ لا يثبت هنا رمز معجزة حسية يؤديها لوط.",
+        "لا تضاف أسماء أفراد أهله."
+      ],
+      "symbol_hint": null,
+      "person_roles_ar": {
+        "lut": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "نجاة بأمر الله"
+    },
+    "ismail-foundations": {
+      "id": "ismail-foundations",
+      "person_ids": [
+        "ismail",
+        "ibrahim"
+      ],
+      "category": "event",
+      "title_ar": "رفع قواعد البيت",
+      "description_ar": "يذكر القرآن إبراهيم وإسماعيل وهما يرفعان القواعد من البيت ويدعوان الله بقبول العمل.",
+      "refs": [
+        "2:127"
+      ],
+      "limits_ar": [
+        "عمل وعبادة، لا معجزة مستقلة لإسماعيل.",
+        "الرمز لا يقرر شكل البيت أو أبعاده في ذلك الزمن."
+      ],
+      "symbol_hint": {
+        "key": "foundation",
+        "label_ar": "قواعد بناء",
+        "basis_refs": [
+          "2:127"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "خطوط قواعد بناء مجردة تشير إلى العمل المشترك.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "ismail": "ترد الواقعة أو الدلالة في قصته",
+        "ibrahim": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "حدث في القصة"
+    },
+    "ishaq-announced": {
+      "id": "ishaq-announced",
+      "person_ids": [
+        "ishaq",
+        "ibrahim"
+      ],
+      "category": "blessing",
+      "title_ar": "البشارة بإسحاق",
+      "description_ar": "بُشرت امرأة إبراهيم بإسحاق، وذكرت كبرها وكبر زوجها، وجاء في البشارة يعقوب من وراء إسحاق.",
+      "refs": [
+        "11:69",
+        "11:71",
+        "11:72",
+        "11:73",
+        "37:112"
+      ],
+      "limits_ar": [
+        "بشارة ونعمة في سياق الأسرة؛ ليست فعل معجزة قام به إسحاق.",
+        "لا يذكر النص هنا اسم الأم الشخصي."
+      ],
+      "symbol_hint": null,
+      "person_roles_ar": {
+        "ishaq": "المبشَّر بمولده",
+        "ibrahim": "صاحب البشارة وزوج المرأة المخاطبة"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "نعمة أو إيتاء أو بشارة"
+    },
+    "yusuf-shirt-sight": {
+      "id": "yusuf-shirt-sight",
+      "person_ids": [
+        "yusuf",
+        "yaqub"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "القميص وعودة البصر",
+      "description_ar": "أمر يوسف بإرسال قميصه إلى أبيه، ثم أخبر القرآن بارتداد بصر الأب عند إلقائه على وجهه؛ ويتعين يعقوب من سياق القصة.",
+      "refs": [
+        "12:68",
+        "12:84",
+        "12:93",
+        "12:94",
+        "12:96"
+      ],
+      "limits_ar": [
+        "الحدث مرتبط بيوسف ويعقوب؛ لا يقدم كمعجزتين مستقلتين متكررتين.",
+        "لا يعمم منه أثر شفاء لكل قميص أو جسم، ولا تصاغ وصفة علاجية."
+      ],
+      "symbol_hint": {
+        "key": "shirt",
+        "label_ar": "قميص",
+        "basis_refs": [
+          "12:93",
+          "12:96"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "أيقونة قميص دون شخص يرتديه؛ لا تدعي لونًا أو شكلًا تاريخيًا محددًا.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "yusuf": "صاحب القميص والآمر بإرساله",
+        "yaqub": "الأب الذي ارتد بصيرًا في سياق القصة"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "yusuf-interpretation": {
+      "id": "yusuf-interpretation",
+      "person_ids": [
+        "yusuf"
+      ],
+      "category": "blessing",
+      "title_ar": "تعليم تأويل الأحاديث",
+      "description_ar": "جاء في خطاب أبي يوسف له أن ربه يجتبيه ويعلمه من تأويل الأحاديث.",
+      "refs": [
+        "12:4",
+        "12:6"
+      ],
+      "limits_ar": [
+        "وصف تعليم واجتباء في الخطاب، ولا يستعمل لإسناد علم الغيب المطلق إلى يوسف."
+      ],
+      "symbol_hint": null,
+      "person_roles_ar": {
+        "yusuf": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "نعمة أو إيتاء أو بشارة"
+    },
+    "shuayb-measures": {
+      "id": "shuayb-measures",
+      "person_ids": [
+        "shuayb"
+      ],
+      "category": "teaching",
+      "title_ar": "الوفاء بالكيل والميزان",
+      "description_ar": "دعا شعيب قومه إلى عبادة الله والوفاء بالكيل والميزان وعدم بخس الناس أشياءهم.",
+      "refs": [
+        "7:85"
+      ],
+      "limits_ar": [
+        "المضمون من دعوته وتعليمه؛ الميزان رمز للموضوع، لا رمز معجزة حسية."
+      ],
+      "symbol_hint": {
+        "key": "scales",
+        "label_ar": "ميزان",
+        "basis_refs": [
+          "7:85"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "ميزان مجرد يرافق تصنيف «من دعوته»، ولا يعرض تحت تسمية معجزة.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "shuayb": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "من دعوته"
+    },
+    "ayyub-relief": {
+      "id": "ayyub-relief",
+      "person_ids": [
+        "ayyub"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "كشف الضر والمغتسل والشراب",
+      "description_ar": "دعا أيوب ربه لكشف الضر، وجاء أمره في سورة ص بالمغتسل البارد والشراب، مع ذكر الرحمة وإيتائه أهله.",
+      "refs": [
+        "21:83",
+        "21:84",
+        "38:41",
+        "38:42",
+        "38:43"
+      ],
+      "limits_ar": [
+        "لا يحدد الملف اسم المرض أو مدة البلاء أو وصف الجسد.",
+        "يرمز الماء إلى المغتسل والشراب في القصة، لا إلى علاج عام مضمون."
+      ],
+      "symbol_hint": {
+        "key": "water_ripples",
+        "label_ar": "ماء ومغتسل",
+        "basis_refs": [
+          "38:42"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "قطرة وحلقات ماء مجردة، دون جسد أو مشهد مرض.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "ayyub": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "musa-staff": {
+      "id": "musa-staff",
+      "person_ids": [
+        "musa"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "العصا التي صارت حية",
+      "description_ar": "أمر الله موسى بإلقاء عصاه، فإذا هي حية تسعى، ثم أمره بأخذها وأخبر بإعادتها سيرتها الأولى.",
+      "refs": [
+        "20:17",
+        "20:18",
+        "20:19",
+        "20:20",
+        "20:21",
+        "20:23"
+      ],
+      "limits_ar": [
+        "التحول آية بأمر الله، وليس قدرة مستقلة لموسى.",
+        "لا يستعمل رمز العصا للدلالة على سحر."
+      ],
+      "symbol_hint": {
+        "key": "staff",
+        "label_ar": "عصا",
+        "basis_refs": [
+          "20:18",
+          "20:20"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "عصا منفردة دون يد أو هيئة بشرية.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "musa": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "musa-hand": {
+      "id": "musa-hand",
+      "person_ids": [
+        "musa"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "اليد البيضاء آية أخرى",
+      "description_ar": "أخبر الله موسى بخروج يده بيضاء من غير سوء، ووصفها بأنها آية أخرى.",
+      "refs": [
+        "20:17",
+        "20:22",
+        "20:23"
+      ],
+      "limits_ar": [
+        "لا تفسر على أنها مرض أو إصابة.",
+        "لا يقترح هذا الملف رسم عضو من جسد النبي."
+      ],
+      "symbol_hint": null,
+      "person_roles_ar": {
+        "musa": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "musa-sea": {
+      "id": "musa-sea",
+      "person_ids": [
+        "musa"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "انفلاق البحر",
+      "description_ar": "أوحى الله إلى موسى بضرب البحر بعصاه فانفلق، ثم أنجى موسى ومن معه.",
+      "refs": [
+        "26:61",
+        "26:62",
+        "26:63",
+        "26:64",
+        "26:65",
+        "26:66"
+      ],
+      "limits_ar": [
+        "الانفلاق والإنجاء بأمر الله.",
+        "لا يحدد الملف اسم البحر أو موضع العبور الجغرافي."
+      ],
+      "symbol_hint": {
+        "key": "parted_waves",
+        "label_ar": "موجتان بينهما ممر",
+        "basis_refs": [
+          "26:63"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "رسم خطي مجرد للبحر المنفلق، دون مشهد أشخاص.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "musa": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "musa-water": {
+      "id": "musa-water",
+      "person_ids": [
+        "musa"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "انفجار العيون من الحجر",
+      "description_ar": "استسقى موسى لقومه، فأمره الله بضرب الحجر بعصاه، فانفجرت منه اثنتا عشرة عينًا.",
+      "refs": [
+        "2:60"
+      ],
+      "limits_ar": [
+        "لا يحدد النص هنا شكل الحجر أو موقعه، ولا يضاف رسم لأثر تاريخي بعينه."
+      ],
+      "symbol_hint": {
+        "key": "rock_springs",
+        "label_ar": "حجر وعيون ماء",
+        "basis_refs": [
+          "2:60"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "حجر وماء برمز مجرد، دون ادعاء إعادة بناء الحجر.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "musa": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "musa-harun-furqan": {
+      "id": "musa-harun-furqan",
+      "person_ids": [
+        "musa",
+        "harun"
+      ],
+      "category": "blessing",
+      "title_ar": "إيتاء الفرقان والضياء والذكر",
+      "description_ar": "أخبر القرآن بإيتاء موسى وهارون الفرقان والضياء والذكر للمتقين.",
+      "refs": [
+        "21:48"
+      ],
+      "limits_ar": [
+        "نعمة مشتركة؛ لا تجعل معجزة حسية فردية لهارون.",
+        "رمز الكتاب تحريري، وليس وصفًا لشكل كتاب مادي في الآية."
+      ],
+      "symbol_hint": {
+        "key": "open_book",
+        "label_ar": "كتاب مفتوح",
+        "basis_refs": [
+          "21:48"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "رمز تحريري للفرقان والذكر؛ دون كتابة مولدة توهم أنها نص منزل.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "musa": "ترد الواقعة أو الدلالة في قصته",
+        "harun": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "نعمة أو إيتاء أو بشارة"
+    },
+    "dawud-iron": {
+      "id": "dawud-iron",
+      "person_ids": [
+        "dawud"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "إلانة الحديد",
+      "description_ar": "يذكر القرآن فضل الله على داود وإلانة الحديد له، ثم أمره بصنع السابغات وإحكام السرد.",
+      "refs": [
+        "34:10",
+        "34:11"
+      ],
+      "limits_ar": [
+        "لا يحدد النص في هاتين الآيتين كيفية الإلانة أو أدواتها.",
+        "لا تنسب الإلانة إلى قدرة مستقلة عن الله."
+      ],
+      "symbol_hint": {
+        "key": "bent_metal",
+        "label_ar": "شريط حديد منحني",
+        "basis_refs": [
+          "34:10"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "قطعة معدن مجردة تشير إلى الإلانة، وليست وصفًا تقنيًا لكيفيتها.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "dawud": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "dawud-glorification": {
+      "id": "dawud-glorification",
+      "person_ids": [
+        "dawud"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "الجبال والطير مع داود",
+      "description_ar": "سخر الله مع داود الجبال يسبحن والطير، وذكر فضل ذلك عليه.",
+      "refs": [
+        "21:79",
+        "34:10"
+      ],
+      "limits_ar": [
+        "لا تضاف كيفية صوتية أو لحن معين لتسبيح الجبال والطير."
+      ],
+      "symbol_hint": {
+        "key": "mountain_lines",
+        "label_ar": "خطوط جبال",
+        "basis_refs": [
+          "21:79"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "جبال مجردة دون تجسيد داود أو محاكاة التسبيح بصوت مخترع.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "dawud": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "sulayman-wind": {
+      "id": "sulayman-wind",
+      "person_ids": [
+        "sulayman"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "تسخير الريح",
+      "description_ar": "ذكر القرآن الريح لسليمان تجري بأمره، وبيّن غدوها ورواحها في سورة سبأ.",
+      "refs": [
+        "21:81",
+        "34:12"
+      ],
+      "limits_ar": [
+        "التسخير نعمة من الله، وليس سلطة مستقلة عن الله.",
+        "لا يضاف بساط أو وسيلة طيران لم تذكرها هذه الآيات."
+      ],
+      "symbol_hint": {
+        "key": "wind_lines",
+        "label_ar": "خطوط ريح",
+        "basis_refs": [
+          "21:81",
+          "34:12"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "خطوط ريح مجردة، وليست الرمز الرئيسي المختار للبطاقة.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "sulayman": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "sulayman-hoopoe": {
+      "id": "sulayman-hoopoe",
+      "person_ids": [
+        "sulayman"
+      ],
+      "category": "blessing",
+      "title_ar": "منطق الطير وخبر الهدهد",
+      "description_ar": "أخبر سليمان بتعليمه منطق الطير، وتفقد الهدهد، ثم جاءه الهدهد بخبر من سبأ، وأرسله سليمان بكتابه.",
+      "refs": [
+        "27:16",
+        "27:17",
+        "27:20",
+        "27:21",
+        "27:22",
+        "27:23",
+        "27:27",
+        "27:28"
+      ],
+      "limits_ar": [
+        "المثبت تعليم منطق الطير وقصة الهدهد؛ لا تعمم العبارة إلى معرفة لغات جميع الحيوانات بلا نص خاص.",
+        "الهدهد رمز مرتبط بالقصة والنعمة، وليس كل فعل له معجزة مستقلة.",
+        "الرسم أيقونة رمزية للطائر، لا وصف لشكل الهدهد الفرد الذي في القصة."
+      ],
+      "symbol_hint": {
+        "key": "hoopoe",
+        "label_ar": "الهدهد",
+        "basis_refs": [
+          "27:16",
+          "27:20",
+          "27:22",
+          "27:28"
+        ],
+        "suggested_form": "symbolic_bird_outline",
+        "editorial_note_ar": "الرمز الرئيسي لسليمان باختيار المستخدم بين الهدهد والنملة: أيقونة خطية مبسطة للهدهد، دون تمثيل النبي.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "sulayman": "المعلَّم منطق الطير والمخاطِب للهدهد والمتلقي لخبره"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "نعمة أو إيتاء أو بشارة"
+    },
+    "sulayman-ant": {
+      "id": "sulayman-ant",
+      "person_ids": [
+        "sulayman"
+      ],
+      "category": "blessing",
+      "title_ar": "فهم قول النملة",
+      "description_ar": "ذكر القرآن قول نملة في وادي النمل، وتبسّم سليمان من قولها ودعاءه بشكر نعمة الله.",
+      "refs": [
+        "27:18",
+        "27:19"
+      ],
+      "limits_ar": [
+        "واقعة قول النملة واستجابة سليمان له ثابتة في القصة؛ لا تعمم إلى كل نوع حيوان.",
+        "تبقى واقعة إضافية؛ الهدهد هو الرمز الرئيسي المختار."
+      ],
+      "symbol_hint": {
+        "key": "ant",
+        "label_ar": "النملة",
+        "basis_refs": [
+          "27:18",
+          "27:19"
+        ],
+        "suggested_form": "symbolic_insect_outline",
+        "editorial_note_ar": "بديل رمزي اختياري في تفاصيل القصة، وليس الرمز الرئيسي للبطاقة.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "sulayman": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "نعمة أو إيتاء أو بشارة"
+    },
+    "sulayman-jinn": {
+      "id": "sulayman-jinn",
+      "person_ids": [
+        "sulayman"
+      ],
+      "category": "blessing",
+      "title_ar": "عمل الجن بإذن الله",
+      "description_ar": "ذكر القرآن أن من الجن من يعمل بين يدي سليمان بإذن ربه.",
+      "refs": [
+        "34:12"
+      ],
+      "limits_ar": [
+        "لا يقترح رسم الجن أو وصف هيئاتهم.",
+        "لا تُنسب هذه النعمة إلى قوة مستقلة عن إذن الله."
+      ],
+      "symbol_hint": null,
+      "person_roles_ar": {
+        "sulayman": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "نعمة أو إيتاء أو بشارة"
+    },
+    "sulayman-throne": {
+      "id": "sulayman-throne",
+      "person_ids": [
+        "sulayman"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "إحضار العرش إلى مجلس سليمان",
+      "description_ar": "طلب سليمان إحضار العرش، وعرض عفريت من الجن الإتيان به، ثم قال الذي عنده علم من الكتاب إنه يأتي به قبل ارتداد الطرف؛ ورآه سليمان مستقرًا عنده.",
+      "refs": [
+        "27:38",
+        "27:39",
+        "27:40"
+      ],
+      "limits_ar": [
+        "لا تنسب عملية الإحضار إلى أن سليمان نفذها بنفسه.",
+        "لا يذكر النص اسم الذي عنده علم من الكتاب؛ فلا يسمى من خارج القرآن.",
+        "لا يساوى صاحب العلم بالعفريت لمجرد تعاقب القولين."
+      ],
+      "symbol_hint": {
+        "key": "empty_throne",
+        "label_ar": "عرش خالٍ",
+        "basis_refs": [
+          "27:38",
+          "27:40"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "رمز عرش عام دون شخص أو تفاصيل زخرفية مدعاة.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "sulayman": "طالب الإحضار وشاهد العرش المستقر؛ النص يذكر قائلًا آخر عنده علم من الكتاب"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "ilyas-call": {
+      "id": "ilyas-call",
+      "person_ids": [
+        "ilyas"
+      ],
+      "category": "teaching",
+      "title_ar": "الدعوة إلى عبادة الله",
+      "description_ar": "إلياس من المرسلين؛ دعا قومه إلى التقوى وعبادة الله وترك دعاء بعل.",
+      "refs": [
+        "37:123",
+        "37:124",
+        "37:125",
+        "37:126"
+      ],
+      "limits_ar": [
+        "لا يقدم هذا السجل قصة معجزة حسية خاصة لإلياس.",
+        "لا يرسم بعل أو مشهد تعبده."
+      ],
+      "symbol_hint": null,
+      "person_roles_ar": {
+        "ilyas": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "من دعوته"
+    },
+    "yunus-rescue": {
+      "id": "yunus-rescue",
+      "person_ids": [
+        "yunus"
+      ],
+      "category": "divine_rescue",
+      "title_ar": "النجاة بعد التقام الحوت",
+      "description_ar": "التقم الحوت يونس، ثم يذكر القرآن نبذه بالعراء وهو سقيم بعد خبر تسبيحه.",
+      "refs": [
+        "37:139",
+        "37:140",
+        "37:141",
+        "37:142",
+        "37:143",
+        "37:144",
+        "37:145"
+      ],
+      "limits_ar": [
+        "لا تحدد الآيات هنا نوع الحوت أو مدة البقاء في بطنه.",
+        "هذه نجاة بأمر الله، لا قدرة ليونس على التحكم بالحوت."
+      ],
+      "symbol_hint": {
+        "key": "sea_waves",
+        "label_ar": "أمواج البحر",
+        "basis_refs": [
+          "37:140",
+          "37:142"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "رمز للمشهد البحري؛ لا يحدد نوع الحوت أو هيئته.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "yunus": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "نجاة بأمر الله"
+    },
+    "yunus-gourd": {
+      "id": "yunus-gourd",
+      "person_ids": [
+        "yunus"
+      ],
+      "category": "blessing",
+      "title_ar": "شجرة من يقطين",
+      "description_ar": "ذكر القرآن إنبات شجرة من يقطين على يونس بعد نبذه بالعراء وهو سقيم.",
+      "refs": [
+        "37:139",
+        "37:145",
+        "37:146"
+      ],
+      "limits_ar": [
+        "نعمة في سياق النجاة، وليست معجزة أداها يونس لقومه.",
+        "لا يستنتج وصف علاجي أو نوع نبات تفصيلي يتجاوز تسمية اليقطين."
+      ],
+      "symbol_hint": {
+        "key": "gourd_leaf",
+        "label_ar": "ورقة يقطين",
+        "basis_refs": [
+          "37:146"
+        ],
+        "suggested_form": "plant_outline",
+        "editorial_note_ar": "نبات رمزي يشير إلى لفظ اليقطين، دون ادعاء رسم العينة التاريخية.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "yunus": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "نعمة أو إيتاء أو بشارة"
+    },
+    "zakariya-yahya-birth": {
+      "id": "zakariya-yahya-birth",
+      "person_ids": [
+        "zakariya",
+        "yahya"
+      ],
+      "category": "blessing",
+      "title_ar": "البشارة بيحيى",
+      "description_ar": "دعا زكريا بذرية طيبة، فبُشر بغلام اسمه يحيى، مع ذكر كبره وعقر امرأته.",
+      "refs": [
+        "3:38",
+        "3:39",
+        "3:40",
+        "19:7",
+        "19:8",
+        "19:9"
+      ],
+      "limits_ar": [
+        "بشارة ونعمة على الأسرة؛ لا تعرض كفعل معجزة قام به يحيى.",
+        "لا يذكر النص في هذه الآيات الاسم الشخصي لزوج زكريا."
+      ],
+      "symbol_hint": null,
+      "person_roles_ar": {
+        "zakariya": "الداعي والمبشَّر بالغلام",
+        "yahya": "الغلام المبشَّر به باسمه"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "نعمة أو إيتاء أو بشارة"
+    },
+    "zakariya-sign": {
+      "id": "zakariya-sign",
+      "person_ids": [
+        "zakariya"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "آية زكريا في سياق البشارة",
+      "description_ar": "سأل زكريا آية، فجاء ذكر عدم كلامه الناس ثلاثة أيام إلا رمزًا في آل عمران، وثلاث ليال وهو سوي في مريم.",
+      "refs": [
+        "3:38",
+        "3:39",
+        "3:40",
+        "3:41",
+        "19:7",
+        "19:8",
+        "19:9",
+        "19:10"
+      ],
+      "limits_ar": [
+        "تُحفظ صيغتا الأيام والليالي كما وردتا؛ لا تعدلان في الاقتباس لتوحيد الصياغة.",
+        "لا توصف الآية بمرض أو إصابة، ولا يجعل الرمز عجزًا عن ذكر الله."
+      ],
+      "symbol_hint": {
+        "key": "three_marks",
+        "label_ar": "ثلاث علامات زمنية",
+        "basis_refs": [
+          "3:41",
+          "19:10"
+        ],
+        "suggested_form": "abstract_marks",
+        "editorial_note_ar": "ثلاث شرطات مجردة مع عنوان يفسرها؛ ليست تقويمًا تاريخيًا أو تاريخ ميلاد.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "zakariya": "سائل الآية ومتلقيها"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "yahya-childhood": {
+      "id": "yahya-childhood",
+      "person_ids": [
+        "yahya"
+      ],
+      "category": "blessing",
+      "title_ar": "إيتاء الحكم صبيًا",
+      "description_ar": "خوطب يحيى بأخذ الكتاب بقوة، وذكر القرآن إيتاءه الحكم صبيًا.",
+      "refs": [
+        "19:12"
+      ],
+      "limits_ar": [
+        "إيتاء ونعمة؛ لا يفترض منها عرض معجزة حسية مستقلة لقومه.",
+        "لا يحدد النص في هذه الآية عمرًا عدديًا."
+      ],
+      "symbol_hint": {
+        "key": "open_book",
+        "label_ar": "كتاب مفتوح",
+        "basis_refs": [
+          "19:12"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "رمز لأخذ الكتاب، دون تصوير يحيى طفلًا.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "yahya": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "نعمة أو إيتاء أو بشارة"
+    },
+    "isa-cradle": {
+      "id": "isa-cradle",
+      "person_ids": [
+        "isa"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "الكلام في المهد",
+      "description_ar": "تكلم عيسى في سياق المهد معلنًا عبوديته لله وإيتاءه الكتاب والنبوة، وذكر الله هذه النعمة عليه.",
+      "refs": [
+        "19:29",
+        "19:30",
+        "19:34",
+        "5:110"
+      ],
+      "limits_ar": [
+        "عيسى عبد الله كما يصرح كلامه؛ لا تحول الآية إلى دلالة ألوهية.",
+        "لا تضاف هيئة مهد تاريخية أو صورة طفل."
+      ],
+      "symbol_hint": {
+        "key": "empty_cradle",
+        "label_ar": "مهد خالٍ",
+        "basis_refs": [
+          "19:29",
+          "5:110"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "مهد رمزي دون طفل أو هيئة بشرية.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "isa": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "isa-clay-bird": {
+      "id": "isa-clay-bird",
+      "person_ids": [
+        "isa"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "الطين الذي يصير طيرًا بإذن الله",
+      "description_ar": "ذكر القرآن أن عيسى يخلق من الطين كهيئة الطير وينفخ فيه فيكون طيرًا بإذن الله.",
+      "refs": [
+        "3:49",
+        "5:110"
+      ],
+      "limits_ar": [
+        "يبقى قيد إذن الله ظاهرًا في العنوان أو الوصف.",
+        "لا يحدد النص هنا نوع الطير ولا يضيف أعدادًا أو أسماء."
+      ],
+      "symbol_hint": null,
+      "person_roles_ar": {
+        "isa": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "isa-healing": {
+      "id": "isa-healing",
+      "person_ids": [
+        "isa"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "إبراء الأكمه والأبرص بإذن الله",
+      "description_ar": "ذكر القرآن إبراء عيسى الأكمه والأبرص بإذن الله.",
+      "refs": [
+        "3:49",
+        "5:110"
+      ],
+      "limits_ar": [
+        "لا يحذف قيد إذن الله.",
+        "لا يتوسع الوصف إلى شفاء كل مرض أو توصية علاجية معاصرة."
+      ],
+      "symbol_hint": null,
+      "person_roles_ar": {
+        "isa": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "isa-dead": {
+      "id": "isa-dead",
+      "person_ids": [
+        "isa"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "إحياء الموتى بإذن الله",
+      "description_ar": "ذكر القرآن إحياء عيسى الموتى وإخراجهم بإذن الله.",
+      "refs": [
+        "3:49",
+        "5:110"
+      ],
+      "limits_ar": [
+        "لا يحذف قيد إذن الله، ولا ينسب الإحياء إلى قدرة إلهية مستقلة لعيسى.",
+        "لا تضاف أسماء الموتى أو عددهم أو مشاهد أجساد."
+      ],
+      "symbol_hint": null,
+      "person_roles_ar": {
+        "isa": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "isa-food": {
+      "id": "isa-food",
+      "person_ids": [
+        "isa"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "الإخبار بالطعام والمدخر في البيوت",
+      "description_ar": "جاء في خطاب عيسى الإخبار بما يأكل المخاطبون وما يدخرونه في بيوتهم، في سياق الآية من ربهم.",
+      "refs": [
+        "3:45",
+        "3:49"
+      ],
+      "limits_ar": [
+        "لا يعمم الخبر إلى علم الغيب المطلق.",
+        "يحفظ ارتباط الخبر بالمخاطبين والطعام والمدخر المذكور في الآية."
+      ],
+      "symbol_hint": null,
+      "person_roles_ar": {
+        "isa": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    },
+    "muhammad-quran": {
+      "id": "muhammad-quran",
+      "person_ids": [
+        "muhammad"
+      ],
+      "category": "miracle_sign",
+      "title_ar": "القرآن المنزل والتحدي بالإتيان بمثله",
+      "description_ar": "يسمي القرآن محمدًا في خبر ما نزل عليه، ويذكر إنزال الكتاب والتحدي بالإتيان بمثل القرآن أو بسورة من مثله.",
+      "refs": [
+        "47:2",
+        "29:50",
+        "29:51",
+        "17:88",
+        "2:23"
+      ],
+      "limits_ar": [
+        "تسمية هذا الباب إعجازًا توصيف تحريري للدليل والتحدي؛ ليست كلمة معجزة اقتباسًا من هذه الآيات.",
+        "لا تضاف دعاوى إعجاز عددي أو علمي أو معجزات من خارج القرآن.",
+        "شكل الكتاب في الرمز تحريري وليس صورة نسخة تاريخية بعينها."
+      ],
+      "symbol_hint": {
+        "key": "open_book",
+        "label_ar": "القرآن المنزل",
+        "basis_refs": [
+          "47:2",
+          "29:51",
+          "17:88"
+        ],
+        "suggested_form": "object_outline",
+        "editorial_note_ar": "كتاب مفتوح مجرد؛ النص القرآني يعرض منفصلًا من الحقل المحقق.",
+        "represents_prophet": false,
+        "is_historical_reconstruction": false
+      },
+      "person_roles_ar": {
+        "muhammad": "ترد الواقعة أو الدلالة في قصته"
+      },
+      "allow_unqualified_person_performed_label": false,
+      "textual_association": "الاسم صريح في الأدلة أو معين من سياق القصة المتصل؛ راجع الآيات الكاملة.",
+      "category_label_ar": "آية / حدث خارق"
+    }
+  },
+  "additional_designations": [
+    {
+      "name_ar": "أحمد",
+      "refs": [
+        "61:6"
+      ],
+      "brief_ar": "اسم رسول يبشر به عيسى في الآية.",
+      "independent_card": false,
+      "miracle_ids": [],
+      "symbol_hint": null,
+      "identity_note_ar": "يحفظ الاسم القرآني دون إنشاء شخص إضافي أو سلسلة نسب على أساس اختلاف التسمية. لم يحتج هذا الإصدار لحسم هوية الاسمين في حقل بيانات إضافي."
+    }
+  ],
+  "evidence_by_ref": {
+    "2:23": {
+      "reference": "2:23",
+      "sura": 2,
+      "aya": 23,
+      "sura_name_ar": "البقرة",
+      "label_ar": "البقرة 2:23",
+      "text": "وَإِن كُنتُمْ فِى رَيْبٍ مِّمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا۟ بِسُورَةٍ مِّن مِّثْلِهِۦ وَٱدْعُوا۟ شُهَدَآءَكُم مِّن دُونِ ٱللَّهِ إِن كُنتُمْ صَـٰدِقِينَ",
+      "sha256_utf8": "b4c8b940928b19f3359ef3f0eeb883161e03f1b4cedd240a408469547bab79aa",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "2:31": {
+      "reference": "2:31",
+      "sura": 2,
+      "aya": 31,
+      "sura_name_ar": "البقرة",
+      "label_ar": "البقرة 2:31",
+      "text": "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَـٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَـٰٓؤُلَآءِ إِن كُنتُمْ صَـٰدِقِينَ",
+      "sha256_utf8": "29a15e64718120785beecae9342fbc8548f7eab74e2f079012eab228575c9c74",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "2:32": {
+      "reference": "2:32",
+      "sura": 2,
+      "aya": 32,
+      "sura_name_ar": "البقرة",
+      "label_ar": "البقرة 2:32",
+      "text": "قَالُوا۟ سُبْحَـٰنَكَ لَا عِلْمَ لَنَآ إِلَّا مَا عَلَّمْتَنَآ ۖ إِنَّكَ أَنتَ ٱلْعَلِيمُ ٱلْحَكِيمُ",
+      "sha256_utf8": "272ea9871106f5792b147b5718d54b826718ec9747ca98f10e961a1acae98b5c",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "2:33": {
+      "reference": "2:33",
+      "sura": 2,
+      "aya": 33,
+      "sura_name_ar": "البقرة",
+      "label_ar": "البقرة 2:33",
+      "text": "قَالَ يَـٰٓـَٔادَمُ أَنۢبِئْهُم بِأَسْمَآئِهِمْ ۖ فَلَمَّآ أَنۢبَأَهُم بِأَسْمَآئِهِمْ قَالَ أَلَمْ أَقُل لَّكُمْ إِنِّىٓ أَعْلَمُ غَيْبَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَأَعْلَمُ مَا تُبْدُونَ وَمَا كُنتُمْ تَكْتُمُونَ",
+      "sha256_utf8": "8eba91134fb665a9ce1bde0ce98d41568bcd5788894a8a62a73f88768bca5366",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "2:60": {
+      "reference": "2:60",
+      "sura": 2,
+      "aya": 60,
+      "sura_name_ar": "البقرة",
+      "label_ar": "البقرة 2:60",
+      "text": "۞ وَإِذِ ٱسْتَسْقَىٰ مُوسَىٰ لِقَوْمِهِۦ فَقُلْنَا ٱضْرِب بِّعَصَاكَ ٱلْحَجَرَ ۖ فَٱنفَجَرَتْ مِنْهُ ٱثْنَتَا عَشْرَةَ عَيْنًا ۖ قَدْ عَلِمَ كُلُّ أُنَاسٍ مَّشْرَبَهُمْ ۖ كُلُوا۟ وَٱشْرَبُوا۟ مِن رِّزْقِ ٱللَّهِ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+      "sha256_utf8": "80a23c7985d0ed1c882267ae245b8b912190ea7a1d92dc42f74b13d4a2f4c7a6",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "2:127": {
+      "reference": "2:127",
+      "sura": 2,
+      "aya": 127,
+      "sura_name_ar": "البقرة",
+      "label_ar": "البقرة 2:127",
+      "text": "وَإِذْ يَرْفَعُ إِبْرَٰهِـۧمُ ٱلْقَوَاعِدَ مِنَ ٱلْبَيْتِ وَإِسْمَـٰعِيلُ رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+      "sha256_utf8": "e728b89ba5452e68f861cbc673ab0e94072049568bab5ceeb99e77ab3184b24d",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "2:260": {
+      "reference": "2:260",
+      "sura": 2,
+      "aya": 260,
+      "sura_name_ar": "البقرة",
+      "label_ar": "البقرة 2:260",
+      "text": "وَإِذْ قَالَ إِبْرَٰهِـۧمُ رَبِّ أَرِنِى كَيْفَ تُحْىِ ٱلْمَوْتَىٰ ۖ قَالَ أَوَلَمْ تُؤْمِن ۖ قَالَ بَلَىٰ وَلَـٰكِن لِّيَطْمَئِنَّ قَلْبِى ۖ قَالَ فَخُذْ أَرْبَعَةً مِّنَ ٱلطَّيْرِ فَصُرْهُنَّ إِلَيْكَ ثُمَّ ٱجْعَلْ عَلَىٰ كُلِّ جَبَلٍ مِّنْهُنَّ جُزْءًا ثُمَّ ٱدْعُهُنَّ يَأْتِينَكَ سَعْيًا ۚ وَٱعْلَمْ أَنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ",
+      "sha256_utf8": "d9f928b53870a2855470df481ce5bf01f3cabb49652e6551938f1bb6ff799ca3",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "3:33": {
+      "reference": "3:33",
+      "sura": 3,
+      "aya": 33,
+      "sura_name_ar": "آل عمران",
+      "label_ar": "آل عمران 3:33",
+      "text": "۞ إِنَّ ٱللَّهَ ٱصْطَفَىٰٓ ءَادَمَ وَنُوحًا وَءَالَ إِبْرَٰهِيمَ وَءَالَ عِمْرَٰنَ عَلَى ٱلْعَـٰلَمِينَ",
+      "sha256_utf8": "fe9bdefc1199f9f07990f32ced86f2830ebb27174c0d0225df3a956a395d41c7",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "3:38": {
+      "reference": "3:38",
+      "sura": 3,
+      "aya": 38,
+      "sura_name_ar": "آل عمران",
+      "label_ar": "آل عمران 3:38",
+      "text": "هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥ ۖ قَالَ رَبِّ هَبْ لِى مِن لَّدُنكَ ذُرِّيَّةً طَيِّبَةً ۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ",
+      "sha256_utf8": "828efd55c1db432d1ed6e19feba1839ee5b285692a9bea4d36934150f62564b7",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "3:39": {
+      "reference": "3:39",
+      "sura": 3,
+      "aya": 39,
+      "sura_name_ar": "آل عمران",
+      "label_ar": "آل عمران 3:39",
+      "text": "فَنَادَتْهُ ٱلْمَلَـٰٓئِكَةُ وَهُوَ قَآئِمٌ يُصَلِّى فِى ٱلْمِحْرَابِ أَنَّ ٱللَّهَ يُبَشِّرُكَ بِيَحْيَىٰ مُصَدِّقًۢا بِكَلِمَةٍ مِّنَ ٱللَّهِ وَسَيِّدًا وَحَصُورًا وَنَبِيًّا مِّنَ ٱلصَّـٰلِحِينَ",
+      "sha256_utf8": "638bdc0f60c9119986d27ef4c6a0a1306b3364638bdc7b0972093e72c107fd60",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "3:40": {
+      "reference": "3:40",
+      "sura": 3,
+      "aya": 40,
+      "sura_name_ar": "آل عمران",
+      "label_ar": "آل عمران 3:40",
+      "text": "قَالَ رَبِّ أَنَّىٰ يَكُونُ لِى غُلَـٰمٌ وَقَدْ بَلَغَنِىَ ٱلْكِبَرُ وَٱمْرَأَتِى عَاقِرٌ ۖ قَالَ كَذَٰلِكَ ٱللَّهُ يَفْعَلُ مَا يَشَآءُ",
+      "sha256_utf8": "ab639e5de774a193d106c593dc7278db84b756cc26031f3c89116cafe80a184e",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "3:41": {
+      "reference": "3:41",
+      "sura": 3,
+      "aya": 41,
+      "sura_name_ar": "آل عمران",
+      "label_ar": "آل عمران 3:41",
+      "text": "قَالَ رَبِّ ٱجْعَل لِّىٓ ءَايَةً ۖ قَالَ ءَايَتُكَ أَلَّا تُكَلِّمَ ٱلنَّاسَ ثَلَـٰثَةَ أَيَّامٍ إِلَّا رَمْزًا ۗ وَٱذْكُر رَّبَّكَ كَثِيرًا وَسَبِّحْ بِٱلْعَشِىِّ وَٱلْإِبْكَـٰرِ",
+      "sha256_utf8": "a0a2f5c49e0b8ebd7609c36845064fe1210d14cdc4740c6a1b9f927c9116da8e",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "3:45": {
+      "reference": "3:45",
+      "sura": 3,
+      "aya": 45,
+      "sura_name_ar": "آل عمران",
+      "label_ar": "آل عمران 3:45",
+      "text": "إِذْ قَالَتِ ٱلْمَلَـٰٓئِكَةُ يَـٰمَرْيَمُ إِنَّ ٱللَّهَ يُبَشِّرُكِ بِكَلِمَةٍ مِّنْهُ ٱسْمُهُ ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ وَجِيهًا فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ وَمِنَ ٱلْمُقَرَّبِينَ",
+      "sha256_utf8": "2ed9943e06abdd643d42b37f4b3ff1e0e2596cc34596f53aefaa4ee069fb9753",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "3:49": {
+      "reference": "3:49",
+      "sura": 3,
+      "aya": 49,
+      "sura_name_ar": "آل عمران",
+      "label_ar": "آل عمران 3:49",
+      "text": "وَرَسُولًا إِلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ أَنِّى قَدْ جِئْتُكُم بِـَٔايَةٍ مِّن رَّبِّكُمْ ۖ أَنِّىٓ أَخْلُقُ لَكُم مِّنَ ٱلطِّينِ كَهَيْـَٔةِ ٱلطَّيْرِ فَأَنفُخُ فِيهِ فَيَكُونُ طَيْرًۢا بِإِذْنِ ٱللَّهِ ۖ وَأُبْرِئُ ٱلْأَكْمَهَ وَٱلْأَبْرَصَ وَأُحْىِ ٱلْمَوْتَىٰ بِإِذْنِ ٱللَّهِ ۖ وَأُنَبِّئُكُم بِمَا تَأْكُلُونَ وَمَا تَدَّخِرُونَ فِى بُيُوتِكُمْ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَةً لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ",
+      "sha256_utf8": "7049eca591e0ab8cbbd39db75a5fafa7f4a25a6541d14ac7ae45c8241f579d6d",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "4:163": {
+      "reference": "4:163",
+      "sura": 4,
+      "aya": 163,
+      "sura_name_ar": "النساء",
+      "label_ar": "النساء 4:163",
+      "text": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍ وَٱلنَّبِيِّـۧنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَـٰعِيلَ وَإِسْحَـٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَـٰرُونَ وَسُلَيْمَـٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًا",
+      "sha256_utf8": "e31964f7b8703c730198fe587407b8b2eaaf72586551ebb1e66474ae2b754c02",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "4:171": {
+      "reference": "4:171",
+      "sura": 4,
+      "aya": 171,
+      "sura_name_ar": "النساء",
+      "label_ar": "النساء 4:171",
+      "text": "يَـٰٓأَهْلَ ٱلْكِتَـٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَـٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَـٰهٌ وَٰحِدٌ ۖ سُبْحَـٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌ ۘ لَّهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًا",
+      "sha256_utf8": "dd72d57651a1b41101fadf1623eecf89dcf0b75f1d9d5079f76830ea63747668",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "5:110": {
+      "reference": "5:110",
+      "sura": 5,
+      "aya": 110,
+      "sura_name_ar": "المائدة",
+      "label_ar": "المائدة 5:110",
+      "text": "إِذْ قَالَ ٱللَّهُ يَـٰعِيسَى ٱبْنَ مَرْيَمَ ٱذْكُرْ نِعْمَتِى عَلَيْكَ وَعَلَىٰ وَٰلِدَتِكَ إِذْ أَيَّدتُّكَ بِرُوحِ ٱلْقُدُسِ تُكَلِّمُ ٱلنَّاسَ فِى ٱلْمَهْدِ وَكَهْلًا ۖ وَإِذْ عَلَّمْتُكَ ٱلْكِتَـٰبَ وَٱلْحِكْمَةَ وَٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ ۖ وَإِذْ تَخْلُقُ مِنَ ٱلطِّينِ كَهَيْـَٔةِ ٱلطَّيْرِ بِإِذْنِى فَتَنفُخُ فِيهَا فَتَكُونُ طَيْرًۢا بِإِذْنِى ۖ وَتُبْرِئُ ٱلْأَكْمَهَ وَٱلْأَبْرَصَ بِإِذْنِى ۖ وَإِذْ تُخْرِجُ ٱلْمَوْتَىٰ بِإِذْنِى ۖ وَإِذْ كَفَفْتُ بَنِىٓ إِسْرَٰٓءِيلَ عَنكَ إِذْ جِئْتَهُم بِٱلْبَيِّنَـٰتِ فَقَالَ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ إِنْ هَـٰذَآ إِلَّا سِحْرٌ مُّبِينٌ",
+      "sha256_utf8": "9fc3eeeb3ece64dc5cdbaf27697f6d4053fad0566ba83aaba77baaf52e1e161f",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "6:84": {
+      "reference": "6:84",
+      "sura": 6,
+      "aya": 84,
+      "sura_name_ar": "الأنعام",
+      "label_ar": "الأنعام 6:84",
+      "text": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+      "sha256_utf8": "8669bf87551ec555b7b8fc36b8270d542d7e71db85712fa6bde08ec11e52b076",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "6:85": {
+      "reference": "6:85",
+      "sura": 6,
+      "aya": 85,
+      "sura_name_ar": "الأنعام",
+      "label_ar": "الأنعام 6:85",
+      "text": "وَزَكَرِيَّا وَيَحْيَىٰ وَعِيسَىٰ وَإِلْيَاسَ ۖ كُلٌّ مِّنَ ٱلصَّـٰلِحِينَ",
+      "sha256_utf8": "96cf73b07e3e4034528d4c9cd07ccb2955bd3dfe3852f58449884a7ecb25550a",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "6:86": {
+      "reference": "6:86",
+      "sura": 6,
+      "aya": 86,
+      "sura_name_ar": "الأنعام",
+      "label_ar": "الأنعام 6:86",
+      "text": "وَإِسْمَـٰعِيلَ وَٱلْيَسَعَ وَيُونُسَ وَلُوطًا ۚ وَكُلًّا فَضَّلْنَا عَلَى ٱلْعَـٰلَمِينَ",
+      "sha256_utf8": "50574840d689d35cada06b6bbe2280561fd09dd4180bd124e770c37bb3f132ee",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "6:89": {
+      "reference": "6:89",
+      "sura": 6,
+      "aya": 89,
+      "sura_name_ar": "الأنعام",
+      "label_ar": "الأنعام 6:89",
+      "text": "أُو۟لَـٰٓئِكَ ٱلَّذِينَ ءَاتَيْنَـٰهُمُ ٱلْكِتَـٰبَ وَٱلْحُكْمَ وَٱلنُّبُوَّةَ ۚ فَإِن يَكْفُرْ بِهَا هَـٰٓؤُلَآءِ فَقَدْ وَكَّلْنَا بِهَا قَوْمًا لَّيْسُوا۟ بِهَا بِكَـٰفِرِينَ",
+      "sha256_utf8": "61cb52a6055723a5d017452cca0adcc10b26c93ba035d036c6943b9bf6451284",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "7:59": {
+      "reference": "7:59",
+      "sura": 7,
+      "aya": 59,
+      "sura_name_ar": "الأعراف",
+      "label_ar": "الأعراف 7:59",
+      "text": "لَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِۦ فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَـٰهٍ غَيْرُهُۥٓ إِنِّىٓ أَخَافُ عَلَيْكُمْ عَذَابَ يَوْمٍ عَظِيمٍ",
+      "sha256_utf8": "d2e5cf0d9a13f7f6222ac2897068c54fdaf7715d552df81f71d46bc204b045b4",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "7:65": {
+      "reference": "7:65",
+      "sura": 7,
+      "aya": 65,
+      "sura_name_ar": "الأعراف",
+      "label_ar": "الأعراف 7:65",
+      "text": "۞ وَإِلَىٰ عَادٍ أَخَاهُمْ هُودًا ۗ قَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَـٰهٍ غَيْرُهُۥٓ ۚ أَفَلَا تَتَّقُونَ",
+      "sha256_utf8": "f2fd8d576665d87d09afed8c8d130ad22031790377fcf9e2e0cbb1d0330d22c9",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "7:73": {
+      "reference": "7:73",
+      "sura": 7,
+      "aya": 73,
+      "sura_name_ar": "الأعراف",
+      "label_ar": "الأعراف 7:73",
+      "text": "وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَـٰلِحًا ۗ قَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَـٰهٍ غَيْرُهُۥ ۖ قَدْ جَآءَتْكُم بَيِّنَةٌ مِّن رَّبِّكُمْ ۖ هَـٰذِهِۦ نَاقَةُ ٱللَّهِ لَكُمْ ءَايَةً ۖ فَذَرُوهَا تَأْكُلْ فِىٓ أَرْضِ ٱللَّهِ ۖ وَلَا تَمَسُّوهَا بِسُوٓءٍ فَيَأْخُذَكُمْ عَذَابٌ أَلِيمٌ",
+      "sha256_utf8": "3e3a654a7fb2b545d6b1ba457b280971e0ef4d52fda973d5263392172733c4c5",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "7:85": {
+      "reference": "7:85",
+      "sura": 7,
+      "aya": 85,
+      "sura_name_ar": "الأعراف",
+      "label_ar": "الأعراف 7:85",
+      "text": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًا ۗ قَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَـٰهٍ غَيْرُهُۥ ۖ قَدْ جَآءَتْكُم بَيِّنَةٌ مِّن رَّبِّكُمْ ۖ فَأَوْفُوا۟ ٱلْكَيْلَ وَٱلْمِيزَانَ وَلَا تَبْخَسُوا۟ ٱلنَّاسَ أَشْيَآءَهُمْ وَلَا تُفْسِدُوا۟ فِى ٱلْأَرْضِ بَعْدَ إِصْلَـٰحِهَا ۚ ذَٰلِكُمْ خَيْرٌ لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ",
+      "sha256_utf8": "2e6f329c82bb3264d4a678a05399ceaa622321c69c2622ae1d1a9296a5d41da6",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "11:37": {
+      "reference": "11:37",
+      "sura": 11,
+      "aya": 37,
+      "sura_name_ar": "هود",
+      "label_ar": "هود 11:37",
+      "text": "وَٱصْنَعِ ٱلْفُلْكَ بِأَعْيُنِنَا وَوَحْيِنَا وَلَا تُخَـٰطِبْنِى فِى ٱلَّذِينَ ظَلَمُوٓا۟ ۚ إِنَّهُم مُّغْرَقُونَ",
+      "sha256_utf8": "d01f8a4ecc555c2618d3021e29bec6a91b1c7ddf47f18e84aeea704ee3285074",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "11:40": {
+      "reference": "11:40",
+      "sura": 11,
+      "aya": 40,
+      "sura_name_ar": "هود",
+      "label_ar": "هود 11:40",
+      "text": "حَتَّىٰٓ إِذَا جَآءَ أَمْرُنَا وَفَارَ ٱلتَّنُّورُ قُلْنَا ٱحْمِلْ فِيهَا مِن كُلٍّ زَوْجَيْنِ ٱثْنَيْنِ وَأَهْلَكَ إِلَّا مَن سَبَقَ عَلَيْهِ ٱلْقَوْلُ وَمَنْ ءَامَنَ ۚ وَمَآ ءَامَنَ مَعَهُۥٓ إِلَّا قَلِيلٌ",
+      "sha256_utf8": "44a6d59183f540d200b71dc1ab28198bf216223750268a41a99bc9087814dd7e",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "11:41": {
+      "reference": "11:41",
+      "sura": 11,
+      "aya": 41,
+      "sura_name_ar": "هود",
+      "label_ar": "هود 11:41",
+      "text": "۞ وَقَالَ ٱرْكَبُوا۟ فِيهَا بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ إِنَّ رَبِّى لَغَفُورٌ رَّحِيمٌ",
+      "sha256_utf8": "ffd6276f607a63cfe9eaa2334606c58cf80fb1c1a5c3623691eb05368cf836cc",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "11:42": {
+      "reference": "11:42",
+      "sura": 11,
+      "aya": 42,
+      "sura_name_ar": "هود",
+      "label_ar": "هود 11:42",
+      "text": "وَهِىَ تَجْرِى بِهِمْ فِى مَوْجٍ كَٱلْجِبَالِ وَنَادَىٰ نُوحٌ ٱبْنَهُۥ وَكَانَ فِى مَعْزِلٍ يَـٰبُنَىَّ ٱرْكَب مَّعَنَا وَلَا تَكُن مَّعَ ٱلْكَـٰفِرِينَ",
+      "sha256_utf8": "4b06382a7fbb39332dc55413c00d8fbb412adc98118ff4853200e932341fbe85",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "11:44": {
+      "reference": "11:44",
+      "sura": 11,
+      "aya": 44,
+      "sura_name_ar": "هود",
+      "label_ar": "هود 11:44",
+      "text": "وَقِيلَ يَـٰٓأَرْضُ ٱبْلَعِى مَآءَكِ وَيَـٰسَمَآءُ أَقْلِعِى وَغِيضَ ٱلْمَآءُ وَقُضِىَ ٱلْأَمْرُ وَٱسْتَوَتْ عَلَى ٱلْجُودِىِّ ۖ وَقِيلَ بُعْدًا لِّلْقَوْمِ ٱلظَّـٰلِمِينَ",
+      "sha256_utf8": "7dbe31b636ec0e8fd19bb9480f353009a447a049af83862457929b3acd7c66d5",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "11:48": {
+      "reference": "11:48",
+      "sura": 11,
+      "aya": 48,
+      "sura_name_ar": "هود",
+      "label_ar": "هود 11:48",
+      "text": "قِيلَ يَـٰنُوحُ ٱهْبِطْ بِسَلَـٰمٍ مِّنَّا وَبَرَكَـٰتٍ عَلَيْكَ وَعَلَىٰٓ أُمَمٍ مِّمَّن مَّعَكَ ۚ وَأُمَمٌ سَنُمَتِّعُهُمْ ثُمَّ يَمَسُّهُم مِّنَّا عَذَابٌ أَلِيمٌ",
+      "sha256_utf8": "8a330164a550168799431e6363d995c7d28690acbe1093a54f6455e20ddc6629",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "11:58": {
+      "reference": "11:58",
+      "sura": 11,
+      "aya": 58,
+      "sura_name_ar": "هود",
+      "label_ar": "هود 11:58",
+      "text": "وَلَمَّا جَآءَ أَمْرُنَا نَجَّيْنَا هُودًا وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ بِرَحْمَةٍ مِّنَّا وَنَجَّيْنَـٰهُم مِّنْ عَذَابٍ غَلِيظٍ",
+      "sha256_utf8": "eaac938a1e6845a57525747a4de7b756c14d5696421ba5f8d02e33813baafb56",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "11:64": {
+      "reference": "11:64",
+      "sura": 11,
+      "aya": 64,
+      "sura_name_ar": "هود",
+      "label_ar": "هود 11:64",
+      "text": "وَيَـٰقَوْمِ هَـٰذِهِۦ نَاقَةُ ٱللَّهِ لَكُمْ ءَايَةً فَذَرُوهَا تَأْكُلْ فِىٓ أَرْضِ ٱللَّهِ وَلَا تَمَسُّوهَا بِسُوٓءٍ فَيَأْخُذَكُمْ عَذَابٌ قَرِيبٌ",
+      "sha256_utf8": "68e49a354400fb83ff82707ed8fbaf37e4ac679b227595c3564c4f769062b3f8",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "11:69": {
+      "reference": "11:69",
+      "sura": 11,
+      "aya": 69,
+      "sura_name_ar": "هود",
+      "label_ar": "هود 11:69",
+      "text": "وَلَقَدْ جَآءَتْ رُسُلُنَآ إِبْرَٰهِيمَ بِٱلْبُشْرَىٰ قَالُوا۟ سَلَـٰمًا ۖ قَالَ سَلَـٰمٌ ۖ فَمَا لَبِثَ أَن جَآءَ بِعِجْلٍ حَنِيذٍ",
+      "sha256_utf8": "2ff2af9b3f3eab3ec098e60b29f0e7f18730a99a1f4fa3ec296039ba64a829d3",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "11:71": {
+      "reference": "11:71",
+      "sura": 11,
+      "aya": 71,
+      "sura_name_ar": "هود",
+      "label_ar": "هود 11:71",
+      "text": "وَٱمْرَأَتُهُۥ قَآئِمَةٌ فَضَحِكَتْ فَبَشَّرْنَـٰهَا بِإِسْحَـٰقَ وَمِن وَرَآءِ إِسْحَـٰقَ يَعْقُوبَ",
+      "sha256_utf8": "99a50d5bea49a8f483764f3722482d05f59c822659b3897c7f6f9084f1827182",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "11:72": {
+      "reference": "11:72",
+      "sura": 11,
+      "aya": 72,
+      "sura_name_ar": "هود",
+      "label_ar": "هود 11:72",
+      "text": "قَالَتْ يَـٰوَيْلَتَىٰٓ ءَأَلِدُ وَأَنَا۠ عَجُوزٌ وَهَـٰذَا بَعْلِى شَيْخًا ۖ إِنَّ هَـٰذَا لَشَىْءٌ عَجِيبٌ",
+      "sha256_utf8": "71d7a5c6e845869803c903f6b8d50a4d0931c2efd090af259d73b265f28acd2d",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "11:73": {
+      "reference": "11:73",
+      "sura": 11,
+      "aya": 73,
+      "sura_name_ar": "هود",
+      "label_ar": "هود 11:73",
+      "text": "قَالُوٓا۟ أَتَعْجَبِينَ مِنْ أَمْرِ ٱللَّهِ ۖ رَحْمَتُ ٱللَّهِ وَبَرَكَـٰتُهُۥ عَلَيْكُمْ أَهْلَ ٱلْبَيْتِ ۚ إِنَّهُۥ حَمِيدٌ مَّجِيدٌ",
+      "sha256_utf8": "2ad8def136a4b4a8e0c550c7f2228d29e84a6db871f47df572972a3d435bb441",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "12:4": {
+      "reference": "12:4",
+      "sura": 12,
+      "aya": 4,
+      "sura_name_ar": "يوسف",
+      "label_ar": "يوسف 12:4",
+      "text": "إِذْ قَالَ يُوسُفُ لِأَبِيهِ يَـٰٓأَبَتِ إِنِّى رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا وَٱلشَّمْسَ وَٱلْقَمَرَ رَأَيْتُهُمْ لِى سَـٰجِدِينَ",
+      "sha256_utf8": "1807741d9a393c62062d7cf315b9b6cfe3e979604a9de22dd7b512ab853f9118",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "12:6": {
+      "reference": "12:6",
+      "sura": 12,
+      "aya": 6,
+      "sura_name_ar": "يوسف",
+      "label_ar": "يوسف 12:6",
+      "text": "وَكَذَٰلِكَ يَجْتَبِيكَ رَبُّكَ وَيُعَلِّمُكَ مِن تَأْوِيلِ ٱلْأَحَادِيثِ وَيُتِمُّ نِعْمَتَهُۥ عَلَيْكَ وَعَلَىٰٓ ءَالِ يَعْقُوبَ كَمَآ أَتَمَّهَا عَلَىٰٓ أَبَوَيْكَ مِن قَبْلُ إِبْرَٰهِيمَ وَإِسْحَـٰقَ ۚ إِنَّ رَبَّكَ عَلِيمٌ حَكِيمٌ",
+      "sha256_utf8": "31783fc43342b9b42be146b2bbffecfee5d89cef6c1a68c4f266e4e24786ac9d",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "12:7": {
+      "reference": "12:7",
+      "sura": 12,
+      "aya": 7,
+      "sura_name_ar": "يوسف",
+      "label_ar": "يوسف 12:7",
+      "text": "۞ لَّقَدْ كَانَ فِى يُوسُفَ وَإِخْوَتِهِۦٓ ءَايَـٰتٌ لِّلسَّآئِلِينَ",
+      "sha256_utf8": "f8b58ba664d4c2627cb48d33f29b34dcf58fa55b06c82e9eaa63ac8f2294dc50",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "12:38": {
+      "reference": "12:38",
+      "sura": 12,
+      "aya": 38,
+      "sura_name_ar": "يوسف",
+      "label_ar": "يوسف 12:38",
+      "text": "وَٱتَّبَعْتُ مِلَّةَ ءَابَآءِىٓ إِبْرَٰهِيمَ وَإِسْحَـٰقَ وَيَعْقُوبَ ۚ مَا كَانَ لَنَآ أَن نُّشْرِكَ بِٱللَّهِ مِن شَىْءٍ ۚ ذَٰلِكَ مِن فَضْلِ ٱللَّهِ عَلَيْنَا وَعَلَى ٱلنَّاسِ وَلَـٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَشْكُرُونَ",
+      "sha256_utf8": "75c568d130de8dc316b95410304b34a2859969128b83114da3cfe9f118a1ee0b",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "12:68": {
+      "reference": "12:68",
+      "sura": 12,
+      "aya": 68,
+      "sura_name_ar": "يوسف",
+      "label_ar": "يوسف 12:68",
+      "text": "وَلَمَّا دَخَلُوا۟ مِنْ حَيْثُ أَمَرَهُمْ أَبُوهُم مَّا كَانَ يُغْنِى عَنْهُم مِّنَ ٱللَّهِ مِن شَىْءٍ إِلَّا حَاجَةً فِى نَفْسِ يَعْقُوبَ قَضَىٰهَا ۚ وَإِنَّهُۥ لَذُو عِلْمٍ لِّمَا عَلَّمْنَـٰهُ وَلَـٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+      "sha256_utf8": "cd17d6cea7bde020237e4acc0d6ccecc1629dea438236485ef0aa8b174e14ed5",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "12:84": {
+      "reference": "12:84",
+      "sura": 12,
+      "aya": 84,
+      "sura_name_ar": "يوسف",
+      "label_ar": "يوسف 12:84",
+      "text": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌ",
+      "sha256_utf8": "81e53c884fa51d38d321c70f8bc957ca02757594f29a218683c9262bd619f375",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "12:93": {
+      "reference": "12:93",
+      "sura": 12,
+      "aya": 93,
+      "sura_name_ar": "يوسف",
+      "label_ar": "يوسف 12:93",
+      "text": "ٱذْهَبُوا۟ بِقَمِيصِى هَـٰذَا فَأَلْقُوهُ عَلَىٰ وَجْهِ أَبِى يَأْتِ بَصِيرًا وَأْتُونِى بِأَهْلِكُمْ أَجْمَعِينَ",
+      "sha256_utf8": "f49be4fda0fb1cee3722f0d0f6d632571b386c931f625812d14fca9fd0a8efc6",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "12:94": {
+      "reference": "12:94",
+      "sura": 12,
+      "aya": 94,
+      "sura_name_ar": "يوسف",
+      "label_ar": "يوسف 12:94",
+      "text": "وَلَمَّا فَصَلَتِ ٱلْعِيرُ قَالَ أَبُوهُمْ إِنِّى لَأَجِدُ رِيحَ يُوسُفَ ۖ لَوْلَآ أَن تُفَنِّدُونِ",
+      "sha256_utf8": "303d7b15f324e7afca686c8ada9cb8b1ddbf53d345e7835166857e54701822d6",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "12:96": {
+      "reference": "12:96",
+      "sura": 12,
+      "aya": 96,
+      "sura_name_ar": "يوسف",
+      "label_ar": "يوسف 12:96",
+      "text": "فَلَمَّآ أَن جَآءَ ٱلْبَشِيرُ أَلْقَىٰهُ عَلَىٰ وَجْهِهِۦ فَٱرْتَدَّ بَصِيرًا ۖ قَالَ أَلَمْ أَقُل لَّكُمْ إِنِّىٓ أَعْلَمُ مِنَ ٱللَّهِ مَا لَا تَعْلَمُونَ",
+      "sha256_utf8": "dc5aa74dc6031dfafef73627d45c3cfa588165847a2ec18c1ddc7f0df2ae5ba5",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "17:88": {
+      "reference": "17:88",
+      "sura": 17,
+      "aya": 88,
+      "sura_name_ar": "الإسراء",
+      "label_ar": "الإسراء 17:88",
+      "text": "قُل لَّئِنِ ٱجْتَمَعَتِ ٱلْإِنسُ وَٱلْجِنُّ عَلَىٰٓ أَن يَأْتُوا۟ بِمِثْلِ هَـٰذَا ٱلْقُرْءَانِ لَا يَأْتُونَ بِمِثْلِهِۦ وَلَوْ كَانَ بَعْضُهُمْ لِبَعْضٍ ظَهِيرًا",
+      "sha256_utf8": "52ee87570cb2680db44564a37e692bb5d0e954d670c61d8be96a0334ac6dd2bd",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:7": {
+      "reference": "19:7",
+      "sura": 19,
+      "aya": 7,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:7",
+      "text": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّا",
+      "sha256_utf8": "1c4cffe84f9c9beca532f14d9f887e5148f52c38892324a592fd109326c1eb78",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:8": {
+      "reference": "19:8",
+      "sura": 19,
+      "aya": 8,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:8",
+      "text": "قَالَ رَبِّ أَنَّىٰ يَكُونُ لِى غُلَـٰمٌ وَكَانَتِ ٱمْرَأَتِى عَاقِرًا وَقَدْ بَلَغْتُ مِنَ ٱلْكِبَرِ عِتِيًّا",
+      "sha256_utf8": "1f9a1af9fe85a763192423462f88a1a06ef9b1c4c6fb00acf70caf4ff62d42e4",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:9": {
+      "reference": "19:9",
+      "sura": 19,
+      "aya": 9,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:9",
+      "text": "قَالَ كَذَٰلِكَ قَالَ رَبُّكَ هُوَ عَلَىَّ هَيِّنٌ وَقَدْ خَلَقْتُكَ مِن قَبْلُ وَلَمْ تَكُ شَيْـًٔا",
+      "sha256_utf8": "5b7e7d8468278bd109597e3189ec4a7f33d7706dd88b95e864afe56eaf84c73f",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:10": {
+      "reference": "19:10",
+      "sura": 19,
+      "aya": 10,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:10",
+      "text": "قَالَ رَبِّ ٱجْعَل لِّىٓ ءَايَةً ۚ قَالَ ءَايَتُكَ أَلَّا تُكَلِّمَ ٱلنَّاسَ ثَلَـٰثَ لَيَالٍ سَوِيًّا",
+      "sha256_utf8": "83f795be06281b5f5e3c246ff87663e33058c18dca3c1a9361dc1d88dc35292c",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:12": {
+      "reference": "19:12",
+      "sura": 19,
+      "aya": 12,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:12",
+      "text": "يَـٰيَحْيَىٰ خُذِ ٱلْكِتَـٰبَ بِقُوَّةٍ ۖ وَءَاتَيْنَـٰهُ ٱلْحُكْمَ صَبِيًّا",
+      "sha256_utf8": "912aab74059be640c132099159d70fea8aa0cd1a2c1224cb9e5c82dab57f9161",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:29": {
+      "reference": "19:29",
+      "sura": 19,
+      "aya": 29,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:29",
+      "text": "فَأَشَارَتْ إِلَيْهِ ۖ قَالُوا۟ كَيْفَ نُكَلِّمُ مَن كَانَ فِى ٱلْمَهْدِ صَبِيًّا",
+      "sha256_utf8": "1358a018e6077ee6595f08ca951189596780bd4f12f2241505e6de6f2323886a",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:30": {
+      "reference": "19:30",
+      "sura": 19,
+      "aya": 30,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:30",
+      "text": "قَالَ إِنِّى عَبْدُ ٱللَّهِ ءَاتَىٰنِىَ ٱلْكِتَـٰبَ وَجَعَلَنِى نَبِيًّا",
+      "sha256_utf8": "7409cffcc0f335164a08b5766a74080dbdbf240f2402fe45f9bbd44fd4a5c977",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:34": {
+      "reference": "19:34",
+      "sura": 19,
+      "aya": 34,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:34",
+      "text": "ذَٰلِكَ عِيسَى ٱبْنُ مَرْيَمَ ۚ قَوْلَ ٱلْحَقِّ ٱلَّذِى فِيهِ يَمْتَرُونَ",
+      "sha256_utf8": "71536a9d7b1e340b9cb5182f6a7b992fd57666d8fc1510311c18fcffe393f995",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:41": {
+      "reference": "19:41",
+      "sura": 19,
+      "aya": 41,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:41",
+      "text": "وَٱذْكُرْ فِى ٱلْكِتَـٰبِ إِبْرَٰهِيمَ ۚ إِنَّهُۥ كَانَ صِدِّيقًا نَّبِيًّا",
+      "sha256_utf8": "8d17de79f2f3f0dc8cbcd0db500afe295c33df73552fb5eda123515f896ddc52",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:49": {
+      "reference": "19:49",
+      "sura": 19,
+      "aya": 49,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:49",
+      "text": "فَلَمَّا ٱعْتَزَلَهُمْ وَمَا يَعْبُدُونَ مِن دُونِ ٱللَّهِ وَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۖ وَكُلًّا جَعَلْنَا نَبِيًّا",
+      "sha256_utf8": "b2ac26388f4ba8612e75769fd4cffd6f747db06e7981054f36508d43663f2421",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:51": {
+      "reference": "19:51",
+      "sura": 19,
+      "aya": 51,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:51",
+      "text": "وَٱذْكُرْ فِى ٱلْكِتَـٰبِ مُوسَىٰٓ ۚ إِنَّهُۥ كَانَ مُخْلَصًا وَكَانَ رَسُولًا نَّبِيًّا",
+      "sha256_utf8": "2f8d02db2fc275df99aa145aa744a3397fc8290eba61555b98a51d405a4d4666",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:53": {
+      "reference": "19:53",
+      "sura": 19,
+      "aya": 53,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:53",
+      "text": "وَوَهَبْنَا لَهُۥ مِن رَّحْمَتِنَآ أَخَاهُ هَـٰرُونَ نَبِيًّا",
+      "sha256_utf8": "1672ed287dac93df3c174282faf8db4d12ee13772b22c884eb85928fe0a4fe63",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:54": {
+      "reference": "19:54",
+      "sura": 19,
+      "aya": 54,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:54",
+      "text": "وَٱذْكُرْ فِى ٱلْكِتَـٰبِ إِسْمَـٰعِيلَ ۚ إِنَّهُۥ كَانَ صَادِقَ ٱلْوَعْدِ وَكَانَ رَسُولًا نَّبِيًّا",
+      "sha256_utf8": "c9770cb021a98675ed80c6eb6055b525596d13b00e9c68cd886300d198802e95",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:55": {
+      "reference": "19:55",
+      "sura": 19,
+      "aya": 55,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:55",
+      "text": "وَكَانَ يَأْمُرُ أَهْلَهُۥ بِٱلصَّلَوٰةِ وَٱلزَّكَوٰةِ وَكَانَ عِندَ رَبِّهِۦ مَرْضِيًّا",
+      "sha256_utf8": "d6d64b947b96a3682272eb5c166da9f81f90f80163a0623bf16556b7b2f21b84",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:56": {
+      "reference": "19:56",
+      "sura": 19,
+      "aya": 56,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:56",
+      "text": "وَٱذْكُرْ فِى ٱلْكِتَـٰبِ إِدْرِيسَ ۚ إِنَّهُۥ كَانَ صِدِّيقًا نَّبِيًّا",
+      "sha256_utf8": "40768d102c99294fdda3414817ed09b2336e74f2e66611d8e240c5da90283af0",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "19:57": {
+      "reference": "19:57",
+      "sura": 19,
+      "aya": 57,
+      "sura_name_ar": "مريم",
+      "label_ar": "مريم 19:57",
+      "text": "وَرَفَعْنَـٰهُ مَكَانًا عَلِيًّا",
+      "sha256_utf8": "65166689b499af9b02f07deeadaffaef6f2b62f957a43523ccd2ef04ba781136",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "20:17": {
+      "reference": "20:17",
+      "sura": 20,
+      "aya": 17,
+      "sura_name_ar": "طه",
+      "label_ar": "طه 20:17",
+      "text": "وَمَا تِلْكَ بِيَمِينِكَ يَـٰمُوسَىٰ",
+      "sha256_utf8": "02f2d08ea447c831c847361087f5029f52176632e0e73b450716353956fd1aef",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "20:18": {
+      "reference": "20:18",
+      "sura": 20,
+      "aya": 18,
+      "sura_name_ar": "طه",
+      "label_ar": "طه 20:18",
+      "text": "قَالَ هِىَ عَصَاىَ أَتَوَكَّؤُا۟ عَلَيْهَا وَأَهُشُّ بِهَا عَلَىٰ غَنَمِى وَلِىَ فِيهَا مَـَٔارِبُ أُخْرَىٰ",
+      "sha256_utf8": "d0c888e7b647b04380a94c4e3ef2f6b984cd2f0676e432493dd240d7763935d0",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "20:19": {
+      "reference": "20:19",
+      "sura": 20,
+      "aya": 19,
+      "sura_name_ar": "طه",
+      "label_ar": "طه 20:19",
+      "text": "قَالَ أَلْقِهَا يَـٰمُوسَىٰ",
+      "sha256_utf8": "113ca61ad4fbfb6b5a42a6741bd86c1f0ad18701b13b66dbb588180baaf60fe6",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "20:20": {
+      "reference": "20:20",
+      "sura": 20,
+      "aya": 20,
+      "sura_name_ar": "طه",
+      "label_ar": "طه 20:20",
+      "text": "فَأَلْقَىٰهَا فَإِذَا هِىَ حَيَّةٌ تَسْعَىٰ",
+      "sha256_utf8": "ec533faa70a99993e7da55815cf64e25104ad456612242ad094095adac6281b8",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "20:21": {
+      "reference": "20:21",
+      "sura": 20,
+      "aya": 21,
+      "sura_name_ar": "طه",
+      "label_ar": "طه 20:21",
+      "text": "قَالَ خُذْهَا وَلَا تَخَفْ ۖ سَنُعِيدُهَا سِيرَتَهَا ٱلْأُولَىٰ",
+      "sha256_utf8": "0293dd814b97d876a88f06d23431b7d7ae19a1a0075de52a0de03a7d686baf0c",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "20:22": {
+      "reference": "20:22",
+      "sura": 20,
+      "aya": 22,
+      "sura_name_ar": "طه",
+      "label_ar": "طه 20:22",
+      "text": "وَٱضْمُمْ يَدَكَ إِلَىٰ جَنَاحِكَ تَخْرُجْ بَيْضَآءَ مِنْ غَيْرِ سُوٓءٍ ءَايَةً أُخْرَىٰ",
+      "sha256_utf8": "0548e9579b77448161c255550dcc319d636b9c5957aa7402e38dedc3b8499db5",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "20:23": {
+      "reference": "20:23",
+      "sura": 20,
+      "aya": 23,
+      "sura_name_ar": "طه",
+      "label_ar": "طه 20:23",
+      "text": "لِنُرِيَكَ مِنْ ءَايَـٰتِنَا ٱلْكُبْرَى",
+      "sha256_utf8": "bbb81e499eef442d1322a014d7f644d1f0f0d3dbe9f74d856b1b5235604ce7e3",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "20:30": {
+      "reference": "20:30",
+      "sura": 20,
+      "aya": 30,
+      "sura_name_ar": "طه",
+      "label_ar": "طه 20:30",
+      "text": "هَـٰرُونَ أَخِى",
+      "sha256_utf8": "7fa02efa47e4f842a46dd1464f71c4f15f0dc04bc843ee07cd89493e35dcdf86",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "20:122": {
+      "reference": "20:122",
+      "sura": 20,
+      "aya": 122,
+      "sura_name_ar": "طه",
+      "label_ar": "طه 20:122",
+      "text": "ثُمَّ ٱجْتَبَـٰهُ رَبُّهُۥ فَتَابَ عَلَيْهِ وَهَدَىٰ",
+      "sha256_utf8": "04524136207b30353dcf25b9a64474756daf39a5d14f07de3b47abfff305ea36",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "21:48": {
+      "reference": "21:48",
+      "sura": 21,
+      "aya": 48,
+      "sura_name_ar": "الأنبياء",
+      "label_ar": "الأنبياء 21:48",
+      "text": "وَلَقَدْ ءَاتَيْنَا مُوسَىٰ وَهَـٰرُونَ ٱلْفُرْقَانَ وَضِيَآءً وَذِكْرًا لِّلْمُتَّقِينَ",
+      "sha256_utf8": "fa1eb03db443449768e7d4a6dafab5b1235df2d972105ad7c7ac279f59db10f4",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "21:68": {
+      "reference": "21:68",
+      "sura": 21,
+      "aya": 68,
+      "sura_name_ar": "الأنبياء",
+      "label_ar": "الأنبياء 21:68",
+      "text": "قَالُوا۟ حَرِّقُوهُ وَٱنصُرُوٓا۟ ءَالِهَتَكُمْ إِن كُنتُمْ فَـٰعِلِينَ",
+      "sha256_utf8": "00fd77eb587d92cee64d211d03d14f74ffc7757ca45d593a9417ceff5eef967f",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "21:69": {
+      "reference": "21:69",
+      "sura": 21,
+      "aya": 69,
+      "sura_name_ar": "الأنبياء",
+      "label_ar": "الأنبياء 21:69",
+      "text": "قُلْنَا يَـٰنَارُ كُونِى بَرْدًا وَسَلَـٰمًا عَلَىٰٓ إِبْرَٰهِيمَ",
+      "sha256_utf8": "cd7619eb44614e4862244c393eae090de1b6b436f09e259ba2eedca1ad34bdc9",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "21:70": {
+      "reference": "21:70",
+      "sura": 21,
+      "aya": 70,
+      "sura_name_ar": "الأنبياء",
+      "label_ar": "الأنبياء 21:70",
+      "text": "وَأَرَادُوا۟ بِهِۦ كَيْدًا فَجَعَلْنَـٰهُمُ ٱلْأَخْسَرِينَ",
+      "sha256_utf8": "24daa9079e42b47cf2e1ebdbd2a68a4f9deb9d25bc592742b2043ee54b2ae66b",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "21:79": {
+      "reference": "21:79",
+      "sura": 21,
+      "aya": 79,
+      "sura_name_ar": "الأنبياء",
+      "label_ar": "الأنبياء 21:79",
+      "text": "فَفَهَّمْنَـٰهَا سُلَيْمَـٰنَ ۚ وَكُلًّا ءَاتَيْنَا حُكْمًا وَعِلْمًا ۚ وَسَخَّرْنَا مَعَ دَاوُۥدَ ٱلْجِبَالَ يُسَبِّحْنَ وَٱلطَّيْرَ ۚ وَكُنَّا فَـٰعِلِينَ",
+      "sha256_utf8": "712145a0fddc37618c9131b21cdd52863ba5b0bb9d867ecd464c181ad3c29326",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "21:81": {
+      "reference": "21:81",
+      "sura": 21,
+      "aya": 81,
+      "sura_name_ar": "الأنبياء",
+      "label_ar": "الأنبياء 21:81",
+      "text": "وَلِسُلَيْمَـٰنَ ٱلرِّيحَ عَاصِفَةً تَجْرِى بِأَمْرِهِۦٓ إِلَى ٱلْأَرْضِ ٱلَّتِى بَـٰرَكْنَا فِيهَا ۚ وَكُنَّا بِكُلِّ شَىْءٍ عَـٰلِمِينَ",
+      "sha256_utf8": "576ecba77dc6e8b8839453fa14d8de3f1a8feace4a912d6e70718746a5a61a89",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "21:83": {
+      "reference": "21:83",
+      "sura": 21,
+      "aya": 83,
+      "sura_name_ar": "الأنبياء",
+      "label_ar": "الأنبياء 21:83",
+      "text": "۞ وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+      "sha256_utf8": "33da4127df8eb25f5f1add0b6c4d4e2d6fbfd9471f394ec7300ac798ad0e8b1c",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "21:84": {
+      "reference": "21:84",
+      "sura": 21,
+      "aya": 84,
+      "sura_name_ar": "الأنبياء",
+      "label_ar": "الأنبياء 21:84",
+      "text": "فَٱسْتَجَبْنَا لَهُۥ فَكَشَفْنَا مَا بِهِۦ مِن ضُرٍّ ۖ وَءَاتَيْنَـٰهُ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةً مِّنْ عِندِنَا وَذِكْرَىٰ لِلْعَـٰبِدِينَ",
+      "sha256_utf8": "e261b859400619cdb180ecc5321a0aeccb99ad225da58900385ea97c408f07eb",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "21:85": {
+      "reference": "21:85",
+      "sura": 21,
+      "aya": 85,
+      "sura_name_ar": "الأنبياء",
+      "label_ar": "الأنبياء 21:85",
+      "text": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّ مِّنَ ٱلصَّـٰبِرِينَ",
+      "sha256_utf8": "83617f8fea56e4d88c64bff89e1fbb9279e36db0014308c1a333d1ff744023fe",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "21:86": {
+      "reference": "21:86",
+      "sura": 21,
+      "aya": 86,
+      "sura_name_ar": "الأنبياء",
+      "label_ar": "الأنبياء 21:86",
+      "text": "وَأَدْخَلْنَـٰهُمْ فِى رَحْمَتِنَآ ۖ إِنَّهُم مِّنَ ٱلصَّـٰلِحِينَ",
+      "sha256_utf8": "3e5a6106d6099e7f4792fdf57be7584d7c90ccd1866c95523e1d14f53efb9d5b",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "26:61": {
+      "reference": "26:61",
+      "sura": 26,
+      "aya": 61,
+      "sura_name_ar": "الشعراء",
+      "label_ar": "الشعراء 26:61",
+      "text": "فَلَمَّا تَرَٰٓءَا ٱلْجَمْعَانِ قَالَ أَصْحَـٰبُ مُوسَىٰٓ إِنَّا لَمُدْرَكُونَ",
+      "sha256_utf8": "2e0632fdf7dfb0534bd8ead8395437e4ca8cc18f7639558f380b01eeb1491f5a",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "26:62": {
+      "reference": "26:62",
+      "sura": 26,
+      "aya": 62,
+      "sura_name_ar": "الشعراء",
+      "label_ar": "الشعراء 26:62",
+      "text": "قَالَ كَلَّآ ۖ إِنَّ مَعِىَ رَبِّى سَيَهْدِينِ",
+      "sha256_utf8": "1cee792a28512ae5e549d984a895a8e885f52d229c8c91637ba4de89b5a9f095",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "26:63": {
+      "reference": "26:63",
+      "sura": 26,
+      "aya": 63,
+      "sura_name_ar": "الشعراء",
+      "label_ar": "الشعراء 26:63",
+      "text": "فَأَوْحَيْنَآ إِلَىٰ مُوسَىٰٓ أَنِ ٱضْرِب بِّعَصَاكَ ٱلْبَحْرَ ۖ فَٱنفَلَقَ فَكَانَ كُلُّ فِرْقٍ كَٱلطَّوْدِ ٱلْعَظِيمِ",
+      "sha256_utf8": "d625b951ef6cc09c09f4ed511252a73583120f6d57c8da9fa880e3a6bd0249d9",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "26:64": {
+      "reference": "26:64",
+      "sura": 26,
+      "aya": 64,
+      "sura_name_ar": "الشعراء",
+      "label_ar": "الشعراء 26:64",
+      "text": "وَأَزْلَفْنَا ثَمَّ ٱلْـَٔاخَرِينَ",
+      "sha256_utf8": "e3fbe84a1ee8611d031f9ea103ecede03c5c6bf37e7952ade5b2c5f93cbd84ab",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "26:65": {
+      "reference": "26:65",
+      "sura": 26,
+      "aya": 65,
+      "sura_name_ar": "الشعراء",
+      "label_ar": "الشعراء 26:65",
+      "text": "وَأَنجَيْنَا مُوسَىٰ وَمَن مَّعَهُۥٓ أَجْمَعِينَ",
+      "sha256_utf8": "13e952ebec0715d3a184a3c55b752b609d543920698a333ac890d286219c9ddb",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "26:66": {
+      "reference": "26:66",
+      "sura": 26,
+      "aya": 66,
+      "sura_name_ar": "الشعراء",
+      "label_ar": "الشعراء 26:66",
+      "text": "ثُمَّ أَغْرَقْنَا ٱلْـَٔاخَرِينَ",
+      "sha256_utf8": "b0c9b489f9d8c539e9531b9567c5ef6e8d45cece1f8dfbffd9992a74a0b354f5",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "26:124": {
+      "reference": "26:124",
+      "sura": 26,
+      "aya": 124,
+      "sura_name_ar": "الشعراء",
+      "label_ar": "الشعراء 26:124",
+      "text": "إِذْ قَالَ لَهُمْ أَخُوهُمْ هُودٌ أَلَا تَتَّقُونَ",
+      "sha256_utf8": "7cc520deb4e1cce77221424c3b6a7e84a653b4800a982646a0f5096a0f574038",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "26:125": {
+      "reference": "26:125",
+      "sura": 26,
+      "aya": 125,
+      "sura_name_ar": "الشعراء",
+      "label_ar": "الشعراء 26:125",
+      "text": "إِنِّى لَكُمْ رَسُولٌ أَمِينٌ",
+      "sha256_utf8": "d601f887c617a134be85c5f6c3e72ec0441626c08786bc286aba974b2e1005aa",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "26:142": {
+      "reference": "26:142",
+      "sura": 26,
+      "aya": 142,
+      "sura_name_ar": "الشعراء",
+      "label_ar": "الشعراء 26:142",
+      "text": "إِذْ قَالَ لَهُمْ أَخُوهُمْ صَـٰلِحٌ أَلَا تَتَّقُونَ",
+      "sha256_utf8": "a8b4d1f35a5d5c625a946f05281b1591284aac3e0359740aa2d5873fa3d37bc7",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "26:143": {
+      "reference": "26:143",
+      "sura": 26,
+      "aya": 143,
+      "sura_name_ar": "الشعراء",
+      "label_ar": "الشعراء 26:143",
+      "text": "إِنِّى لَكُمْ رَسُولٌ أَمِينٌ",
+      "sha256_utf8": "d601f887c617a134be85c5f6c3e72ec0441626c08786bc286aba974b2e1005aa",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "26:155": {
+      "reference": "26:155",
+      "sura": 26,
+      "aya": 155,
+      "sura_name_ar": "الشعراء",
+      "label_ar": "الشعراء 26:155",
+      "text": "قَالَ هَـٰذِهِۦ نَاقَةٌ لَّهَا شِرْبٌ وَلَكُمْ شِرْبُ يَوْمٍ مَّعْلُومٍ",
+      "sha256_utf8": "5626da3c49a1ffb84abb9ee2349dcd6a675436c04c4f45385e4b0e851d194780",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "26:177": {
+      "reference": "26:177",
+      "sura": 26,
+      "aya": 177,
+      "sura_name_ar": "الشعراء",
+      "label_ar": "الشعراء 26:177",
+      "text": "إِذْ قَالَ لَهُمْ شُعَيْبٌ أَلَا تَتَّقُونَ",
+      "sha256_utf8": "42677481c7362d6f15b1ca90c9f6ae21a12d97ad24a99b7b3dcd6e8d09fb28c4",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "26:178": {
+      "reference": "26:178",
+      "sura": 26,
+      "aya": 178,
+      "sura_name_ar": "الشعراء",
+      "label_ar": "الشعراء 26:178",
+      "text": "إِنِّى لَكُمْ رَسُولٌ أَمِينٌ",
+      "sha256_utf8": "d601f887c617a134be85c5f6c3e72ec0441626c08786bc286aba974b2e1005aa",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "27:16": {
+      "reference": "27:16",
+      "sura": 27,
+      "aya": 16,
+      "sura_name_ar": "النمل",
+      "label_ar": "النمل 27:16",
+      "text": "وَوَرِثَ سُلَيْمَـٰنُ دَاوُۥدَ ۖ وَقَالَ يَـٰٓأَيُّهَا ٱلنَّاسُ عُلِّمْنَا مَنطِقَ ٱلطَّيْرِ وَأُوتِينَا مِن كُلِّ شَىْءٍ ۖ إِنَّ هَـٰذَا لَهُوَ ٱلْفَضْلُ ٱلْمُبِينُ",
+      "sha256_utf8": "ee2036945791b636ccc6c8fea3f39c1fa938fac821e7b2929784aba95d6eb5ef",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "27:17": {
+      "reference": "27:17",
+      "sura": 27,
+      "aya": 17,
+      "sura_name_ar": "النمل",
+      "label_ar": "النمل 27:17",
+      "text": "وَحُشِرَ لِسُلَيْمَـٰنَ جُنُودُهُۥ مِنَ ٱلْجِنِّ وَٱلْإِنسِ وَٱلطَّيْرِ فَهُمْ يُوزَعُونَ",
+      "sha256_utf8": "562c569fb8ebffcca0923e4e227bef803cc76c4a0efa942260b9ef5f822ca7e3",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "27:18": {
+      "reference": "27:18",
+      "sura": 27,
+      "aya": 18,
+      "sura_name_ar": "النمل",
+      "label_ar": "النمل 27:18",
+      "text": "حَتَّىٰٓ إِذَآ أَتَوْا۟ عَلَىٰ وَادِ ٱلنَّمْلِ قَالَتْ نَمْلَةٌ يَـٰٓأَيُّهَا ٱلنَّمْلُ ٱدْخُلُوا۟ مَسَـٰكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَـٰنُ وَجُنُودُهُۥ وَهُمْ لَا يَشْعُرُونَ",
+      "sha256_utf8": "254e04eb036f563fd8d1dfad80e150e458a9b4abc89488bba1f89ae3613d2f24",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "27:19": {
+      "reference": "27:19",
+      "sura": 27,
+      "aya": 19,
+      "sura_name_ar": "النمل",
+      "label_ar": "النمل 27:19",
+      "text": "فَتَبَسَّمَ ضَاحِكًا مِّن قَوْلِهَا وَقَالَ رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَـٰلِحًا تَرْضَىٰهُ وَأَدْخِلْنِى بِرَحْمَتِكَ فِى عِبَادِكَ ٱلصَّـٰلِحِينَ",
+      "sha256_utf8": "569899a31cdd34c316ad791be8a2bd48580418d453af7a35bf8eeb98a2b1ff77",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "27:20": {
+      "reference": "27:20",
+      "sura": 27,
+      "aya": 20,
+      "sura_name_ar": "النمل",
+      "label_ar": "النمل 27:20",
+      "text": "وَتَفَقَّدَ ٱلطَّيْرَ فَقَالَ مَا لِىَ لَآ أَرَى ٱلْهُدْهُدَ أَمْ كَانَ مِنَ ٱلْغَآئِبِينَ",
+      "sha256_utf8": "64270e00baa2fc3da38737fb97b5d39e696df1485e4a0feeaa1b391fdd3547ce",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "27:21": {
+      "reference": "27:21",
+      "sura": 27,
+      "aya": 21,
+      "sura_name_ar": "النمل",
+      "label_ar": "النمل 27:21",
+      "text": "لَأُعَذِّبَنَّهُۥ عَذَابًا شَدِيدًا أَوْ لَأَا۟ذْبَحَنَّهُۥٓ أَوْ لَيَأْتِيَنِّى بِسُلْطَـٰنٍ مُّبِينٍ",
+      "sha256_utf8": "c00c61a5bbe35d3b5935cc55a12b424565b63ed6cc565321eb0b9c976577e556",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "27:22": {
+      "reference": "27:22",
+      "sura": 27,
+      "aya": 22,
+      "sura_name_ar": "النمل",
+      "label_ar": "النمل 27:22",
+      "text": "فَمَكَثَ غَيْرَ بَعِيدٍ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍ يَقِينٍ",
+      "sha256_utf8": "3be117d92c5b542fd0d2e7473fbe51ac68e5c4946862fdfd26519081112d854a",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "27:23": {
+      "reference": "27:23",
+      "sura": 27,
+      "aya": 23,
+      "sura_name_ar": "النمل",
+      "label_ar": "النمل 27:23",
+      "text": "إِنِّى وَجَدتُّ ٱمْرَأَةً تَمْلِكُهُمْ وَأُوتِيَتْ مِن كُلِّ شَىْءٍ وَلَهَا عَرْشٌ عَظِيمٌ",
+      "sha256_utf8": "40f338f0f86833a88e56de633e8fb7d796d2e7ec3eb1e6bfb69cb8fec686e375",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "27:27": {
+      "reference": "27:27",
+      "sura": 27,
+      "aya": 27,
+      "sura_name_ar": "النمل",
+      "label_ar": "النمل 27:27",
+      "text": "۞ قَالَ سَنَنظُرُ أَصَدَقْتَ أَمْ كُنتَ مِنَ ٱلْكَـٰذِبِينَ",
+      "sha256_utf8": "d006f36abc189919cee00106573ead2a664e9832db11ac9711f3bbbb29798e20",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "27:28": {
+      "reference": "27:28",
+      "sura": 27,
+      "aya": 28,
+      "sura_name_ar": "النمل",
+      "label_ar": "النمل 27:28",
+      "text": "ٱذْهَب بِّكِتَـٰبِى هَـٰذَا فَأَلْقِهْ إِلَيْهِمْ ثُمَّ تَوَلَّ عَنْهُمْ فَٱنظُرْ مَاذَا يَرْجِعُونَ",
+      "sha256_utf8": "f478015d1ea1321038d564a4c751d00543ac28aeb452b8885bc0f246644a2056",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "27:38": {
+      "reference": "27:38",
+      "sura": 27,
+      "aya": 38,
+      "sura_name_ar": "النمل",
+      "label_ar": "النمل 27:38",
+      "text": "قَالَ يَـٰٓأَيُّهَا ٱلْمَلَؤُا۟ أَيُّكُمْ يَأْتِينِى بِعَرْشِهَا قَبْلَ أَن يَأْتُونِى مُسْلِمِينَ",
+      "sha256_utf8": "2c4d658a9a311d6c5fe8efb248e2a490b40426e9b588b99c8125245c81639fcd",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "27:39": {
+      "reference": "27:39",
+      "sura": 27,
+      "aya": 39,
+      "sura_name_ar": "النمل",
+      "label_ar": "النمل 27:39",
+      "text": "قَالَ عِفْرِيتٌ مِّنَ ٱلْجِنِّ أَنَا۠ ءَاتِيكَ بِهِۦ قَبْلَ أَن تَقُومَ مِن مَّقَامِكَ ۖ وَإِنِّى عَلَيْهِ لَقَوِىٌّ أَمِينٌ",
+      "sha256_utf8": "3a5269137660203caadedacdd4d14db49d647332bc3c68c161e75e86f61255cf",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "27:40": {
+      "reference": "27:40",
+      "sura": 27,
+      "aya": 40,
+      "sura_name_ar": "النمل",
+      "label_ar": "النمل 27:40",
+      "text": "قَالَ ٱلَّذِى عِندَهُۥ عِلْمٌ مِّنَ ٱلْكِتَـٰبِ أَنَا۠ ءَاتِيكَ بِهِۦ قَبْلَ أَن يَرْتَدَّ إِلَيْكَ طَرْفُكَ ۚ فَلَمَّا رَءَاهُ مُسْتَقِرًّا عِندَهُۥ قَالَ هَـٰذَا مِن فَضْلِ رَبِّى لِيَبْلُوَنِىٓ ءَأَشْكُرُ أَمْ أَكْفُرُ ۖ وَمَن شَكَرَ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِۦ ۖ وَمَن كَفَرَ فَإِنَّ رَبِّى غَنِىٌّ كَرِيمٌ",
+      "sha256_utf8": "e558ca0be73bb90bb4551e9e7f2f995f45efe3fe0675ddfe96afc45669897285",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "29:33": {
+      "reference": "29:33",
+      "sura": 29,
+      "aya": 33,
+      "sura_name_ar": "العنكبوت",
+      "label_ar": "العنكبوت 29:33",
+      "text": "وَلَمَّآ أَن جَآءَتْ رُسُلُنَا لُوطًا سِىٓءَ بِهِمْ وَضَاقَ بِهِمْ ذَرْعًا وَقَالُوا۟ لَا تَخَفْ وَلَا تَحْزَنْ ۖ إِنَّا مُنَجُّوكَ وَأَهْلَكَ إِلَّا ٱمْرَأَتَكَ كَانَتْ مِنَ ٱلْغَـٰبِرِينَ",
+      "sha256_utf8": "7d3255a6dfc33590d6b3be91943be99706ba72d8b4c0040a411a46ab04bb6a3e",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "29:50": {
+      "reference": "29:50",
+      "sura": 29,
+      "aya": 50,
+      "sura_name_ar": "العنكبوت",
+      "label_ar": "العنكبوت 29:50",
+      "text": "وَقَالُوا۟ لَوْلَآ أُنزِلَ عَلَيْهِ ءَايَـٰتٌ مِّن رَّبِّهِۦ ۖ قُلْ إِنَّمَا ٱلْـَٔايَـٰتُ عِندَ ٱللَّهِ وَإِنَّمَآ أَنَا۠ نَذِيرٌ مُّبِينٌ",
+      "sha256_utf8": "cf6e79dff886879b822a8b0fcc49cdcbb8edf2d5cd5ea182411cef9736f22a35",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "29:51": {
+      "reference": "29:51",
+      "sura": 29,
+      "aya": 51,
+      "sura_name_ar": "العنكبوت",
+      "label_ar": "العنكبوت 29:51",
+      "text": "أَوَلَمْ يَكْفِهِمْ أَنَّآ أَنزَلْنَا عَلَيْكَ ٱلْكِتَـٰبَ يُتْلَىٰ عَلَيْهِمْ ۚ إِنَّ فِى ذَٰلِكَ لَرَحْمَةً وَذِكْرَىٰ لِقَوْمٍ يُؤْمِنُونَ",
+      "sha256_utf8": "1ed2d0205b89fb26ff9a9c92ec6cf681c10de2773bf4f240e84bf90b9e543bdc",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "33:40": {
+      "reference": "33:40",
+      "sura": 33,
+      "aya": 40,
+      "sura_name_ar": "الأحزاب",
+      "label_ar": "الأحزاب 33:40",
+      "text": "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٍ مِّن رِّجَالِكُمْ وَلَـٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَ ۗ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمًا",
+      "sha256_utf8": "e55b78c55ff8a2f92cd3e505106607332242dc8519a57f120a0d038da5e894e8",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "34:10": {
+      "reference": "34:10",
+      "sura": 34,
+      "aya": 10,
+      "sura_name_ar": "سبإ",
+      "label_ar": "سبإ 34:10",
+      "text": "۞ وَلَقَدْ ءَاتَيْنَا دَاوُۥدَ مِنَّا فَضْلًا ۖ يَـٰجِبَالُ أَوِّبِى مَعَهُۥ وَٱلطَّيْرَ ۖ وَأَلَنَّا لَهُ ٱلْحَدِيدَ",
+      "sha256_utf8": "2e3cf564f352b781f3d6939a3560f0762d5ad0c20a30a891221c55cc09bd3af0",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "34:11": {
+      "reference": "34:11",
+      "sura": 34,
+      "aya": 11,
+      "sura_name_ar": "سبإ",
+      "label_ar": "سبإ 34:11",
+      "text": "أَنِ ٱعْمَلْ سَـٰبِغَـٰتٍ وَقَدِّرْ فِى ٱلسَّرْدِ ۖ وَٱعْمَلُوا۟ صَـٰلِحًا ۖ إِنِّى بِمَا تَعْمَلُونَ بَصِيرٌ",
+      "sha256_utf8": "7d58e8f3814b08c2a79fffc1adcc9de894d9aed35349d580915241f216a85849",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "34:12": {
+      "reference": "34:12",
+      "sura": 34,
+      "aya": 12,
+      "sura_name_ar": "سبإ",
+      "label_ar": "سبإ 34:12",
+      "text": "وَلِسُلَيْمَـٰنَ ٱلرِّيحَ غُدُوُّهَا شَهْرٌ وَرَوَاحُهَا شَهْرٌ ۖ وَأَسَلْنَا لَهُۥ عَيْنَ ٱلْقِطْرِ ۖ وَمِنَ ٱلْجِنِّ مَن يَعْمَلُ بَيْنَ يَدَيْهِ بِإِذْنِ رَبِّهِۦ ۖ وَمَن يَزِغْ مِنْهُمْ عَنْ أَمْرِنَا نُذِقْهُ مِنْ عَذَابِ ٱلسَّعِيرِ",
+      "sha256_utf8": "498191ea9a95e0fab8a10ab71406ff461d95e19cd07e0c882e3bebd24fce93d4",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:112": {
+      "reference": "37:112",
+      "sura": 37,
+      "aya": 112,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:112",
+      "text": "وَبَشَّرْنَـٰهُ بِإِسْحَـٰقَ نَبِيًّا مِّنَ ٱلصَّـٰلِحِينَ",
+      "sha256_utf8": "b654394be54f59b44527beef424e823d58f508e533c1c1ab0ec27bb61979eca7",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:123": {
+      "reference": "37:123",
+      "sura": 37,
+      "aya": 123,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:123",
+      "text": "وَإِنَّ إِلْيَاسَ لَمِنَ ٱلْمُرْسَلِينَ",
+      "sha256_utf8": "b3ad6b1641f6564e2ad4098ef793dbe1d928400be159fbd5b61ede038ad8619b",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:124": {
+      "reference": "37:124",
+      "sura": 37,
+      "aya": 124,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:124",
+      "text": "إِذْ قَالَ لِقَوْمِهِۦٓ أَلَا تَتَّقُونَ",
+      "sha256_utf8": "f249d0f1ddae51ade63baf068f505965061b64ba34e51d74f84573e528f4fd03",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:125": {
+      "reference": "37:125",
+      "sura": 37,
+      "aya": 125,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:125",
+      "text": "أَتَدْعُونَ بَعْلًا وَتَذَرُونَ أَحْسَنَ ٱلْخَـٰلِقِينَ",
+      "sha256_utf8": "454d77f83d5dd6df0aa96c771fa9db02340f0714bed1ddb32f370780970fabf0",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:126": {
+      "reference": "37:126",
+      "sura": 37,
+      "aya": 126,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:126",
+      "text": "ٱللَّهَ رَبَّكُمْ وَرَبَّ ءَابَآئِكُمُ ٱلْأَوَّلِينَ",
+      "sha256_utf8": "10731efcfafcec08b72e18d92f38e40ad33250fc90aae2df752023094da2376d",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:133": {
+      "reference": "37:133",
+      "sura": 37,
+      "aya": 133,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:133",
+      "text": "وَإِنَّ لُوطًا لَّمِنَ ٱلْمُرْسَلِينَ",
+      "sha256_utf8": "ce3c745dd8064fc9f2dab18b41908a310169adb18a203d0c79de3cf7e3421d0d",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:134": {
+      "reference": "37:134",
+      "sura": 37,
+      "aya": 134,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:134",
+      "text": "إِذْ نَجَّيْنَـٰهُ وَأَهْلَهُۥٓ أَجْمَعِينَ",
+      "sha256_utf8": "4319a6010cb11ec0c44860d525096a2d92b00a87c187e96c0ba4f21bfce21150",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:135": {
+      "reference": "37:135",
+      "sura": 37,
+      "aya": 135,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:135",
+      "text": "إِلَّا عَجُوزًا فِى ٱلْغَـٰبِرِينَ",
+      "sha256_utf8": "a980ad547e959b54d4ee6256492acb3c11c21aee3b48161f1329953e85e795b3",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:139": {
+      "reference": "37:139",
+      "sura": 37,
+      "aya": 139,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:139",
+      "text": "وَإِنَّ يُونُسَ لَمِنَ ٱلْمُرْسَلِينَ",
+      "sha256_utf8": "a865ae4aa87cd4c6154eaa42916a9e409121ff19279e030f7fdf18f35acb77ad",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:140": {
+      "reference": "37:140",
+      "sura": 37,
+      "aya": 140,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:140",
+      "text": "إِذْ أَبَقَ إِلَى ٱلْفُلْكِ ٱلْمَشْحُونِ",
+      "sha256_utf8": "c88879d1bf633ffc66fc7904e98656bafc2a3917c1895b786830458dacb22a5c",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:141": {
+      "reference": "37:141",
+      "sura": 37,
+      "aya": 141,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:141",
+      "text": "فَسَاهَمَ فَكَانَ مِنَ ٱلْمُدْحَضِينَ",
+      "sha256_utf8": "d287b7569c13c057ec0495ad7e8a3cbd87be4b16deb2f6737b6a2ea36c4142e5",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:142": {
+      "reference": "37:142",
+      "sura": 37,
+      "aya": 142,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:142",
+      "text": "فَٱلْتَقَمَهُ ٱلْحُوتُ وَهُوَ مُلِيمٌ",
+      "sha256_utf8": "7a34d0c164001d37932ae13f391b75dfe791bc0358b7a48ba913bc8975470d50",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:143": {
+      "reference": "37:143",
+      "sura": 37,
+      "aya": 143,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:143",
+      "text": "فَلَوْلَآ أَنَّهُۥ كَانَ مِنَ ٱلْمُسَبِّحِينَ",
+      "sha256_utf8": "5755547f164886b0130dc1e86ef852798d00585728d2b764c525e19d974e5934",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:144": {
+      "reference": "37:144",
+      "sura": 37,
+      "aya": 144,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:144",
+      "text": "لَلَبِثَ فِى بَطْنِهِۦٓ إِلَىٰ يَوْمِ يُبْعَثُونَ",
+      "sha256_utf8": "916ba93b6146e7b8a159103d75237498404deec78c3ef3db73a6890b0b070e51",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:145": {
+      "reference": "37:145",
+      "sura": 37,
+      "aya": 145,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:145",
+      "text": "۞ فَنَبَذْنَـٰهُ بِٱلْعَرَآءِ وَهُوَ سَقِيمٌ",
+      "sha256_utf8": "b5a67e75acae38dd882b1c1a9a5327ba80e307efa8805ce0ecc7462467c94b25",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "37:146": {
+      "reference": "37:146",
+      "sura": 37,
+      "aya": 146,
+      "sura_name_ar": "الصافات",
+      "label_ar": "الصافات 37:146",
+      "text": "وَأَنۢبَتْنَا عَلَيْهِ شَجَرَةً مِّن يَقْطِينٍ",
+      "sha256_utf8": "e049c55f35344d18d6569dad0f430d6034dd730e7b68cbb2c82d2d3356830074",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "38:41": {
+      "reference": "38:41",
+      "sura": 38,
+      "aya": 41,
+      "sura_name_ar": "ص",
+      "label_ar": "ص 38:41",
+      "text": "وَٱذْكُرْ عَبْدَنَآ أَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلشَّيْطَـٰنُ بِنُصْبٍ وَعَذَابٍ",
+      "sha256_utf8": "c881af48d4020fd02033db5a7c5ed597fbf16494a10c31cc67644af5724ad54c",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "38:42": {
+      "reference": "38:42",
+      "sura": 38,
+      "aya": 42,
+      "sura_name_ar": "ص",
+      "label_ar": "ص 38:42",
+      "text": "ٱرْكُضْ بِرِجْلِكَ ۖ هَـٰذَا مُغْتَسَلٌۢ بَارِدٌ وَشَرَابٌ",
+      "sha256_utf8": "71a2c52ceba20f2cfb9d07b2652699ecf1aef3d2f16f7e80e3df7fd90d2f60f1",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "38:43": {
+      "reference": "38:43",
+      "sura": 38,
+      "aya": 43,
+      "sura_name_ar": "ص",
+      "label_ar": "ص 38:43",
+      "text": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةً مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+      "sha256_utf8": "bd855448a3fed773307447cb07e3ffaa76eee8219957e236102dd588bcd369ce",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "38:48": {
+      "reference": "38:48",
+      "sura": 38,
+      "aya": 48,
+      "sura_name_ar": "ص",
+      "label_ar": "ص 38:48",
+      "text": "وَٱذْكُرْ إِسْمَـٰعِيلَ وَٱلْيَسَعَ وَذَا ٱلْكِفْلِ ۖ وَكُلٌّ مِّنَ ٱلْأَخْيَارِ",
+      "sha256_utf8": "62277eb6a9db3ac584c2f567210c79e14898e82674e9cf79d13ec96e40a436ce",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "47:2": {
+      "reference": "47:2",
+      "sura": 47,
+      "aya": 2,
+      "sura_name_ar": "محمد",
+      "label_ar": "محمد 47:2",
+      "text": "وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ وَءَامَنُوا۟ بِمَا نُزِّلَ عَلَىٰ مُحَمَّدٍ وَهُوَ ٱلْحَقُّ مِن رَّبِّهِمْ ۙ كَفَّرَ عَنْهُمْ سَيِّـَٔاتِهِمْ وَأَصْلَحَ بَالَهُمْ",
+      "sha256_utf8": "7f2c76e371ff6b6b09eb58c2541e0c5c7209471c1aa315cc52663cd655dfe010",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "54:9": {
+      "reference": "54:9",
+      "sura": 54,
+      "aya": 9,
+      "sura_name_ar": "القمر",
+      "label_ar": "القمر 54:9",
+      "text": "۞ كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ فَكَذَّبُوا۟ عَبْدَنَا وَقَالُوا۟ مَجْنُونٌ وَٱزْدُجِرَ",
+      "sha256_utf8": "5f608a5346650953ee9f9968edd795dab54e9df7bb05a44834f381c3d22662ff",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "54:13": {
+      "reference": "54:13",
+      "sura": 54,
+      "aya": 13,
+      "sura_name_ar": "القمر",
+      "label_ar": "القمر 54:13",
+      "text": "وَحَمَلْنَـٰهُ عَلَىٰ ذَاتِ أَلْوَٰحٍ وَدُسُرٍ",
+      "sha256_utf8": "d736eabb37b1d47934b2019e58878df7fdfaecdf974922fc69f9ce056a375f1e",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "54:14": {
+      "reference": "54:14",
+      "sura": 54,
+      "aya": 14,
+      "sura_name_ar": "القمر",
+      "label_ar": "القمر 54:14",
+      "text": "تَجْرِى بِأَعْيُنِنَا جَزَآءً لِّمَن كَانَ كُفِرَ",
+      "sha256_utf8": "9d0155b27ac43e163d9e58c58a8653f20d08c3e99b8f5de0ba9aa555834e2035",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "54:15": {
+      "reference": "54:15",
+      "sura": 54,
+      "aya": 15,
+      "sura_name_ar": "القمر",
+      "label_ar": "القمر 54:15",
+      "text": "وَلَقَد تَّرَكْنَـٰهَآ ءَايَةً فَهَلْ مِن مُّدَّكِرٍ",
+      "sha256_utf8": "8e43d8049e5b3816a28155e032032482b004fdedf40bcf9f8747351d116e4d4d",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    },
+    "61:6": {
+      "reference": "61:6",
+      "sura": 61,
+      "aya": 6,
+      "sura_name_ar": "الصف",
+      "label_ar": "الصف 61:6",
+      "text": "وَإِذْ قَالَ عِيسَى ٱبْنُ مَرْيَمَ يَـٰبَنِىٓ إِسْرَٰٓءِيلَ إِنِّى رَسُولُ ٱللَّهِ إِلَيْكُم مُّصَدِّقًا لِّمَا بَيْنَ يَدَىَّ مِنَ ٱلتَّوْرَىٰةِ وَمُبَشِّرًۢا بِرَسُولٍ يَأْتِى مِنۢ بَعْدِى ٱسْمُهُۥٓ أَحْمَدُ ۖ فَلَمَّا جَآءَهُم بِٱلْبَيِّنَـٰتِ قَالُوا۟ هَـٰذَا سِحْرٌ مُّبِينٌ",
+      "sha256_utf8": "03a82513e399c58bbe503b5f3046f96dc76f728d86950ae51a98be1a1c16bc4e",
+      "quotation_scope": "complete_verse",
+      "source": "local_xml_verbatim"
+    }
+  },
+  "ui_use": {
+    "recommended_section_label_ar": "آيات ودلالات من قصته",
+    "display_category_for_each_event": true,
+    "empty_miracle_ids_mean_ar": "لم يدرج في المادة المختارة دليل معجزة خاصة لهذا الاسم؛ لا تعني نفي كل ما قد يثبت في بحث آخر.",
+    "null_symbol_means_ar": "لا رمز محدد معتمد في هذه المادة؛ تعرض البطاقة بلا رمز أو بعنصر زخرفي محايد لا يسمى معجزة.",
+    "show_qualification_for_adam_and_dhul_kifl": true,
+    "shared_event_rule_ar": "الحدث الذي يشترك فيه أكثر من اسم، مثل القميص، له معرف واحد وأدوار مختلفة؛ لا يحسب معجزات مستقلة بعدد البطاقات.",
+    "symbol_rule_ar": "الرموز اقتراحات تحريرية للأشياء والوقائع لا صور للأنبياء. اعتماد الهدهد رمزًا لسليمان تم بعد توجيه المستخدم. لا تدعي هيئة أثرية أو رسمًا دقيقًا لشيء لم يصف النص شكله.",
+    "icon_keys_are_library_agnostic": true,
+    "quran_text_rule_ar": "يعرض text من evidence_by_ref كما هو، دون حذف تشكيل أو تغيير حروف أو توليد نص قرآني في رسوم. الوصف التحريري ليس اقتباسًا من القرآن.",
+    "relationship_rule_ar": "لا تحول ترتيب العرض إلى أنساب. اقرأ درجات ق1–ق4 في دراسة النسب عند استخدام relations.json."
+  },
+  "review": {
+    "technical_validation": "PASS",
+    "editorial_status_ar": "روجيعت الأوصاف والصلات مقابل الآيات المحلية المذكورة؛ لا ادعاء بمراجعة علمية مستقلة أو ضمان مطلق لكل استنتاج.",
+    "limitations_ar": [
+      "التصنيف والوصف والرموز وترتيب العرض تحريرية؛ نصوص الآيات وحدها اقتباسات حرفية.",
+      "لا تفرض معجزة لكل اسم، ولا تحذف القيود التي توضح جهة الإذن أو الفعل أو اشتراك الواقعة.",
+      "لم تستخدم مصادر أو أبحاث خارج ملفات المشروع."
+    ]
+  },
+  "license": {
+    "publisher": "Tanzil Project",
+    "url": "https://tanzil.net/",
+    "source_version": "Uthmani Version 1.1",
+    "notice_verbatim": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n\n"
+  }
+}

@@ -1,0 +1,5 @@
+# Preserve original download and Quran text bytes; do not rewrite line endings.
+sources/** -text
+data/** -text
+output/pdf/** -text
+review/** -text

@@ -1,0 +1,140 @@
+[
+  {
+    "path": "sources/kfgqpc/1441-mushaf-hafs-ai.zip",
+    "requested_url": "https://qurancomplex.gov.sa/files/downloads/1441-mushaf-hafs-ai.zip",
+    "final_url": "https://qurancomplex.gov.sa/files/downloads/1441-mushaf-hafs-ai.zip",
+    "downloaded_utc": "2026-12-10T11:49:00.420915+00:00",
+    "size_bytes": 443825492,
+    "sha256": "c2fa8d93a7c4f689b58eb32756e1ae56cd1b7ce4826f63e09723be8b092224fb",
+    "http_headers": {
+      "content-type": "application/zip",
+      "content-length": "443825492",
+      "etag": "W/\"1a743d54-1a1e4442e60\"",
+      "last-modified": "Mon, 16 Nov 2026 12:10:36 GMT"
+    }
+  },
+  {
+    "path": "sources/kfgqpc/mushaf-printing.html",
+    "requested_url": "https://qurancomplex.gov.sa/mushaf-printing",
+    "final_url": "https://qurancomplex.gov.sa/mushaf-printing",
+    "downloaded_utc": "2026-12-10T11:49:00.421921+00:00",
+    "size_bytes": 120949,
+    "sha256": "f13e8b5a1be70774b7a28f778df2266abf378ea0a9ce996b3f696bcec51ca29a",
+    "http_headers": {
+      "content-type": "text/html; charset=utf-8"
+    }
+  },
+  {
+    "path": "sources/tanzil/quran-uthmani-numbered.txt",
+    "requested_url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&marks=true&sajdah=true&rub=true&tatweel=true&agree=true&outType=txt-2",
+    "final_url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&marks=true&sajdah=true&rub=true&tatweel=true&agree=true&outType=txt-2",
+    "downloaded_utc": "2026-12-10T11:49:00.423920+00:00",
+    "size_bytes": 1396684,
+    "sha256": "7f30c647331a61100ebf24a80507dc0fcdd9f2df97f1312b5b2dfcb982a7f326",
+    "http_headers": {
+      "content-type": "application/octet-stream; charset=utf-8"
+    }
+  },
+  {
+    "path": "sources/tanzil/quran-uthmani.xml",
+    "requested_url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&marks=true&sajdah=true&rub=true&tatweel=true&agree=true&outType=xml",
+    "final_url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&marks=true&sajdah=true&rub=true&tatweel=true&agree=true&outType=xml",
+    "downloaded_utc": "2026-12-10T11:49:00.460912+00:00",
+    "size_bytes": 1541984,
+    "sha256": "c5052534d63d3856ce25413ff464d0b609f90169a202a1615aa8707efec81244",
+    "http_headers": {
+      "content-type": "application/octet-stream; charset=utf-8"
+    }
+  },
+  {
+    "path": "sources/tanzil/quran-uthmani-plain.txt",
+    "requested_url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&marks=true&sajdah=true&rub=true&tatweel=true&agree=true&outType=txt",
+    "final_url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&marks=true&sajdah=true&rub=true&tatweel=true&agree=true&outType=txt",
+    "downloaded_utc": "2026-12-10T11:49:00.461912+00:00",
+    "size_bytes": 1360543,
+    "sha256": "0fa31b4f07d72bf85e8052575a33315566322eb905bef7d839b100ac0ef7b683",
+    "http_headers": {
+      "content-type": "application/octet-stream; charset=utf-8"
+    }
+  },
+  {
+    "path": "sources/tanzil/quran-data.xml",
+    "requested_url": "https://tanzil.net/res/text/metadata/quran-data.xml",
+    "final_url": "https://tanzil.net/res/text/metadata/quran-data.xml",
+    "downloaded_utc": "2026-12-10T11:49:02.350337+00:00",
+    "size_bytes": 77234,
+    "sha256": "8867c1d88191472adec9db694b3cd9f135b1a2ef580574d32cf888dcb22c5c7a",
+    "http_headers": {
+      "content-type": "text/xml",
+      "content-length": "77234",
+      "etag": "\"4c09ef5a-12db2\"",
+      "last-modified": "Sat, 05 Jun 2010 06:31:54 GMT"
+    }
+  },
+  {
+    "path": "sources/tanzil/download.html",
+    "requested_url": "https://tanzil.net/pub/download/index.php",
+    "final_url": "https://tanzil.net/pub/download/index.php",
+    "downloaded_utc": "2026-12-10T11:49:03.708329+00:00",
+    "size_bytes": 7115,
+    "sha256": "20c5ef2033d752d45602fd3d0932df394991e4ce9b8b3c9bd00e5c581b7b307a",
+    "http_headers": {
+      "content-type": "text/html; charset=UTF-8"
+    }
+  },
+  {
+    "path": "sources/tanzil/license.html",
+    "requested_url": "https://tanzil.net/docs/Text_License",
+    "final_url": "https://tanzil.net/docs/Text_License",
+    "downloaded_utc": "2026-12-10T11:49:04.477525+00:00",
+    "size_bytes": 7903,
+    "sha256": "e2099df30e4f3daa64f2b8371b5a2812cf52ef6902ab241090c8cffa951ccbed",
+    "http_headers": {
+      "content-type": "text/html; charset=utf-8"
+    }
+  },
+  {
+    "path": "sources/tanzil/project-verification.html",
+    "requested_url": "https://tanzil.net/docs/Tanzil_Project",
+    "final_url": "https://tanzil.net/docs/Tanzil_Project",
+    "downloaded_utc": "2026-12-10T11:49:05.257984+00:00",
+    "size_bytes": 14964,
+    "sha256": "b06bcff0b4836e72aba68a5147febb57b2cbf54e3b7f125aef1e2d00a078b39a",
+    "http_headers": {
+      "content-type": "text/html; charset=utf-8"
+    }
+  },
+  {
+    "path": "sources/tanzil/medina-mushaf.html",
+    "requested_url": "https://tanzil.net/docs/Medina_Mushaf",
+    "final_url": "https://tanzil.net/docs/Medina_Mushaf",
+    "downloaded_utc": "2026-12-10T11:49:06.458100+00:00",
+    "size_bytes": 8057,
+    "sha256": "ed485e60f7151c723253151ad4325c76d26a02d57b378bd1b247fef56b63b14b",
+    "http_headers": {
+      "content-type": "text/html; charset=utf-8"
+    }
+  },
+  {
+    "path": "sources/tanzil/text-types.html",
+    "requested_url": "https://tanzil.net/docs/Quran_Text_Types",
+    "final_url": "https://tanzil.net/docs/Quran_Text_Types",
+    "downloaded_utc": "2026-12-10T11:49:07.310599+00:00",
+    "size_bytes": 9095,
+    "sha256": "5294681217873bb0f8c17b22580757d30c863c8c800739c76adffee184ea329e",
+    "http_headers": {
+      "content-type": "text/html; charset=utf-8"
+    }
+  },
+  {
+    "path": "sources/tanzil/updates.html",
+    "requested_url": "https://tanzil.net/updates/",
+    "final_url": "https://tanzil.net/updates/",
+    "downloaded_utc": "2026-12-10T11:49:08.089058+00:00",
+    "size_bytes": 13052,
+    "sha256": "cf78909e72b57da9b333732a8811068255eb661226d4efb9c77e9195fc5303a3",
+    "http_headers": {
+      "content-type": "text/html; charset=utf-8"
+    }
+  }
+]

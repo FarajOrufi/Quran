@@ -1,0 +1,34 @@
+[
+  {
+    "path": "sources/tanzil/quran-uthmani-numbered.txt",
+    "retrieved_utc": "2026-12-10T11:53:24.119476+00:00",
+    "url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&marks=true&sajdah=true&rub=true&tatweel=true&agree=true&outType=txt-2",
+    "sha256": "7f30c647331a61100ebf24a80507dc0fcdd9f2df97f1312b5b2dfcb982a7f326",
+    "byte_identical": true,
+    "size_bytes": 1396684
+  },
+  {
+    "path": "sources/tanzil/quran-uthmani.xml",
+    "retrieved_utc": "2026-12-10T11:53:24.211801+00:00",
+    "url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&marks=true&sajdah=true&rub=true&tatweel=true&agree=true&outType=xml",
+    "sha256": "c5052534d63d3856ce25413ff464d0b609f90169a202a1615aa8707efec81244",
+    "byte_identical": true,
+    "size_bytes": 1541984
+  },
+  {
+    "path": "sources/tanzil/quran-uthmani-plain.txt",
+    "retrieved_utc": "2026-12-10T11:53:23.716440+00:00",
+    "url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&marks=true&sajdah=true&rub=true&tatweel=true&agree=true&outType=txt",
+    "sha256": "0fa31b4f07d72bf85e8052575a33315566322eb905bef7d839b100ac0ef7b683",
+    "byte_identical": true,
+    "size_bytes": 1360543
+  },
+  {
+    "path": "sources/tanzil/quran-data.xml",
+    "retrieved_utc": "2026-12-10T11:53:19.363696+00:00",
+    "url": "https://tanzil.net/res/text/metadata/quran-data.xml",
+    "sha256": "8867c1d88191472adec9db694b3cd9f135b1a2ef580574d32cf888dcb22c5c7a",
+    "byte_identical": true,
+    "size_bytes": 77234
+  }
+]

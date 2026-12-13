@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "renderer": "pdftoppm version 26.11.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+  "scope": "Eight sampled page pairs, independent of the full MuPDF comparison.",
+  "results": [
+    {
+      "page": 1,
+      "dpi": 96,
+      "width": 511,
+      "height": 730,
+      "pixel_differences": 0,
+      "source_pixel_sha256": "37b8aff616c7b2612e125743930cbb69cd91e37518589b698bac36b5f431d761",
+      "output_pixel_sha256": "37b8aff616c7b2612e125743930cbb69cd91e37518589b698bac36b5f431d761"
+    },
+    {
+      "page": 2,
+      "dpi": 96,
+      "width": 511,
+      "height": 730,
+      "pixel_differences": 0,
+      "source_pixel_sha256": "ea49cadf28f12ada1af01a5c3e3d1672d9425600480c4cd61b81f471327981a2",
+      "output_pixel_sha256": "ea49cadf28f12ada1af01a5c3e3d1672d9425600480c4cd61b81f471327981a2"
+    },
+    {
+      "page": 50,
+      "dpi": 96,
+      "width": 511,
+      "height": 730,
+      "pixel_differences": 0,
+      "source_pixel_sha256": "894b180769688dcc4e07192c7f7f6c4489999c574bd2017bb19e0b4f8e77a90e",
+      "output_pixel_sha256": "894b180769688dcc4e07192c7f7f6c4489999c574bd2017bb19e0b4f8e77a90e"
+    },
+    {
+      "page": 151,
+      "dpi": 96,
+      "width": 511,
+      "height": 730,
+      "pixel_differences": 0,
+      "source_pixel_sha256": "0ba62eeeddc1ea84b8d886e5372113c43211408929da85af31be4175263856e6",
+      "output_pixel_sha256": "0ba62eeeddc1ea84b8d886e5372113c43211408929da85af31be4175263856e6"
+    },
+    {
+      "page": 187,
+      "dpi": 96,
+      "width": 511,
+      "height": 730,
+      "pixel_differences": 0,
+      "source_pixel_sha256": "1672d932b5b3ae464eadc48088e0c7a89466ee2d9d32b09c9365fa9e96db5cbf",
+      "output_pixel_sha256": "1672d932b5b3ae464eadc48088e0c7a89466ee2d9d32b09c9365fa9e96db5cbf"
+    },
+    {
+      "page": 293,
+      "dpi": 96,
+      "width": 511,
+      "height": 730,
+      "pixel_differences": 0,
+      "source_pixel_sha256": "b129e5359d8233788580eb11d58aabffb0cb4358033a60c196a566ae98d4692b",
+      "output_pixel_sha256": "b129e5359d8233788580eb11d58aabffb0cb4358033a60c196a566ae98d4692b"
+    },
+    {
+      "page": 482,
+      "dpi": 96,
+      "width": 511,
+      "height": 730,
+      "pixel_differences": 0,
+      "source_pixel_sha256": "0f28636e3e2466f9b508c9fcb97a2eb12d26de7301f71563f486bfeab88821f1",
+      "output_pixel_sha256": "0f28636e3e2466f9b508c9fcb97a2eb12d26de7301f71563f486bfeab88821f1"
+    },
+    {
+      "page": 604,
+      "dpi": 96,
+      "width": 511,
+      "height": 730,
+      "pixel_differences": 0,
+      "source_pixel_sha256": "d861b156d6661fbcc8ad1cc2b4ff86b5807c956f3c3853e405cf83e8dd831d31",
+      "output_pixel_sha256": "d861b156d6661fbcc8ad1cc2b4ff86b5807c956f3c3853e405cf83e8dd831d31"
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "version": "1.0",
+  "scope": "روابط مختارة من الدراسة لا شجرة أنساب شاملة. ق3 وق4 لا تصدر كأبوة مباشرة. غياب الرابط لا ينفي وجود القرابة.",
+  "report": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+  "grade_definitions": {
+    "ق1": "لفظ قرابة صريح؛ قد يعين الاسم من الحوار المتصل",
+    "ق2": "أبوة أو بنوة بدلالة سياق البشارة والولادة والهبة على الكبر",
+    "ق3": "آباء أو ذرية دون ضبط كل جيل",
+    "ق4": "صلة أو تسمية تحفظ دون الجزم بدرجة نسب مباشرة",
+    "ق1-مركب": "استنتاج قرابة من جمع رابطتين صريحتين مع التصريح بأنه استنتاج"
+  },
+  "profiles": [
+    {
+      "id": "p01",
+      "name": "آدم",
+      "summary": "زوج وابنان بلا أسماء؛ ذرية عامة؛ لا سلسلة أسماء إلى نبي تالٍ",
+      "references": [
+        "5:27",
+        "7:27",
+        "19:58"
+      ]
+    },
+    {
+      "id": "p02",
+      "name": "إدريس",
+      "summary": "لا قريب مسمى في موضعي التسمية؛ توقف",
+      "references": [
+        "19:56",
+        "21:85"
+      ]
+    },
+    {
+      "id": "p03",
+      "name": "نوح",
+      "summary": "ابن وامرأة دون اسم؛ ذرية باقية غير مفصلة",
+      "references": [
+        "11:42",
+        "37:77",
+        "66:10"
+      ]
+    },
+    {
+      "id": "p04",
+      "name": "هود",
+      "summary": "صلة بعاد لا أبوة شخصية مسماة؛ توقف",
+      "references": [
+        "7:65",
+        "26:124"
+      ]
+    },
+    {
+      "id": "p05",
+      "name": "صالح",
+      "summary": "صلة بثمود لا أبوة شخصية مسماة؛ توقف",
+      "references": [
+        "7:73",
+        "26:142"
+      ]
+    },
+    {
+      "id": "p06",
+      "name": "إبراهيم",
+      "summary": "آزر في موضع أبيه ق1؛ إسماعيل وإسحاق ق2؛ ذرية أوسع ق3",
+      "references": [
+        "6:74",
+        "14:39",
+        "29:27"
+      ]
+    },
+    {
+      "id": "p07",
+      "name": "لوط",
+      "summary": "امرأة وبنات دون أسماء؛ لا قرابة نسب مسماة بإبراهيم",
+      "references": [
+        "11:78",
+        "29:26",
+        "66:10"
+      ]
+    },
+    {
+      "id": "p08",
+      "name": "إسماعيل",
+      "summary": "بنوة لإبراهيم بدلالة الهبة على الكبر ق2؛ لا أبناء مسمين",
+      "references": [
+        "14:39",
+        "19:55"
+      ]
+    },
+    {
+      "id": "p09",
+      "name": "إسحاق",
+      "summary": "بنوة لإبراهيم بسياق الولادة ق2؛ يعقوب في البشارة من ورائه ق4",
+      "references": [
+        "11:71",
+        "11:72",
+        "14:39"
+      ]
+    },
+    {
+      "id": "p10",
+      "name": "يعقوب",
+      "summary": "أبو يوسف بتعيين الحوار ق1؛ الآباء الأقدمون دون ضبط كل جيل",
+      "references": [
+        "2:133",
+        "12:38",
+        "12:68",
+        "12:84"
+      ]
+    },
+    {
+      "id": "p11",
+      "name": "يوسف",
+      "summary": "أبوه يعقوب بالسياق؛ إبراهيم وإسحاق من آبائه ق3؛ إخوة بلا أسماء",
+      "references": [
+        "12:4",
+        "12:38",
+        "12:69"
+      ]
+    },
+    {
+      "id": "p12",
+      "name": "شعيب",
+      "summary": "لا قريب مسمى؛ لا يعيّن النص أنه أبو زوجة موسى",
+      "references": [
+        "7:85",
+        "28:27"
+      ]
+    },
+    {
+      "id": "p13",
+      "name": "أيوب",
+      "summary": "أهل دون أسماء أو تفصيل قرابة؛ توقف",
+      "references": [
+        "21:84",
+        "38:43"
+      ]
+    },
+    {
+      "id": "p14",
+      "name": "ذو الكفل",
+      "summary": "لا قرابة مسماة؛ تحفظ في دعوى تصريح فردي بصفته نبيًا",
+      "references": [
+        "21:85",
+        "21:86",
+        "38:48"
+      ]
+    },
+    {
+      "id": "p15",
+      "name": "موسى",
+      "summary": "أخو هارون ق1؛ أم وأخت وأهل غير مسمين",
+      "references": [
+        "20:30",
+        "28:7",
+        "28:11"
+      ]
+    },
+    {
+      "id": "p16",
+      "name": "هارون",
+      "summary": "أخو موسى ق1؛ لا آباء أو أبناء مسمون؛ نداء مريم يفصل عنه",
+      "references": [
+        "19:53",
+        "19:28",
+        "20:30"
+      ]
+    },
+    {
+      "id": "p17",
+      "name": "داود",
+      "summary": "سليمان موهوب له ووارث له ق4؛ لا عبارة ابن فردية",
+      "references": [
+        "38:30",
+        "27:16"
+      ]
+    },
+    {
+      "id": "p18",
+      "name": "سليمان",
+      "summary": "صلة الهبة والوراثة بداود ق4؛ لا ذرية مسماة",
+      "references": [
+        "27:16",
+        "38:30",
+        "38:34"
+      ]
+    },
+    {
+      "id": "p19",
+      "name": "إلياس",
+      "summary": "لا قريب مسمى؛ توقف",
+      "references": [
+        "6:85",
+        "37:123"
+      ]
+    },
+    {
+      "id": "p20",
+      "name": "اليسع",
+      "summary": "لا قريب مسمى؛ توقف",
+      "references": [
+        "6:86",
+        "38:48"
+      ]
+    },
+    {
+      "id": "p21",
+      "name": "يونس",
+      "summary": "لا قريب مسمى؛ توقف",
+      "references": [
+        "4:163",
+        "37:139"
+      ]
+    },
+    {
+      "id": "p22",
+      "name": "زكريا",
+      "summary": "أبو يحيى بسياق البشارة ق2؛ كفالة مريم لا تثبت أبوة",
+      "references": [
+        "3:37",
+        "3:38",
+        "3:39",
+        "19:7"
+      ]
+    },
+    {
+      "id": "p23",
+      "name": "يحيى",
+      "summary": "ابن زكريا ق2؛ أم غير مسماة؛ لا ذرية مسماة",
+      "references": [
+        "3:39",
+        "19:7",
+        "19:14"
+      ]
+    },
+    {
+      "id": "p24",
+      "name": "عيسى",
+      "summary": "ابن مريم ابنة عمران ق1؛ جد أمومي بجمع الرابطتين",
+      "references": [
+        "19:34",
+        "66:12"
+      ]
+    },
+    {
+      "id": "p25",
+      "name": "محمد",
+      "summary": "بنات وأزواج دون أسماء؛ لا أسماء آباء أو سلسلة إلى إسماعيل",
+      "references": [
+        "33:40",
+        "33:50",
+        "33:59"
+      ]
+    }
+  ],
+  "additional_designations": [
+    {
+      "name": "أحمد",
+      "references": [
+        "61:6"
+      ],
+      "named_lineage": null,
+      "identity_policy": "لا يفترض هذا السجل شخصًا إضافيًا ولا يبني نسبًا على اختلاف التسمية."
+    },
+    {
+      "name": "إسرائيل",
+      "references": [
+        "3:93",
+        "19:58"
+      ],
+      "identity_policy": "لا مساواة آلية باسم يعقوب ولا نبوة فردية مستنتجة من الاسم وحده."
+    }
+  ],
+  "entity_labels": {
+    "aazar": "آزر",
+    "ibrahim": "إبراهيم",
+    "ismail": "إسماعيل",
+    "ishaq": "إسحاق",
+    "yaqub": "يعقوب",
+    "yusuf": "يوسف",
+    "musa": "موسى",
+    "harun": "هارون أخو موسى",
+    "zakariya": "زكريا",
+    "yahya": "يحيى",
+    "dawud": "داود",
+    "sulayman": "سليمان",
+    "imran": "عمران أبو مريم",
+    "maryam": "مريم",
+    "isa": "عيسى",
+    "harun_in_maryam_address": "هارون في نداء مريم؛ الهوية غير مدمجة"
+  },
+  "relations": [
+    {
+      "from": "aazar",
+      "to": "ibrahim",
+      "type": "father_of",
+      "grade": "ق1",
+      "direct_parent_child_generation": true,
+      "references": [
+        "6:74"
+      ],
+      "editorial_description": "أبوة كما يصفها النص"
+    },
+    {
+      "from": "ibrahim",
+      "to": "ismail",
+      "type": "parenthood_from_birth_context",
+      "grade": "ق2",
+      "direct_parent_child_generation": true,
+      "references": [
+        "14:35",
+        "14:39"
+      ],
+      "editorial_description": "بنوة بدلالة سياق الهبة على الكبر"
+    },
+    {
+      "from": "ibrahim",
+      "to": "ishaq",
+      "type": "parenthood_from_birth_context",
+      "grade": "ق2",
+      "direct_parent_child_generation": true,
+      "references": [
+        "11:69",
+        "11:71",
+        "11:72",
+        "14:39"
+      ],
+      "editorial_description": "بنوة بسياق البشارة والولادة"
+    },
+    {
+      "from": "ibrahim",
+      "to": "yaqub",
+      "type": "broader_family_ancestry",
+      "grade": "ق3",
+      "direct_parent_child_generation": null,
+      "references": [
+        "11:71",
+        "19:49",
+        "29:27"
+      ],
+      "editorial_description": "مقطع ذرية؛ لا يحدد هذا الرابط جيلًا مباشرًا"
+    },
+    {
+      "from": "ibrahim",
+      "to": "yusuf",
+      "type": "ancestor_of",
+      "grade": "ق3",
+      "direct_parent_child_generation": false,
+      "references": [
+        "12:6",
+        "12:38"
+      ],
+      "editorial_description": "من آباء يوسف؛ دون إحصاء الوسائط"
+    },
+    {
+      "from": "ishaq",
+      "to": "yusuf",
+      "type": "ancestor_of",
+      "grade": "ق3",
+      "direct_parent_child_generation": false,
+      "references": [
+        "12:6",
+        "12:38"
+      ],
+      "editorial_description": "من آباء يوسف؛ دون إحصاء الوسائط"
+    },
+    {
+      "from": "ishaq",
+      "to": "yaqub",
+      "type": "birth_announcement_succession",
+      "grade": "ق4",
+      "direct_parent_child_generation": null,
+      "references": [
+        "11:71",
+        "21:72"
+      ],
+      "editorial_description": "بشارة يعقوب من وراء إسحاق؛ لا يصدر كسهم أبوة مباشرة"
+    },
+    {
+      "from": "yaqub",
+      "to": "yusuf",
+      "type": "father_of_identified_by_narrative",
+      "grade": "ق1",
+      "direct_parent_child_generation": true,
+      "references": [
+        "12:4",
+        "12:38",
+        "12:68",
+        "12:83",
+        "12:84",
+        "12:99",
+        "12:100"
+      ],
+      "editorial_description": "الأبوة صريحة والاسم معين بجمع القصة"
+    },
+    {
+      "from": "musa",
+      "to": "harun",
+      "type": "brother_of",
+      "grade": "ق1",
+      "direct_parent_child_generation": null,
+      "references": [
+        "19:53",
+        "20:29",
+        "20:30",
+        "28:34"
+      ],
+      "editorial_description": "أخوّة؛ ليست رابط أبوة"
+    },
+    {
+      "from": "zakariya",
+      "to": "yahya",
+      "type": "parenthood_from_birth_context",
+      "grade": "ق2",
+      "direct_parent_child_generation": true,
+      "references": [
+        "3:38",
+        "3:39",
+        "3:40",
+        "19:7",
+        "19:8",
+        "21:89",
+        "21:90"
+      ],
+      "editorial_description": "بنوة بسياق دعاء الذرية والبشارة بالغلام"
+    },
+    {
+      "from": "dawud",
+      "to": "sulayman",
+      "type": "gift_and_inheritance",
+      "grade": "ق4",
+      "direct_parent_child_generation": null,
+      "references": [
+        "38:30",
+        "27:16"
+      ],
+      "editorial_description": "الهبة والوراثة؛ لا يصدر كسهم أبوة مباشرة"
+    },
+    {
+      "from": "imran",
+      "to": "maryam",
+      "type": "father_of",
+      "grade": "ق1",
+      "direct_parent_child_generation": true,
+      "references": [
+        "66:12",
+        "3:35",
+        "3:36"
+      ],
+      "editorial_description": "مريم ابنة عمران"
+    },
+    {
+      "from": "maryam",
+      "to": "isa",
+      "type": "mother_of",
+      "grade": "ق1",
+      "direct_parent_child_generation": true,
+      "references": [
+        "3:45",
+        "19:20",
+        "19:22",
+        "19:34"
+      ],
+      "editorial_description": "عيسى ابن مريم"
+    },
+    {
+      "from": "imran",
+      "to": "isa",
+      "type": "maternal_grandfather_from_two_explicit_links",
+      "grade": "ق1-مركب",
+      "direct_parent_child_generation": false,
+      "references": [
+        "66:12",
+        "19:34"
+      ],
+      "editorial_description": "نتيجة جمع أبوة عمران لمريم وأمومة مريم لعيسى"
+    },
+    {
+      "from": "maryam",
+      "to": "harun_in_maryam_address",
+      "type": "address_as_sister_identity_unresolved",
+      "grade": "ق4",
+      "direct_parent_child_generation": null,
+      "references": [
+        "19:28"
+      ],
+      "editorial_description": "يحفظ نداء الأخوّة؛ لا يدمج الطرف الثاني بهارون أخي موسى"
+    }
+  ]
+}

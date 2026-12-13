@@ -1,0 +1,141 @@
+/* A shared square stage keeps all names and honorifics inside the same circle. */
+body {
+  min-width: 0;
+}
+.name-stage {
+  width: 500px;
+  height: 500px;
+}
+.name-orbit {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: none;
+}
+.name-lockup {
+  position: absolute;
+  inset: 17% 16% 21%;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) 52px;
+  gap: 20px;
+  max-width: none;
+  padding: 0;
+}
+.name-glyph-frame {
+  position: relative;
+  min-height: 0;
+  min-width: 0;
+}
+.name-lockup h2 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 56px;
+  line-height: 1;
+  width: max-content;
+  max-width: none;
+  margin: 0;
+  white-space: nowrap;
+  text-wrap: nowrap;
+}
+.name-ink {
+  display: inline-block;
+}
+.name-baseline {
+  display: inline-block;
+  width: 0;
+  height: 0;
+  vertical-align: baseline;
+}
+.name-lockup .honorific {
+  align-self: center;
+  margin: 0;
+  padding: 0;
+  font:
+    600 28px/1.8 "Noto Naskh Arabic",
+    serif;
+  color: var(--green);
+  white-space: nowrap;
+  text-align: center;
+}
+.symbol-control {
+  right: -36px;
+  bottom: -28px;
+}
+.name-lockup .long-honorific {
+  font-size: 24px;
+}
+.honorific-text {
+  display: inline-block;
+}
+.name-only .name-orbit {
+  opacity: 0.8;
+}
+.detail-person {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 16px;
+}
+.detail-person span {
+  margin: 0;
+  color: var(--green);
+  font-weight: 600;
+}
+@media (min-width: 1600px) {
+  .name-stage {
+    width: 540px;
+    height: 540px;
+  }
+}
+@media (max-width: 900px) {
+  .name-stage {
+    width: 440px;
+    height: 440px;
+  }
+  .name-lockup {
+    gap: 16px;
+    grid-template-rows: minmax(0, 1fr) 48px;
+  }
+  .name-lockup .honorific {
+    font-size: 26px;
+  }
+  .symbol-control {
+    right: -24px;
+  }
+}
+@media (max-width: 600px) {
+  .name-stage {
+    width: min(100%, 360px);
+    height: auto;
+    aspect-ratio: 1;
+    margin-inline: 0 10px;
+  }
+  .name-lockup {
+    inset: 18% 15% 23%;
+    grid-template-rows: minmax(0, 1fr) 38px;
+    gap: 12px;
+  }
+  .name-lockup .honorific {
+    font-size: clamp(19px, 5.4vw, 23px);
+    line-height: 1.8;
+  }
+  .name-lockup .long-honorific {
+    font-size: clamp(18px, 4.8vw, 21px);
+  }
+  .symbol-control {
+    right: -12px;
+    top: 82%;
+    bottom: auto;
+  }
+  .has-symbol .station-copy {
+    margin-top: 160px;
+  }
+  .station-copy {
+    width: min(100%, 285px);
+  }
+  .progress-rail {
+    right: 26px;
+  }
+}

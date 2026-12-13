@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "version": "1.0",
+  "report": "PROPHETS-LINEAGE-QURAN-ONLY-AR.md",
+  "report_sha256": "410678cf9aa2782aee3d249178ffb47bd3f2eafe81f7f27963d9ed2ddbb50169",
+  "template_sha256": "b97ac94400005b0727ae02030f5bfb1337cbe2ac6106718d481b6c971678b3f7",
+  "source_hashes": {
+    "data/quran-hafs-uthmani.md": "f3c4b30bdc8a96aaf06e10b3a3906874551c04965d5e8a3cb7fa2bba472c0422",
+    "data/quran-hafs-uthmani.xml": "c5052534d63d3856ce25413ff464d0b609f90169a202a1615aa8707efec81244"
+  },
+  "primary_profile_count": 25,
+  "additional_ahmad_section": true,
+  "source_verse_fields_compared": 6236,
+  "source_md_xml_differences": 0,
+  "full_verse_quotations": 160,
+  "quotation_differences": 0,
+  "internal_link_count": 366,
+  "broken_internal_links": 0,
+  "duplicate_anchors": 0,
+  "license_preserved_verbatim": true,
+  "reference_files_unchanged": true,
+  "project_verification_command": "python tools/verify_project.py",
+  "project_verification_exit_code": 0,
+  "scope": "فحص سلامة النصوص والروابط والاشتقاق؛ ليس تصديقًا علميًا آليًا على جميع استنتاجات القرابة."
+}

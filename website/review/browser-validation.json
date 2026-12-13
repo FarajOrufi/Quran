@@ -1,0 +1,1316 @@
+{
+  "desktop": {
+    "viewport": [
+      1440,
+      1000
+    ],
+    "start": {
+      "images": [
+        {
+          "loaded": true,
+          "src": "/assets/ship.png"
+        },
+        {
+          "loaded": true,
+          "src": "/assets/camel.png"
+        },
+        {
+          "loaded": true,
+          "src": "/assets/staff.png"
+        },
+        {
+          "loaded": true,
+          "src": "/assets/metal.png"
+        },
+        {
+          "loaded": true,
+          "src": "/assets/hoopoe.png"
+        },
+        {
+          "loaded": true,
+          "src": "/assets/cradle.png"
+        }
+      ],
+      "reduced": false,
+      "revealed": 1,
+      "total": 25
+    },
+    "scroll": [
+      {
+        "current": "إدريس",
+        "revealed": 3,
+        "scrollY": 1443.199951171875
+      },
+      {
+        "current": "نوح",
+        "revealed": 3,
+        "scrollY": 2356
+      },
+      {
+        "current": "هود",
+        "revealed": 4,
+        "scrollY": 2856
+      },
+      {
+        "current": "صالح",
+        "revealed": 5,
+        "scrollY": 3867.199951171875
+      }
+    ],
+    "symbols": [
+      {
+        "id": "adam",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "آدمعليه السلام",
+        "quotes": [
+          {
+            "ref": "2:31",
+            "sha256": "29a15e64718120785beecae9342fbc8548f7eab74e2f079012eab228575c9c74"
+          },
+          {
+            "ref": "2:32",
+            "sha256": "272ea9871106f5792b147b5718d54b826718ec9747ca98f10e961a1acae98b5c"
+          },
+          {
+            "ref": "2:33",
+            "sha256": "8eba91134fb665a9ce1bde0ce98d41568bcd5788894a8a62a73f88768bca5366"
+          }
+        ],
+        "scrollY": 216.8000030517578,
+        "title": "تعليم الأسماء",
+        "closed": {
+          "open": false,
+          "scrollY": 216.8000030517578
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "nuh",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "نوحعليه السلام",
+        "quotes": [
+          {
+            "ref": "11:37",
+            "sha256": "d01f8a4ecc555c2618d3021e29bec6a91b1c7ddf47f18e84aeea704ee3285074"
+          },
+          {
+            "ref": "11:40",
+            "sha256": "44a6d59183f540d200b71dc1ab28198bf216223750268a41a99bc9087814dd7e"
+          },
+          {
+            "ref": "11:41",
+            "sha256": "ffd6276f607a63cfe9eaa2334606c58cf80fb1c1a5c3623691eb05368cf836cc"
+          },
+          {
+            "ref": "11:42",
+            "sha256": "4b06382a7fbb39332dc55413c00d8fbb412adc98118ff4853200e932341fbe85"
+          },
+          {
+            "ref": "11:44",
+            "sha256": "7dbe31b636ec0e8fd19bb9480f353009a447a049af83862457929b3acd7c66d5"
+          },
+          {
+            "ref": "11:48",
+            "sha256": "8a330164a550168799431e6363d995c7d28690acbe1093a54f6455e20ddc6629"
+          },
+          {
+            "ref": "54:9",
+            "sha256": "5f608a5346650953ee9f9968edd795dab54e9df7bb05a44834f381c3d22662ff"
+          },
+          {
+            "ref": "54:13",
+            "sha256": "d736eabb37b1d47934b2019e58878df7fdfaecdf974922fc69f9ce056a375f1e"
+          },
+          {
+            "ref": "54:14",
+            "sha256": "9d0155b27ac43e163d9e58c58a8653f20d08c3e99b8f5de0ba9aa555834e2035"
+          },
+          {
+            "ref": "54:15",
+            "sha256": "8e43d8049e5b3816a28155e032032482b004fdedf40bcf9f8747351d116e4d4d"
+          }
+        ],
+        "scrollY": 2196,
+        "title": "السفينة والنجاة",
+        "closed": {
+          "open": false,
+          "scrollY": 2196
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "salih",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "صالحعليه السلام",
+        "quotes": [
+          {
+            "ref": "7:73",
+            "sha256": "3e3a654a7fb2b545d6b1ba457b280971e0ef4d52fda973d5263392172733c4c5"
+          },
+          {
+            "ref": "11:64",
+            "sha256": "68e49a354400fb83ff82707ed8fbaf37e4ac679b227595c3564c4f769062b3f8"
+          },
+          {
+            "ref": "26:142",
+            "sha256": "a8b4d1f35a5d5c625a946f05281b1591284aac3e0359740aa2d5873fa3d37bc7"
+          },
+          {
+            "ref": "26:155",
+            "sha256": "5626da3c49a1ffb84abb9ee2349dcd6a675436c04c4f45385e4b0e851d194780"
+          }
+        ],
+        "scrollY": 4141.60009765625,
+        "title": "الناقة آية",
+        "closed": {
+          "open": false,
+          "scrollY": 4141.60009765625
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "ibrahim",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "إبراهيمعليه السلام",
+        "quotes": [
+          {
+            "ref": "21:68",
+            "sha256": "00fd77eb587d92cee64d211d03d14f74ffc7757ca45d593a9417ceff5eef967f"
+          },
+          {
+            "ref": "21:69",
+            "sha256": "cd7619eb44614e4862244c393eae090de1b6b436f09e259ba2eedca1ad34bdc9"
+          },
+          {
+            "ref": "21:70",
+            "sha256": "24daa9079e42b47cf2e1ebdbd2a68a4f9deb9d25bc592742b2043ee54b2ae66b"
+          }
+        ],
+        "scrollY": 5154.39990234375,
+        "title": "برد وسلام على إبراهيم",
+        "closed": {
+          "open": false,
+          "scrollY": 5154.39990234375
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "ismail",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "إسماعيلعليه السلام",
+        "quotes": [
+          {
+            "ref": "2:127",
+            "sha256": "e728b89ba5452e68f861cbc673ab0e94072049568bab5ceeb99e77ab3184b24d"
+          }
+        ],
+        "scrollY": 7134.39990234375,
+        "title": "رفع قواعد البيت",
+        "closed": {
+          "open": false,
+          "scrollY": 7134.39990234375
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "yaqub",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "يعقوبعليه السلام",
+        "quotes": [
+          {
+            "ref": "12:68",
+            "sha256": "cd17d6cea7bde020237e4acc0d6ccecc1629dea438236485ef0aa8b174e14ed5"
+          },
+          {
+            "ref": "12:84",
+            "sha256": "81e53c884fa51d38d321c70f8bc957ca02757594f29a218683c9262bd619f375"
+          },
+          {
+            "ref": "12:93",
+            "sha256": "f49be4fda0fb1cee3722f0d0f6d632571b386c931f625812d14fca9fd0a8efc6"
+          },
+          {
+            "ref": "12:94",
+            "sha256": "303d7b15f324e7afca686c8ada9cb8b1ddbf53d345e7835166857e54701822d6"
+          },
+          {
+            "ref": "12:96",
+            "sha256": "dc5aa74dc6031dfafef73627d45c3cfa588165847a2ec18c1ddc7f0df2ae5ba5"
+          }
+        ],
+        "scrollY": 9115.2001953125,
+        "title": "القميص وعودة البصر",
+        "closed": {
+          "open": false,
+          "scrollY": 9115.2001953125
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "yusuf",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "يوسفعليه السلام",
+        "quotes": [
+          {
+            "ref": "12:68",
+            "sha256": "cd17d6cea7bde020237e4acc0d6ccecc1629dea438236485ef0aa8b174e14ed5"
+          },
+          {
+            "ref": "12:84",
+            "sha256": "81e53c884fa51d38d321c70f8bc957ca02757594f29a218683c9262bd619f375"
+          },
+          {
+            "ref": "12:93",
+            "sha256": "f49be4fda0fb1cee3722f0d0f6d632571b386c931f625812d14fca9fd0a8efc6"
+          },
+          {
+            "ref": "12:94",
+            "sha256": "303d7b15f324e7afca686c8ada9cb8b1ddbf53d345e7835166857e54701822d6"
+          },
+          {
+            "ref": "12:96",
+            "sha256": "dc5aa74dc6031dfafef73627d45c3cfa588165847a2ec18c1ddc7f0df2ae5ba5"
+          }
+        ],
+        "scrollY": 10136.7998046875,
+        "title": "القميص وعودة البصر",
+        "closed": {
+          "open": false,
+          "scrollY": 10136.7998046875
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "shuayb",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "شعيبعليه السلام",
+        "quotes": [
+          {
+            "ref": "7:85",
+            "sha256": "2e6f329c82bb3264d4a678a05399ceaa622321c69c2622ae1d1a9296a5d41da6"
+          }
+        ],
+        "scrollY": 11124,
+        "title": "الوفاء بالكيل والميزان",
+        "closed": {
+          "open": false,
+          "scrollY": 11124
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "ayyub",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "أيوبعليه السلام",
+        "quotes": [
+          {
+            "ref": "21:83",
+            "sha256": "33da4127df8eb25f5f1add0b6c4d4e2d6fbfd9471f394ec7300ac798ad0e8b1c"
+          },
+          {
+            "ref": "21:84",
+            "sha256": "e261b859400619cdb180ecc5321a0aeccb99ad225da58900385ea97c408f07eb"
+          },
+          {
+            "ref": "38:41",
+            "sha256": "c881af48d4020fd02033db5a7c5ed597fbf16494a10c31cc67644af5724ad54c"
+          },
+          {
+            "ref": "38:42",
+            "sha256": "71a2c52ceba20f2cfb9d07b2652699ecf1aef3d2f16f7e80e3df7fd90d2f60f1"
+          },
+          {
+            "ref": "38:43",
+            "sha256": "bd855448a3fed773307447cb07e3ffaa76eee8219957e236102dd588bcd369ce"
+          }
+        ],
+        "scrollY": 12099.2001953125,
+        "title": "كشف الضر والمغتسل والشراب",
+        "closed": {
+          "open": false,
+          "scrollY": 12099.2001953125
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "musa",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "موسىعليه السلام",
+        "quotes": [
+          {
+            "ref": "20:17",
+            "sha256": "02f2d08ea447c831c847361087f5029f52176632e0e73b450716353956fd1aef"
+          },
+          {
+            "ref": "20:18",
+            "sha256": "d0c888e7b647b04380a94c4e3ef2f6b984cd2f0676e432493dd240d7763935d0"
+          },
+          {
+            "ref": "20:19",
+            "sha256": "113ca61ad4fbfb6b5a42a6741bd86c1f0ad18701b13b66dbb588180baaf60fe6"
+          },
+          {
+            "ref": "20:20",
+            "sha256": "ec533faa70a99993e7da55815cf64e25104ad456612242ad094095adac6281b8"
+          },
+          {
+            "ref": "20:21",
+            "sha256": "0293dd814b97d876a88f06d23431b7d7ae19a1a0075de52a0de03a7d686baf0c"
+          },
+          {
+            "ref": "20:23",
+            "sha256": "bbb81e499eef442d1322a014d7f644d1f0f0d3dbe9f74d856b1b5235604ce7e3"
+          }
+        ],
+        "scrollY": 14091.2001953125,
+        "title": "العصا التي صارت حية",
+        "closed": {
+          "open": false,
+          "scrollY": 14091.2001953125
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "harun",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "هارونعليه السلام",
+        "quotes": [
+          {
+            "ref": "21:48",
+            "sha256": "fa1eb03db443449768e7d4a6dafab5b1235df2d972105ad7c7ac279f59db10f4"
+          }
+        ],
+        "scrollY": 15077.599609375,
+        "title": "إيتاء الفرقان والضياء والذكر",
+        "closed": {
+          "open": false,
+          "scrollY": 15077.599609375
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "dawud",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "داودعليه السلام",
+        "quotes": [
+          {
+            "ref": "34:10",
+            "sha256": "2e3cf564f352b781f3d6939a3560f0762d5ad0c20a30a891221c55cc09bd3af0"
+          },
+          {
+            "ref": "34:11",
+            "sha256": "7d58e8f3814b08c2a79fffc1adcc9de894d9aed35349d580915241f216a85849"
+          }
+        ],
+        "scrollY": 16064.7998046875,
+        "title": "إلانة الحديد",
+        "closed": {
+          "open": false,
+          "scrollY": 16064.7998046875
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "sulayman",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "سليمانعليه السلام",
+        "quotes": [
+          {
+            "ref": "27:16",
+            "sha256": "ee2036945791b636ccc6c8fea3f39c1fa938fac821e7b2929784aba95d6eb5ef"
+          },
+          {
+            "ref": "27:17",
+            "sha256": "562c569fb8ebffcca0923e4e227bef803cc76c4a0efa942260b9ef5f822ca7e3"
+          },
+          {
+            "ref": "27:20",
+            "sha256": "64270e00baa2fc3da38737fb97b5d39e696df1485e4a0feeaa1b391fdd3547ce"
+          },
+          {
+            "ref": "27:21",
+            "sha256": "c00c61a5bbe35d3b5935cc55a12b424565b63ed6cc565321eb0b9c976577e556"
+          },
+          {
+            "ref": "27:22",
+            "sha256": "3be117d92c5b542fd0d2e7473fbe51ac68e5c4946862fdfd26519081112d854a"
+          },
+          {
+            "ref": "27:23",
+            "sha256": "40f338f0f86833a88e56de633e8fb7d796d2e7ec3eb1e6bfb69cb8fec686e375"
+          },
+          {
+            "ref": "27:27",
+            "sha256": "d006f36abc189919cee00106573ead2a664e9832db11ac9711f3bbbb29798e20"
+          },
+          {
+            "ref": "27:28",
+            "sha256": "f478015d1ea1321038d564a4c751d00543ac28aeb452b8885bc0f246644a2056"
+          }
+        ],
+        "scrollY": 17052,
+        "title": "منطق الطير وخبر الهدهد",
+        "closed": {
+          "open": false,
+          "scrollY": 17052
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "yunus",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "يونسعليه السلام",
+        "quotes": [
+          {
+            "ref": "37:139",
+            "sha256": "a865ae4aa87cd4c6154eaa42916a9e409121ff19279e030f7fdf18f35acb77ad"
+          },
+          {
+            "ref": "37:140",
+            "sha256": "c88879d1bf633ffc66fc7904e98656bafc2a3917c1895b786830458dacb22a5c"
+          },
+          {
+            "ref": "37:141",
+            "sha256": "d287b7569c13c057ec0495ad7e8a3cbd87be4b16deb2f6737b6a2ea36c4142e5"
+          },
+          {
+            "ref": "37:142",
+            "sha256": "7a34d0c164001d37932ae13f391b75dfe791bc0358b7a48ba913bc8975470d50"
+          },
+          {
+            "ref": "37:143",
+            "sha256": "5755547f164886b0130dc1e86ef852798d00585728d2b764c525e19d974e5934"
+          },
+          {
+            "ref": "37:144",
+            "sha256": "916ba93b6146e7b8a159103d75237498404deec78c3ef3db73a6890b0b070e51"
+          },
+          {
+            "ref": "37:145",
+            "sha256": "b5a67e75acae38dd882b1c1a9a5327ba80e307efa8805ce0ecc7462467c94b25"
+          }
+        ],
+        "scrollY": 20025.599609375,
+        "title": "النجاة بعد التقام الحوت",
+        "closed": {
+          "open": false,
+          "scrollY": 20025.599609375
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "zakariya",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "زكرياعليه السلام",
+        "quotes": [
+          {
+            "ref": "3:38",
+            "sha256": "828efd55c1db432d1ed6e19feba1839ee5b285692a9bea4d36934150f62564b7"
+          },
+          {
+            "ref": "3:39",
+            "sha256": "638bdc0f60c9119986d27ef4c6a0a1306b3364638bdc7b0972093e72c107fd60"
+          },
+          {
+            "ref": "3:40",
+            "sha256": "ab639e5de774a193d106c593dc7278db84b756cc26031f3c89116cafe80a184e"
+          },
+          {
+            "ref": "3:41",
+            "sha256": "a0a2f5c49e0b8ebd7609c36845064fe1210d14cdc4740c6a1b9f927c9116da8e"
+          },
+          {
+            "ref": "19:7",
+            "sha256": "1c4cffe84f9c9beca532f14d9f887e5148f52c38892324a592fd109326c1eb78"
+          },
+          {
+            "ref": "19:8",
+            "sha256": "1f9a1af9fe85a763192423462f88a1a06ef9b1c4c6fb00acf70caf4ff62d42e4"
+          },
+          {
+            "ref": "19:9",
+            "sha256": "5b7e7d8468278bd109597e3189ec4a7f33d7706dd88b95e864afe56eaf84c73f"
+          },
+          {
+            "ref": "19:10",
+            "sha256": "83f795be06281b5f5e3c246ff87663e33058c18dca3c1a9361dc1d88dc35292c"
+          }
+        ],
+        "scrollY": 21047.19921875,
+        "title": "آية زكريا في سياق البشارة",
+        "closed": {
+          "open": false,
+          "scrollY": 21047.19921875
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "yahya",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "يحيىعليه السلام",
+        "quotes": [
+          {
+            "ref": "19:12",
+            "sha256": "912aab74059be640c132099159d70fea8aa0cd1a2c1224cb9e5c82dab57f9161"
+          }
+        ],
+        "scrollY": 22034.400390625,
+        "title": "إيتاء الحكم صبيًا",
+        "closed": {
+          "open": false,
+          "scrollY": 22034.400390625
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "isa",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "عيسىعليه السلام",
+        "quotes": [
+          {
+            "ref": "19:29",
+            "sha256": "1358a018e6077ee6595f08ca951189596780bd4f12f2241505e6de6f2323886a"
+          },
+          {
+            "ref": "19:30",
+            "sha256": "7409cffcc0f335164a08b5766a74080dbdbf240f2402fe45f9bbd44fd4a5c977"
+          },
+          {
+            "ref": "19:34",
+            "sha256": "71536a9d7b1e340b9cb5182f6a7b992fd57666d8fc1510311c18fcffe393f995"
+          },
+          {
+            "ref": "5:110",
+            "sha256": "9fc3eeeb3ece64dc5cdbaf27697f6d4053fad0566ba83aaba77baaf52e1e161f"
+          }
+        ],
+        "scrollY": 23021.599609375,
+        "title": "الكلام في المهد",
+        "closed": {
+          "open": false,
+          "scrollY": 23021.599609375
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "muhammad",
+        "correctTitle": true,
+        "focus": "إغلاق",
+        "person": "محمدصلى الله عليه وسلم",
+        "quotes": [
+          {
+            "ref": "47:2",
+            "sha256": "7f2c76e371ff6b6b09eb58c2541e0c5c7209471c1aa315cc52663cd655dfe010"
+          },
+          {
+            "ref": "29:50",
+            "sha256": "cf6e79dff886879b822a8b0fcc49cdcbb8edf2d5cd5ea182411cef9736f22a35"
+          },
+          {
+            "ref": "29:51",
+            "sha256": "1ed2d0205b89fb26ff9a9c92ec6cf681c10de2773bf4f240e84bf90b9e543bdc"
+          },
+          {
+            "ref": "17:88",
+            "sha256": "52ee87570cb2680db44564a37e692bb5d0e954d670c61d8be96a0334ac6dd2bd"
+          },
+          {
+            "ref": "2:23",
+            "sha256": "b4c8b940928b19f3359ef3f0eeb883161e03f1b4cedd240a408469547bab79aa"
+          }
+        ],
+        "scrollY": 24036.80078125,
+        "title": "القرآن المنزل والتحدي بالإتيان بمثله",
+        "closed": {
+          "open": false,
+          "scrollY": 24036.80078125
+        },
+        "positionPreserved": true
+      }
+    ]
+  },
+  "mobile": {
+    "viewport": [
+      390,
+      844
+    ],
+    "before": {
+      "revealed": 1,
+      "scrollY": 166.39999389648438
+    },
+    "after": {
+      "current": "إدريس",
+      "revealed": 2,
+      "scrollY": 1092.800048828125
+    },
+    "third": {
+      "current": "نوح",
+      "revealed": 4,
+      "scrollY": 2019.199951171875,
+      "visible": [
+        {
+          "id": "nuh",
+          "nameDuration": "0.9s, 0.9s",
+          "nameOpacity": "1",
+          "symbolDelay": "0.32s",
+          "symbolOpacity": "1"
+        },
+        {
+          "id": "hud",
+          "nameDuration": "0.9s, 0.9s",
+          "nameOpacity": "1",
+          "symbolDelay": null,
+          "symbolOpacity": null
+        }
+      ]
+    },
+    "symbols": [
+      {
+        "id": "adam",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "2:31",
+            "sha256": "29a15e64718120785beecae9342fbc8548f7eab74e2f079012eab228575c9c74"
+          },
+          {
+            "ref": "2:32",
+            "sha256": "272ea9871106f5792b147b5718d54b826718ec9747ca98f10e961a1acae98b5c"
+          },
+          {
+            "ref": "2:33",
+            "sha256": "8eba91134fb665a9ce1bde0ce98d41568bcd5788894a8a62a73f88768bca5366"
+          }
+        ],
+        "scrollY": 215.1999969482422,
+        "title": "تعليم الأسماء",
+        "closed": {
+          "open": false,
+          "scrollY": 215.1999969482422
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "nuh",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "11:37",
+            "sha256": "d01f8a4ecc555c2618d3021e29bec6a91b1c7ddf47f18e84aeea704ee3285074"
+          },
+          {
+            "ref": "11:40",
+            "sha256": "44a6d59183f540d200b71dc1ab28198bf216223750268a41a99bc9087814dd7e"
+          },
+          {
+            "ref": "11:41",
+            "sha256": "ffd6276f607a63cfe9eaa2334606c58cf80fb1c1a5c3623691eb05368cf836cc"
+          },
+          {
+            "ref": "11:42",
+            "sha256": "4b06382a7fbb39332dc55413c00d8fbb412adc98118ff4853200e932341fbe85"
+          },
+          {
+            "ref": "11:44",
+            "sha256": "7dbe31b636ec0e8fd19bb9480f353009a447a049af83862457929b3acd7c66d5"
+          },
+          {
+            "ref": "11:48",
+            "sha256": "8a330164a550168799431e6363d995c7d28690acbe1093a54f6455e20ddc6629"
+          },
+          {
+            "ref": "54:9",
+            "sha256": "5f608a5346650953ee9f9968edd795dab54e9df7bb05a44834f381c3d22662ff"
+          },
+          {
+            "ref": "54:13",
+            "sha256": "d736eabb37b1d47934b2019e58878df7fdfaecdf974922fc69f9ce056a375f1e"
+          },
+          {
+            "ref": "54:14",
+            "sha256": "9d0155b27ac43e163d9e58c58a8653f20d08c3e99b8f5de0ba9aa555834e2035"
+          },
+          {
+            "ref": "54:15",
+            "sha256": "8e43d8049e5b3816a28155e032032482b004fdedf40bcf9f8747351d116e4d4d"
+          }
+        ],
+        "scrollY": 1859.199951171875,
+        "title": "السفينة والنجاة",
+        "closed": {
+          "open": false,
+          "scrollY": 1859.199951171875
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "salih",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "7:73",
+            "sha256": "3e3a654a7fb2b545d6b1ba457b280971e0ef4d52fda973d5263392172733c4c5"
+          },
+          {
+            "ref": "11:64",
+            "sha256": "68e49a354400fb83ff82707ed8fbaf37e4ac679b227595c3564c4f769062b3f8"
+          },
+          {
+            "ref": "26:142",
+            "sha256": "a8b4d1f35a5d5c625a946f05281b1591284aac3e0359740aa2d5873fa3d37bc7"
+          },
+          {
+            "ref": "26:155",
+            "sha256": "5626da3c49a1ffb84abb9ee2349dcd6a675436c04c4f45385e4b0e851d194780"
+          }
+        ],
+        "scrollY": 3469.60009765625,
+        "title": "الناقة آية",
+        "closed": {
+          "open": false,
+          "scrollY": 3469.60009765625
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "ibrahim",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "21:68",
+            "sha256": "00fd77eb587d92cee64d211d03d14f74ffc7757ca45d593a9417ceff5eef967f"
+          },
+          {
+            "ref": "21:69",
+            "sha256": "cd7619eb44614e4862244c393eae090de1b6b436f09e259ba2eedca1ad34bdc9"
+          },
+          {
+            "ref": "21:70",
+            "sha256": "24daa9079e42b47cf2e1ebdbd2a68a4f9deb9d25bc592742b2043ee54b2ae66b"
+          }
+        ],
+        "scrollY": 4303.2001953125,
+        "title": "برد وسلام على إبراهيم",
+        "closed": {
+          "open": false,
+          "scrollY": 4303.2001953125
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "ismail",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "2:127",
+            "sha256": "e728b89ba5452e68f861cbc673ab0e94072049568bab5ceeb99e77ab3184b24d"
+          }
+        ],
+        "scrollY": 5888,
+        "title": "رفع قواعد البيت",
+        "closed": {
+          "open": false,
+          "scrollY": 5888
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "yaqub",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "12:68",
+            "sha256": "cd17d6cea7bde020237e4acc0d6ccecc1629dea438236485ef0aa8b174e14ed5"
+          },
+          {
+            "ref": "12:84",
+            "sha256": "81e53c884fa51d38d321c70f8bc957ca02757594f29a218683c9262bd619f375"
+          },
+          {
+            "ref": "12:93",
+            "sha256": "f49be4fda0fb1cee3722f0d0f6d632571b386c931f625812d14fca9fd0a8efc6"
+          },
+          {
+            "ref": "12:94",
+            "sha256": "303d7b15f324e7afca686c8ada9cb8b1ddbf53d345e7835166857e54701822d6"
+          },
+          {
+            "ref": "12:96",
+            "sha256": "dc5aa74dc6031dfafef73627d45c3cfa588165847a2ec18c1ddc7f0df2ae5ba5"
+          }
+        ],
+        "scrollY": 7472.7998046875,
+        "title": "القميص وعودة البصر",
+        "closed": {
+          "open": false,
+          "scrollY": 7472.7998046875
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "yusuf",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "12:68",
+            "sha256": "cd17d6cea7bde020237e4acc0d6ccecc1629dea438236485ef0aa8b174e14ed5"
+          },
+          {
+            "ref": "12:84",
+            "sha256": "81e53c884fa51d38d321c70f8bc957ca02757594f29a218683c9262bd619f375"
+          },
+          {
+            "ref": "12:93",
+            "sha256": "f49be4fda0fb1cee3722f0d0f6d632571b386c931f625812d14fca9fd0a8efc6"
+          },
+          {
+            "ref": "12:94",
+            "sha256": "303d7b15f324e7afca686c8ada9cb8b1ddbf53d345e7835166857e54701822d6"
+          },
+          {
+            "ref": "12:96",
+            "sha256": "dc5aa74dc6031dfafef73627d45c3cfa588165847a2ec18c1ddc7f0df2ae5ba5"
+          }
+        ],
+        "scrollY": 8338.400390625,
+        "title": "القميص وعودة البصر",
+        "closed": {
+          "open": false,
+          "scrollY": 8338.400390625
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "shuayb",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "7:85",
+            "sha256": "2e6f329c82bb3264d4a678a05399ceaa622321c69c2622ae1d1a9296a5d41da6"
+          }
+        ],
+        "scrollY": 9172,
+        "title": "الوفاء بالكيل والميزان",
+        "closed": {
+          "open": false,
+          "scrollY": 9172
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "ayyub",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "21:83",
+            "sha256": "33da4127df8eb25f5f1add0b6c4d4e2d6fbfd9471f394ec7300ac798ad0e8b1c"
+          },
+          {
+            "ref": "21:84",
+            "sha256": "e261b859400619cdb180ecc5321a0aeccb99ad225da58900385ea97c408f07eb"
+          },
+          {
+            "ref": "38:41",
+            "sha256": "c881af48d4020fd02033db5a7c5ed597fbf16494a10c31cc67644af5724ad54c"
+          },
+          {
+            "ref": "38:42",
+            "sha256": "71a2c52ceba20f2cfb9d07b2652699ecf1aef3d2f16f7e80e3df7fd90d2f60f1"
+          },
+          {
+            "ref": "38:43",
+            "sha256": "bd855448a3fed773307447cb07e3ffaa76eee8219957e236102dd588bcd369ce"
+          }
+        ],
+        "scrollY": 10014.400390625,
+        "title": "كشف الضر والمغتسل والشراب",
+        "closed": {
+          "open": false,
+          "scrollY": 10014.400390625
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "musa",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "20:17",
+            "sha256": "02f2d08ea447c831c847361087f5029f52176632e0e73b450716353956fd1aef"
+          },
+          {
+            "ref": "20:18",
+            "sha256": "d0c888e7b647b04380a94c4e3ef2f6b984cd2f0676e432493dd240d7763935d0"
+          },
+          {
+            "ref": "20:19",
+            "sha256": "113ca61ad4fbfb6b5a42a6741bd86c1f0ad18701b13b66dbb588180baaf60fe6"
+          },
+          {
+            "ref": "20:20",
+            "sha256": "ec533faa70a99993e7da55815cf64e25104ad456612242ad094095adac6281b8"
+          },
+          {
+            "ref": "20:21",
+            "sha256": "0293dd814b97d876a88f06d23431b7d7ae19a1a0075de52a0de03a7d686baf0c"
+          },
+          {
+            "ref": "20:23",
+            "sha256": "bbb81e499eef442d1322a014d7f644d1f0f0d3dbe9f74d856b1b5235604ce7e3"
+          }
+        ],
+        "scrollY": 11590.400390625,
+        "title": "العصا التي صارت حية",
+        "closed": {
+          "open": false,
+          "scrollY": 11590.400390625
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "harun",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "21:48",
+            "sha256": "fa1eb03db443449768e7d4a6dafab5b1235df2d972105ad7c7ac279f59db10f4"
+          }
+        ],
+        "scrollY": 12432.7998046875,
+        "title": "إيتاء الفرقان والضياء والذكر",
+        "closed": {
+          "open": false,
+          "scrollY": 12432.7998046875
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "dawud",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "34:10",
+            "sha256": "2e3cf564f352b781f3d6939a3560f0762d5ad0c20a30a891221c55cc09bd3af0"
+          },
+          {
+            "ref": "34:11",
+            "sha256": "7d58e8f3814b08c2a79fffc1adcc9de894d9aed35349d580915241f216a85849"
+          }
+        ],
+        "scrollY": 13256.7998046875,
+        "title": "إلانة الحديد",
+        "closed": {
+          "open": false,
+          "scrollY": 13256.7998046875
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "sulayman",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "27:16",
+            "sha256": "ee2036945791b636ccc6c8fea3f39c1fa938fac821e7b2929784aba95d6eb5ef"
+          },
+          {
+            "ref": "27:17",
+            "sha256": "562c569fb8ebffcca0923e4e227bef803cc76c4a0efa942260b9ef5f822ca7e3"
+          },
+          {
+            "ref": "27:20",
+            "sha256": "64270e00baa2fc3da38737fb97b5d39e696df1485e4a0feeaa1b391fdd3547ce"
+          },
+          {
+            "ref": "27:21",
+            "sha256": "c00c61a5bbe35d3b5935cc55a12b424565b63ed6cc565321eb0b9c976577e556"
+          },
+          {
+            "ref": "27:22",
+            "sha256": "3be117d92c5b542fd0d2e7473fbe51ac68e5c4946862fdfd26519081112d854a"
+          },
+          {
+            "ref": "27:23",
+            "sha256": "40f338f0f86833a88e56de633e8fb7d796d2e7ec3eb1e6bfb69cb8fec686e375"
+          },
+          {
+            "ref": "27:27",
+            "sha256": "d006f36abc189919cee00106573ead2a664e9832db11ac9711f3bbbb29798e20"
+          },
+          {
+            "ref": "27:28",
+            "sha256": "f478015d1ea1321038d564a4c751d00543ac28aeb452b8885bc0f246644a2056"
+          }
+        ],
+        "scrollY": 14090.400390625,
+        "title": "منطق الطير وخبر الهدهد",
+        "closed": {
+          "open": false,
+          "scrollY": 14090.400390625
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "yunus",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "37:139",
+            "sha256": "a865ae4aa87cd4c6154eaa42916a9e409121ff19279e030f7fdf18f35acb77ad"
+          },
+          {
+            "ref": "37:140",
+            "sha256": "c88879d1bf633ffc66fc7904e98656bafc2a3917c1895b786830458dacb22a5c"
+          },
+          {
+            "ref": "37:141",
+            "sha256": "d287b7569c13c057ec0495ad7e8a3cbd87be4b16deb2f6737b6a2ea36c4142e5"
+          },
+          {
+            "ref": "37:142",
+            "sha256": "7a34d0c164001d37932ae13f391b75dfe791bc0358b7a48ba913bc8975470d50"
+          },
+          {
+            "ref": "37:143",
+            "sha256": "5755547f164886b0130dc1e86ef852798d00585728d2b764c525e19d974e5934"
+          },
+          {
+            "ref": "37:144",
+            "sha256": "916ba93b6146e7b8a159103d75237498404deec78c3ef3db73a6890b0b070e51"
+          },
+          {
+            "ref": "37:145",
+            "sha256": "b5a67e75acae38dd882b1c1a9a5327ba80e307efa8805ce0ecc7462467c94b25"
+          }
+        ],
+        "scrollY": 16426.400390625,
+        "title": "النجاة بعد التقام الحوت",
+        "closed": {
+          "open": false,
+          "scrollY": 16426.400390625
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "zakariya",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "3:38",
+            "sha256": "828efd55c1db432d1ed6e19feba1839ee5b285692a9bea4d36934150f62564b7"
+          },
+          {
+            "ref": "3:39",
+            "sha256": "638bdc0f60c9119986d27ef4c6a0a1306b3364638bdc7b0972093e72c107fd60"
+          },
+          {
+            "ref": "3:40",
+            "sha256": "ab639e5de774a193d106c593dc7278db84b756cc26031f3c89116cafe80a184e"
+          },
+          {
+            "ref": "3:41",
+            "sha256": "a0a2f5c49e0b8ebd7609c36845064fe1210d14cdc4740c6a1b9f927c9116da8e"
+          },
+          {
+            "ref": "19:7",
+            "sha256": "1c4cffe84f9c9beca532f14d9f887e5148f52c38892324a592fd109326c1eb78"
+          },
+          {
+            "ref": "19:8",
+            "sha256": "1f9a1af9fe85a763192423462f88a1a06ef9b1c4c6fb00acf70caf4ff62d42e4"
+          },
+          {
+            "ref": "19:9",
+            "sha256": "5b7e7d8468278bd109597e3189ec4a7f33d7706dd88b95e864afe56eaf84c73f"
+          },
+          {
+            "ref": "19:10",
+            "sha256": "83f795be06281b5f5e3c246ff87663e33058c18dca3c1a9361dc1d88dc35292c"
+          }
+        ],
+        "scrollY": 17260,
+        "title": "آية زكريا في سياق البشارة",
+        "closed": {
+          "open": false,
+          "scrollY": 17260
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "yahya",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "19:12",
+            "sha256": "912aab74059be640c132099159d70fea8aa0cd1a2c1224cb9e5c82dab57f9161"
+          }
+        ],
+        "scrollY": 18093.599609375,
+        "title": "إيتاء الحكم صبيًا",
+        "closed": {
+          "open": false,
+          "scrollY": 18093.599609375
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "isa",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "19:29",
+            "sha256": "1358a018e6077ee6595f08ca951189596780bd4f12f2241505e6de6f2323886a"
+          },
+          {
+            "ref": "19:30",
+            "sha256": "7409cffcc0f335164a08b5766a74080dbdbf240f2402fe45f9bbd44fd4a5c977"
+          },
+          {
+            "ref": "19:34",
+            "sha256": "71536a9d7b1e340b9cb5182f6a7b992fd57666d8fc1510311c18fcffe393f995"
+          },
+          {
+            "ref": "5:110",
+            "sha256": "9fc3eeeb3ece64dc5cdbaf27697f6d4053fad0566ba83aaba77baaf52e1e161f"
+          }
+        ],
+        "scrollY": 18894.400390625,
+        "title": "الكلام في المهد",
+        "closed": {
+          "open": false,
+          "scrollY": 18894.400390625
+        },
+        "positionPreserved": true
+      },
+      {
+        "id": "muhammad",
+        "correctTitle": true,
+        "overflow": false,
+        "quotes": [
+          {
+            "ref": "47:2",
+            "sha256": "7f2c76e371ff6b6b09eb58c2541e0c5c7209471c1aa315cc52663cd655dfe010"
+          },
+          {
+            "ref": "29:50",
+            "sha256": "cf6e79dff886879b822a8b0fcc49cdcbb8edf2d5cd5ea182411cef9736f22a35"
+          },
+          {
+            "ref": "29:51",
+            "sha256": "1ed2d0205b89fb26ff9a9c92ec6cf681c10de2773bf4f240e84bf90b9e543bdc"
+          },
+          {
+            "ref": "17:88",
+            "sha256": "52ee87570cb2680db44564a37e692bb5d0e954d670c61d8be96a0334ac6dd2bd"
+          },
+          {
+            "ref": "2:23",
+            "sha256": "b4c8b940928b19f3359ef3f0eeb883161e03f1b4cedd240a408469547bab79aa"
+          }
+        ],
+        "scrollY": 19777.599609375,
+        "title": "القرآن المنزل والتحدي بالإتيان بمثله",
+        "closed": {
+          "open": false,
+          "scrollY": 19777.599609375
+        },
+        "positionPreserved": true
+      }
+    ]
+  },
+  "responsive": [
+    {
+      "failures": [],
+      "names": 25,
+      "overflow": false,
+      "width": 320
+    },
+    {
+      "failures": [],
+      "names": 25,
+      "overflow": false,
+      "width": 390
+    },
+    {
+      "failures": [],
+      "names": 25,
+      "overflow": false,
+      "width": 768
+    },
+    {
+      "failures": [],
+      "names": 25,
+      "overflow": false,
+      "width": 1440
+    }
+  ],
+  "indexJumpChecks": [
+    {
+      "id": "muhammad",
+      "hash": "#muhammad",
+      "top": 72.75,
+      "person": "محمدصلى الله عليه وسلم",
+      "title": "القرآن المنزل والتحدي بالإتيان بمثله",
+      "correct": true
+    },
+    {
+      "id": "adam",
+      "hash": "#adam",
+      "top": 72.5999984741211,
+      "person": "آدمعليه السلام",
+      "title": "تعليم الأسماء",
+      "correct": true
+    },
+    {
+      "id": "isa",
+      "hash": "#isa",
+      "top": 73.25,
+      "person": "عيسىعليه السلام",
+      "title": "الكلام في المهد",
+      "correct": true
+    },
+    {
+      "id": "nuh",
+      "hash": "#nuh",
+      "top": 72.75,
+      "person": "نوحعليه السلام",
+      "title": "السفينة والنجاة",
+      "correct": true
+    }
+  ],
+  "consoleErrors": []
+}

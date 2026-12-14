@@ -1,0 +1,651 @@
+{
+  "status": "PASS",
+  "date": "2026-12-14",
+  "report": "PROPHETS-MIRACLES-QURAN-ONLY-AR.md",
+  "report_sha256": "383701afd4b23ed6289c8d1f8fe9b0f86d002908f44d98f84a763cc142cdf330",
+  "primary_profiles": 25,
+  "additional_ahmad_section": true,
+  "classified_entries": 82,
+  "unique_full_verse_quotations": 345,
+  "quotation_differences": 0,
+  "broken_internal_links": 0,
+  "used_tafsir_source_count": 102,
+  "requested_but_not_retrieved_and_not_cited": [
+    "katheer-17-1",
+    "saadi-26-189",
+    "saadi-3-125",
+    "saadi-38-37"
+  ],
+  "used_tafsir_sources": [
+    {
+      "id": "katheer-2-31",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya31.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-2-31.html",
+      "sha256": "d5b59f1d6cd074d056428d6b25cf36e79ed0baa1a45b2408a6d4e5f9ca8600c4"
+    },
+    {
+      "id": "katheer-2-260",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya260.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-2-260.html",
+      "sha256": "ea6108e27adaa7c22cc4eb6d8380040df4151a92d2ac167cc64475a509bd2d00"
+    },
+    {
+      "id": "katheer-3-49",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya49.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-3-49.html",
+      "sha256": "ae178ab7529bf6323163c8d524ae4390c5a7699af03ea89ff354187e1dccd36f"
+    },
+    {
+      "id": "katheer-4-158",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya158.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-4-158.html",
+      "sha256": "2ae4026c1786defc3115763544abb89ab75d024370b8f33685c89cbb46660b32"
+    },
+    {
+      "id": "katheer-5-115",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya115.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-5-115.html",
+      "sha256": "19279708fb8d96d09922986cb95d2722791d5b4aed14b083820d1565303ce5dc"
+    },
+    {
+      "id": "katheer-7-73",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura7-aya73.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-7-73.html",
+      "sha256": "699a3d4fbd4396e4e3a493e1e34d3bfed3d17827f8d2ed3228b840c19767100e"
+    },
+    {
+      "id": "katheer-7-133",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura7-aya133.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-7-133.html",
+      "sha256": "46431a5af2c196a482bdc4477e888acd86da76db951ed37b86a18d9623e0fb61"
+    },
+    {
+      "id": "katheer-7-171",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura7-aya171.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-7-171.html",
+      "sha256": "65b21436d1902fbbf1d74b0b144ae129a9e0f2dfecd9ef1f28cbba652877e495"
+    },
+    {
+      "id": "katheer-10-89",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura10-aya89.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-10-89.html",
+      "sha256": "237d8d93d47e5ac16268b3b60878c478c5c9eb1d97f1866c4e2184aacbb33065"
+    },
+    {
+      "id": "katheer-12-37",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura12-aya37.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-12-37.html",
+      "sha256": "26c4511ffa7da41ffe42f71c9b6005701a169249a430bd8135a0070f22b2785b"
+    },
+    {
+      "id": "katheer-12-96",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura12-aya96.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-12-96.html",
+      "sha256": "67cdc506dd4fbfa53f47cdadc092f78eb53f5d432eec4dbbb8b18038de586587"
+    },
+    {
+      "id": "katheer-17-88",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura17-aya88.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-17-88.html",
+      "sha256": "4f36f56346bceace3f6358fa07d9393a4af5a147e1b6cf99da6e069490687cf6"
+    },
+    {
+      "id": "katheer-17-101",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura17-aya101.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-17-101.html",
+      "sha256": "0f129efced4acaac7892308be938e8d386e4241fcc0852adf055f174ebb6439e"
+    },
+    {
+      "id": "katheer-19-10",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura19-aya10.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-19-10.html",
+      "sha256": "526e1827ca3de2ed2684472284d55491657a04a09669da882ea711ada9a933ba"
+    },
+    {
+      "id": "katheer-19-30",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura19-aya30.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-19-30.html",
+      "sha256": "4db1674f8d9e4b4601018b428687199ffb499a2c9c695d83b7de790b4b25a28d"
+    },
+    {
+      "id": "katheer-19-57",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura19-aya57.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-19-57.html",
+      "sha256": "fe85dfaea705980253f1a24a8c1a262938a943b40c4fd8f5b6a998556537fb80"
+    },
+    {
+      "id": "katheer-20-20",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya20.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-20-20.html",
+      "sha256": "770c66b631f6e2879d797991cfa6cb249f36b7974cb009ad8e652aceaadaffa6"
+    },
+    {
+      "id": "katheer-21-69",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura21-aya69.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-21-69.html",
+      "sha256": "c9996217d78498beda7cc28d3e7632df8bcc98b55ba4bdf3361392d5bf930ffc"
+    },
+    {
+      "id": "katheer-21-84",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura21-aya84.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-21-84.html",
+      "sha256": "59047d60496fabcbd414ef1dd3582bf56de625da1ca1acfa4ee52d13315a03b0"
+    },
+    {
+      "id": "katheer-26-63",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura26-aya63.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-26-63.html",
+      "sha256": "457bfde2af10012f9a86bbb25aea0ffb965b8b88fc64290ac8974e6ae23085a2"
+    },
+    {
+      "id": "katheer-27-16",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura27-aya16.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-27-16.html",
+      "sha256": "1061dcd54eedfe56733f75de6a5689cdd06bb73dbfbe4b982e6ec9b31a72ca55"
+    },
+    {
+      "id": "katheer-27-40",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura27-aya40.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-27-40.html",
+      "sha256": "1f8a72c329b78b3a1f8fd404f5af4d7dae1d7404da30cb345ab35ca591a20187"
+    },
+    {
+      "id": "katheer-34-10",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura34-aya10.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-34-10.html",
+      "sha256": "3a95867e4bbbb2d6ae43e98de320ebcaac0858e1a9f556162dfa1405eb9b58ad"
+    },
+    {
+      "id": "katheer-34-12",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura34-aya12.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-34-12.html",
+      "sha256": "e71aac76c9c9236d0f1cd68ea9f7d8162ebcdc2122e0be0cf76365da3087e0d8"
+    },
+    {
+      "id": "katheer-37-145",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura37-aya145.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-37-145.html",
+      "sha256": "6f2521e1602fc353ae1ab2f31c6c6a058f0972363cd2e934f1c0b4fb4fa50eb8"
+    },
+    {
+      "id": "katheer-38-33",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura38-aya33.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-38-33.html",
+      "sha256": "4fe0faf27befe09ada751c7ad2ba7a845f9d7959e78ac055b97004d4bac98bfd"
+    },
+    {
+      "id": "katheer-38-34",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura38-aya34.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-38-34.html",
+      "sha256": "b55831fd3663c388bcb6de476ca8c5ff62e0edf4c574d30291699c0b63259291"
+    },
+    {
+      "id": "katheer-53-18",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura53-aya18.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-53-18.html",
+      "sha256": "fa793ed24c3ba49a5825385686b803b8aaf0c6afcab7af3d5c1f0573276b95f7"
+    },
+    {
+      "id": "katheer-54-1",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya1.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-54-1.html",
+      "sha256": "2243d737dcdb3078681d827f5e62ade604f42ee96adf11a551dbcb5175797909"
+    },
+    {
+      "id": "katheer-54-37",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya37.html",
+      "archive": "tafsir-sources-2026-12-14/katheer-54-37.html",
+      "sha256": "1189e595c1ce0f21d940f48fe23b4a90d1237e55dd393b1594ee21bd2fbcc2f6"
+    },
+    {
+      "id": "saadi-2-31",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya31.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-2-31.html",
+      "sha256": "27ae1dc646479ce028b0c5a425e87ee5f6db3b711a6cd27daaf6804adbebf6d8"
+    },
+    {
+      "id": "saadi-2-56",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya56.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-2-56.html",
+      "sha256": "1061a8bf8539fb5bc771f6007e7a34b500c74d16159907241037f9612937d548"
+    },
+    {
+      "id": "saadi-2-57",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya57.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-2-57.html",
+      "sha256": "d80079c37561064a4c36f613bc7b3526d0e03664c934292a646cee1b41c4fecb"
+    },
+    {
+      "id": "saadi-2-60",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya60.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-2-60.html",
+      "sha256": "b645ad3f90f913e0b81415cc6d5cae4c39d42bab869ab54808c37a9e800d437a"
+    },
+    {
+      "id": "saadi-2-73",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya73.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-2-73.html",
+      "sha256": "18214377eb3b7ba1756c4bdec5e04f0eedc8de5d88ec708174cff517a23c9af2"
+    },
+    {
+      "id": "saadi-2-260",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya260.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-2-260.html",
+      "sha256": "0e3842d1e158a41eedd192c9829821f33d4441e1c8d87c417765ac0425ca99a4"
+    },
+    {
+      "id": "saadi-3-40",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya40.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-3-40.html",
+      "sha256": "8a04c7a457a8cb9186144acfec99234bbe3bb7872ba888b852b89aaa9590eab0"
+    },
+    {
+      "id": "saadi-3-41",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya41.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-3-41.html",
+      "sha256": "8fd620e9d64efeba2a5062523addf528938b1c5da2b807f7f474fc6f6104703c"
+    },
+    {
+      "id": "saadi-3-47",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya47.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-3-47.html",
+      "sha256": "db49f292b3ed550f57937132fcf3d7609895ce121fe79ddae2b1aecff533809e"
+    },
+    {
+      "id": "saadi-3-49",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya49.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-3-49.html",
+      "sha256": "aacd6bc536151a20d425636c15b4ce389b90dce5246d1ddc0069205fde96f1c6"
+    },
+    {
+      "id": "saadi-4-158",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya158.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-4-158.html",
+      "sha256": "2b6551ca9a19096abb3d9f00d232a2816d79f8ea815060a180679311b5f98886"
+    },
+    {
+      "id": "saadi-5-110",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura5-aya110.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-5-110.html",
+      "sha256": "051635abd0ce29416f4928c80818a20a9e2562bac50f31bbb5543ef58dd35786"
+    },
+    {
+      "id": "saadi-5-115",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura5-aya115.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-5-115.html",
+      "sha256": "264a6a7fdca55ded3a22335c9dd5fb081c1521d755a8038944cba3baf8ea91dd"
+    },
+    {
+      "id": "saadi-7-73",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya73.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-7-73.html",
+      "sha256": "b97c7ab5bfc8f9a8271e308b344d082e78e89a529311d6bc8cf440be57464c32"
+    },
+    {
+      "id": "saadi-7-130",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya130.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-7-130.html",
+      "sha256": "e0dab14978d49a46708d5c4280ea21fa294ccabdf6c86ab2b7ac3045b5a0ef2c"
+    },
+    {
+      "id": "saadi-7-133",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya133.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-7-133.html",
+      "sha256": "889c5d575522f009849b3c615193e954f05a209611366153c88229070216994e"
+    },
+    {
+      "id": "saadi-7-134",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya134.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-7-134.html",
+      "sha256": "9d1b69ad0fba136eaae00686c9153d5621da494d6aaad2fca9c998b21f5920ed"
+    },
+    {
+      "id": "saadi-7-143",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya143.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-7-143.html",
+      "sha256": "ef3a8f2ea04de28b59c9966faa1211a59ee3ccfc5786cc552f20a906067384b7"
+    },
+    {
+      "id": "saadi-8-9",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura8-aya9.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-8-9.html",
+      "sha256": "396d788a02ef333f0a6afe055ca5c98a7cf559348338628d41d1f8444ac8cfdd"
+    },
+    {
+      "id": "saadi-8-17",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura8-aya17.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-8-17.html",
+      "sha256": "bfe9f875339800fff56449b9b96b01dc5f2469ae859d1e05eaf8a2260f0b5b6f"
+    },
+    {
+      "id": "saadi-8-43",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura8-aya43.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-8-43.html",
+      "sha256": "ac1be02567e14523dec0bb48a2ac001053ff3bbb8e82c81fac579c8912641b4d"
+    },
+    {
+      "id": "saadi-9-40",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura9-aya40.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-9-40.html",
+      "sha256": "24484bebdc7f4515464827d74c570837343642de034abad6a04b638b220b7891"
+    },
+    {
+      "id": "saadi-10-98",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura10-aya98.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-10-98.html",
+      "sha256": "f3b60e763d1657a6b0b2e60d40255f2fad869833088a94aadd54cfdb5cfb0920"
+    },
+    {
+      "id": "saadi-11-36",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya36.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-11-36.html",
+      "sha256": "855fa68cccc3febd206ac9ad5e21cbd0e8b6f510ca9e4360175452e92497b673"
+    },
+    {
+      "id": "saadi-11-40",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya40.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-11-40.html",
+      "sha256": "0a5318ae77e48308d99cd92861d0ebfdbadd015bd29582981090ed141a2f77b9"
+    },
+    {
+      "id": "saadi-11-58",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya58.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-11-58.html",
+      "sha256": "dbd25a0b387cdb33f671d63464472198ebe7dc85477d60b16de5875ca7bd6bd2"
+    },
+    {
+      "id": "saadi-11-71",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya71.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-11-71.html",
+      "sha256": "193de7c7e40bb5b3036aa99ace7f599de149af6a25982fe78d65f05c3eb7b45f"
+    },
+    {
+      "id": "saadi-11-82",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya82.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-11-82.html",
+      "sha256": "aa81c29a9c52eaf6a1923205965a02cd7ee17d94f2ef7d97ef6ae112902951d1"
+    },
+    {
+      "id": "saadi-11-94",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya94.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-11-94.html",
+      "sha256": "0c37b80eaa8c795d1a90e6b4983971760f21385b6f6d55016c76c0299212c0f5"
+    },
+    {
+      "id": "saadi-12-37",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya37.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-12-37.html",
+      "sha256": "61501c99fba5deafbd6a477dedcc2d3bfa39655a6479c06edca11839e6d1f654"
+    },
+    {
+      "id": "saadi-12-49",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya49.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-12-49.html",
+      "sha256": "d87b794dc8c0290b8de69923887ba7a7e70da94604d9cdb42459c1c7e1b9b457"
+    },
+    {
+      "id": "saadi-12-94",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya94.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-12-94.html",
+      "sha256": "5a3aad03cd9412e1c8e48f7f22c1ef972a6da4ec3c353ffcd2e4e492c8101b18"
+    },
+    {
+      "id": "saadi-12-96",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya96.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-12-96.html",
+      "sha256": "efbb62185653fec986a302cd86a7304023850bf36bd4b3f04c57222f028872d0"
+    },
+    {
+      "id": "saadi-17-1",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura17-aya1.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-17-1.html",
+      "sha256": "556be9aaac00a20ab1a64f8f5063d5350c827d3f9677fd16188189caed94ee85"
+    },
+    {
+      "id": "saadi-17-88",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura17-aya88.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-17-88.html",
+      "sha256": "982d4a367c7d1a6ab282e16abe1fee4ec0175f7b5674dc391f13732ea5f091d6"
+    },
+    {
+      "id": "saadi-18-61",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura18-aya61.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-18-61.html",
+      "sha256": "25fba1d2f1acd49ffa6314d5a259b217b4e67b81d910129b277662241c073c2d"
+    },
+    {
+      "id": "saadi-19-10",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura19-aya10.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-19-10.html",
+      "sha256": "305a4cd6927c4a90079e86798006cc60c0dd19725fb485d8c92813c68f79e7ce"
+    },
+    {
+      "id": "saadi-19-12",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura19-aya12.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-19-12.html",
+      "sha256": "64c886cafe07ebee4db9b0847600c398b515191a8ae6d0d4dbad734ed8a10336"
+    },
+    {
+      "id": "saadi-19-30",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura19-aya30.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-19-30.html",
+      "sha256": "cf099618186aa57998c9e2de5e416a92a0b5057ad9fb5d6e9087fa5f15f4a4b2"
+    },
+    {
+      "id": "saadi-19-57",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura19-aya57.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-19-57.html",
+      "sha256": "b59835602429224bd64471a57ead85713090d77127df88d887e754c56aab201c"
+    },
+    {
+      "id": "saadi-20-20",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya20.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-20-20.html",
+      "sha256": "90badcac4786d11077ee7859c2aae7e60e2b35fdf875014637b3fa4fa2fb5fc4"
+    },
+    {
+      "id": "saadi-20-22",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya22.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-20-22.html",
+      "sha256": "df0831f9bfe25274b2f4c273182239f0145b185d0637f12772aa878666681d74"
+    },
+    {
+      "id": "saadi-21-69",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura21-aya69.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-21-69.html",
+      "sha256": "e16155f0c74ec5c670233c07a919b15f645b2f7de29d7876539b8700e186ccac"
+    },
+    {
+      "id": "saadi-21-79",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura21-aya79.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-21-79.html",
+      "sha256": "8f904d29c358e7091d58b1c5f06941ed84c0dfb5bd8ba58c474b9218da0817bd"
+    },
+    {
+      "id": "saadi-21-81",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura21-aya81.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-21-81.html",
+      "sha256": "b7731bd25ef8f337b04d6da5835e0cd225a1b7d6a5e4a37ce2dafccc0c24a1b1"
+    },
+    {
+      "id": "saadi-21-84",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura21-aya84.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-21-84.html",
+      "sha256": "9c87d5b93b15d45c9ce855a9d4f31c16f2169978e9df15cce04d8bf8ece6399a"
+    },
+    {
+      "id": "saadi-26-63",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura26-aya63.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-26-63.html",
+      "sha256": "18286676495fab7b0a6f6ed39b2ad6d985c88191b59f00ccb7efca02cb604d1c"
+    },
+    {
+      "id": "saadi-27-16",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura27-aya16.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-27-16.html",
+      "sha256": "b817e45d5aff17857698906bdaa7bb38297c53937638464bf12f7981f37b9fd0"
+    },
+    {
+      "id": "saadi-27-19",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura27-aya19.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-27-19.html",
+      "sha256": "1d2a87f80a11669f28e981c323aa48f4b9e67cface5b9b3f1346bd0397ef4ac4"
+    },
+    {
+      "id": "saadi-27-22",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura27-aya22.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-27-22.html",
+      "sha256": "0d5c892bd27022dc2050e9028eb3e5a504466feb5fa03311e809f87c97997e3c"
+    },
+    {
+      "id": "saadi-27-40",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura27-aya40.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-27-40.html",
+      "sha256": "11dc1154ebf36c3f15232956e8a1dd2f5d53db871ead538875588b20fb8952cd"
+    },
+    {
+      "id": "saadi-28-13",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura28-aya13.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-28-13.html",
+      "sha256": "bf88a40a634796da65b7ec6dec53e28876124b017efd8af9a07e4b5f0870642a"
+    },
+    {
+      "id": "saadi-28-81",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura28-aya81.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-28-81.html",
+      "sha256": "dc39aa1c4e3e299c33877b6614131af0adfbb381c4b68cd8435b65031a5507d4"
+    },
+    {
+      "id": "saadi-30-4",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura30-aya4.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-30-4.html",
+      "sha256": "3853712d05fe576a6da3b9388cb5f78302de4f52a48b4a1c02020e6477d3b28e"
+    },
+    {
+      "id": "saadi-34-10",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura34-aya10.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-34-10.html",
+      "sha256": "68c5c5e3e70bd7762a123006e82e27729ea33720e44132bb47ccf9f990e4f4b1"
+    },
+    {
+      "id": "saadi-34-12",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura34-aya12.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-34-12.html",
+      "sha256": "3d0310fd7f33652f9cf1f47be70c2bf07a28abc42c2f3512f8f14101430d8b98"
+    },
+    {
+      "id": "saadi-34-14",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura34-aya14.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-34-14.html",
+      "sha256": "dc681b00a767b804400d92a7d387ccebd952cba0ac95f244b3fbf40fc4e04236"
+    },
+    {
+      "id": "saadi-37-107",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura37-aya107.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-37-107.html",
+      "sha256": "c1dee89a5e0e3f89c664cb77bd5ace435d993d49d8f3d3f481fd048563fbcf62"
+    },
+    {
+      "id": "saadi-37-145",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura37-aya145.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-37-145.html",
+      "sha256": "096b0ce82af8b19a7c5eab83a9a393e980e9479e753572959efbf76ba9af7068"
+    },
+    {
+      "id": "saadi-37-146",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura37-aya146.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-37-146.html",
+      "sha256": "e6d97413a14f7c7a570357198c336f968a6b3c6dede554ef754b424ee58be9ea"
+    },
+    {
+      "id": "saadi-38-33",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura38-aya33.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-38-33.html",
+      "sha256": "5841be2aae67755fc9594d78a3d01d0e25976e425b3fcbb864ebf719a762cf2d"
+    },
+    {
+      "id": "saadi-38-34",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura38-aya34.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-38-34.html",
+      "sha256": "790e5ddb772573972f9c9955fba3eaa1ce230b279277396b1f17070e113f2bf3"
+    },
+    {
+      "id": "saadi-38-42",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura38-aya42.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-38-42.html",
+      "sha256": "eaab98561e0e32e8d62fe3304428d2af48cfc1f143c90cf18af431e207e75d34"
+    },
+    {
+      "id": "saadi-46-25",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura46-aya25.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-46-25.html",
+      "sha256": "32202e0b24bcf6661d3d33e0585c7609bc900192d4d2b73b03161e9950fb8203"
+    },
+    {
+      "id": "saadi-48-27",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura48-aya27.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-48-27.html",
+      "sha256": "9883e37880202851b01f3e2c14ce21cf46f5164952726fd244270772cf5a5c53"
+    },
+    {
+      "id": "saadi-53-18",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura53-aya18.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-53-18.html",
+      "sha256": "929a219d200a10375a345cad1697994ca6d365018fc05ad30cde956e51850b91"
+    },
+    {
+      "id": "saadi-54-1",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura54-aya1.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-54-1.html",
+      "sha256": "51e6655d40de9f5964ccdfd70a25357bd9bfe8a13071fb8be3f99b619c538f0e"
+    },
+    {
+      "id": "saadi-54-45",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura54-aya45.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-54-45.html",
+      "sha256": "02bca82287608e0ab63caf75b5930069daed7de86cdd47df5c1719e525711177"
+    },
+    {
+      "id": "saadi-66-3",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura66-aya3.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-66-3.html",
+      "sha256": "d16c763841defd57ec8ff548c0f2cef53974c973834ede12184b42723d87bdbb"
+    },
+    {
+      "id": "saadi-72-1",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura72-aya1.html",
+      "archive": "tafsir-sources-2026-12-14/saadi-72-1.html",
+      "sha256": "5f7e96a3a9c0f9e56cd1c93c9c93099bdc30db751f6b549b5967b1db014d2b47"
+    },
+    {
+      "id": "tabary-5-115",
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya115.html",
+      "archive": "tafsir-sources-2026-12-14/tabary-5-115.html",
+      "sha256": "66303178dc17a80cc54676592faa47d04352c37459498136d95d826b4a21e760"
+    },
+    {
+      "id": "tabary-17-101",
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya101.html",
+      "archive": "tafsir-sources-2026-12-14/tabary-17-101.html",
+      "sha256": "1c65247ad8eac296d6e991df7ec18236e1b63b2dbdfad5a5b4b6a17cea7d4373"
+    }
+  ],
+  "unchanged_inputs": {
+    "data\\quran-hafs-uthmani.xml": "c5052534d63d3856ce25413ff464d0b609f90169a202a1615aa8707efec81244",
+    "data\\quran-hafs-uthmani.md": "f3c4b30bdc8a96aaf06e10b3a3906874551c04965d5e8a3cb7fa2bba472c0422",
+    "reports\\prophets-lineage-quran-only\\build_report.py": "9984ef03481badca55589eda08427a47e4362e1ccb56ed4752af3a09eb0977ff",
+    "reports\\prophets-lineage-quran-only\\build_ui_data.py": "299b89565c4e20116f0dc615918ec46256f7c08e4ee7e9e4d2c706f4f27defd8",
+    "reports\\prophets-lineage-quran-only\\evidence.json": "266415e1e085d85d6f468789812d2cbe45d2bd4650281223f1149877743d9dc8",
+    "reports\\prophets-lineage-quran-only\\name-index.json": "8271848c7e30f64cefa9addf2c270cfb46d35e5ee196149277ae9723e3ba2b89",
+    "reports\\prophets-lineage-quran-only\\PROPHETS-LINEAGE-QURAN-ONLY-AR.md": "410678cf9aa2782aee3d249178ffb47bd3f2eafe81f7f27963d9ed2ddbb50169",
+    "reports\\prophets-lineage-quran-only\\prophets-ui-quran-only.v1.json": "cf0b7125640eb73bed4de60946c4ebc306144430c80a82e0b26d238d9a29865a",
+    "reports\\prophets-lineage-quran-only\\README.md": "4d1a4c60a897b6fd7578824a3f5d47a10911c297a9ee108e7e102a78f77402d2",
+    "reports\\prophets-lineage-quran-only\\relations.json": "d721ef0aec07ab9b6643da729d105dce2f45c5d3198bd6728a390e1274fd82d1",
+    "reports\\prophets-lineage-quran-only\\report-template.md": "b97ac94400005b0727ae02030f5bfb1337cbe2ac6106718d481b6c971678b3f7",
+    "reports\\prophets-lineage-quran-only\\UI-DATA-README-AR.md": "e1a9f22a54c75535b2eb6a6dd8b815895d984b786c8bcf2ef5915f161e636a9b",
+    "reports\\prophets-lineage-quran-only\\ui-data-validation.v1.json": "cf9a5073cdde55a9247d3a6c42af0a58e93414d7370151e2f9ab302486f3b4b5",
+    "reports\\prophets-lineage-quran-only\\validation.json": "f826bfdb02b0267ab3fb622834b99e15d4c74981cba3d8fb35fe7d3081d5f552"
+  },
+  "project_verification_exit_code": 0,
+  "scope": "سلامة النقل والإحالات وبصمات الملفات؛ ليست شهادة إجماع أو اعتماد تفسيري مستقل."
+}

@@ -1,6 +1,10 @@
 * text=auto eol=lf
 src/content/journey.json -text
+content-sources/*.json -text
 public/TANZIL-LICENSE.txt -text
 public/assets/*.png -text
+public/assets/**/*.webp -text
+public/assets/*.webp -text
+review/*.json -text
 review/*.jpg -text
 review/*.png -text

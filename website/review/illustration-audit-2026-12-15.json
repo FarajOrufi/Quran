@@ -1,0 +1,247 @@
+{
+  "baseline": [
+    {
+      "canvas": [],
+      "height": 720,
+      "hidden": false,
+      "overflow": false,
+      "width": 1280
+    },
+    {
+      "at": "sulayman",
+      "canvas": [
+        {
+          "active": "true",
+          "renderer": "illustrated",
+          "time": "0.68",
+          "top": 557.3500366210938
+        }
+      ],
+      "offscreenRunning": 0
+    },
+    {
+      "at": "footer",
+      "canvas": 1,
+      "offscreenRunning": 0
+    }
+  ],
+  "responsive": [
+    {
+      "failures": [],
+      "overflow": false,
+      "page": "journey",
+      "width": 320
+    },
+    {
+      "failures": [],
+      "overflow": false,
+      "page": "journey",
+      "width": 390
+    },
+    {
+      "failures": [],
+      "overflow": false,
+      "page": "journey",
+      "width": 768
+    },
+    {
+      "failures": [],
+      "overflow": false,
+      "page": "journey",
+      "width": 1440
+    }
+  ],
+  "timing": [],
+  "interactions": [
+    {
+      "action": "pause",
+      "event": "sulayman-hoopoe",
+      "playing": "false"
+    },
+    {
+      "action": "resume",
+      "event": "sulayman-hoopoe",
+      "focused": "إيقاف مشاهد سليمان",
+      "playing": "false"
+    }
+  ],
+  "galleryBefore": {
+    "active": 10,
+    "canvases": 82,
+    "offscreen": 0
+  },
+  "resumeAfter": {
+    "activeCanvas": "true",
+    "focused": "إيقاف مشاهد سليمان",
+    "playing": "true"
+  },
+  "transition": {
+    "canvas": {
+      "animationActive": "true",
+      "averageDrawMs": "0.13",
+      "averageFrameMs": "16.67",
+      "maxDrawMs": "0.70",
+      "renderedFrames": "330",
+      "renderer": "illustrated",
+      "sceneTime": "5.67"
+    },
+    "event": "sulayman-ant",
+    "phase": "fade-out",
+    "playing": "true"
+  },
+  "performanceSample": [
+    {
+      "animationActive": "true",
+      "averageDrawMs": "0.22",
+      "averageFrameMs": "16.67",
+      "maxDrawMs": "0.60",
+      "renderedFrames": "120",
+      "renderer": "illustrated",
+      "sceneTime": "2.03",
+      "top": 220.5500030517578
+    }
+  ],
+  "modalPause": {
+    "activeCanvases": 0,
+    "images": [
+      {
+        "loaded": true,
+        "src": "/assets/events-v1/sulayman-death.webp"
+      }
+    ],
+    "open": true
+  },
+  "fadeInteraction": {
+    "focusInside": true,
+    "opacity": "1",
+    "phase": "show",
+    "playing": "false"
+  },
+  "reduced": {
+    "activeCanvases": 0,
+    "mode": "true"
+  },
+  "routeCycles": [
+    {
+      "canvases": 0,
+      "dialogs": 0,
+      "page": "tree"
+    },
+    {
+      "canvases": 0,
+      "page": "journey",
+      "stations": 25
+    },
+    {
+      "canvases": 0,
+      "dialogs": 0,
+      "page": "tree"
+    },
+    {
+      "canvases": 0,
+      "page": "journey",
+      "stations": 25
+    },
+    {
+      "canvases": 0,
+      "dialogs": 0,
+      "page": "tree"
+    },
+    {
+      "canvases": 0,
+      "page": "journey",
+      "stations": 25
+    }
+  ],
+  "routeSettled": {
+    "canvases": 1,
+    "nodes": 1453,
+    "offscreenRunning": 0,
+    "page": "journey"
+  },
+  "consoleErrors": [],
+  "galleryScroll": [
+    {
+      "active": 15,
+      "failed": 0,
+      "offscreen": 0,
+      "y": 1661.5999755859375
+    },
+    {
+      "active": 15,
+      "failed": 0,
+      "offscreen": 0,
+      "y": 3545.60009765625
+    },
+    {
+      "active": 7,
+      "failed": 0,
+      "offscreen": 0,
+      "y": 4875.2001953125
+    }
+  ],
+  "backgroundTab": {
+    "activeCanvases": 1,
+    "hidden": false
+  },
+  "galleryPaused": {
+    "active": 0
+  },
+  "camel": {
+    "event": "salih-camel",
+    "fallback": false,
+    "playing": "false",
+    "renderer": "camel-walk"
+  },
+  "camelEvidence": {
+    "images": [
+      {
+        "loaded": true,
+        "source": "/assets/camel-still-v1.png"
+      }
+    ],
+    "title": "الناقة آية",
+    "verseCount": 4
+  },
+  "tree": [
+    {
+      "canvases": 0,
+      "names": 27,
+      "overflow": false,
+      "width": 390
+    },
+    {
+      "canvases": 0,
+      "names": 27,
+      "overflow": false,
+      "width": 1440
+    }
+  ],
+  "treeEvidence": {
+    "source": "https://sunnah.com/bukhari:3382",
+    "title": "بنوة ثابتة في السنة",
+    "verses": 2
+  },
+  "status": "PASS",
+  "date": "2026-12-15",
+  "scope": "Independent local viewport, lifecycle and control audit; no physical-device or full heap profile.",
+  "sourceSha256": {
+    "src/ScenePlayer.jsx": "39315791ed80f2480c439fff0d347b3f9270fc7445bd7b6ffceda0bca4548cf7",
+    "src/scenes/illustrations.js": "c832d93186b73124f843045ba74103b5c17834a5da55180e2e9494a7a4b8a6b1",
+    "src/scenes/camelWalk.js": "08cf141e209a87cd54a4e0ab6ad10f3666d57dcef73939ce7f2598c3ef5872ab",
+    "src/scenes/renderMetrics.js": "a078983e992d5d6b51b49e43df9f7dd7f8195d59c26df4b4e067d21405eff718",
+    "src/SymbolArt.jsx": "c5452afb2f020072cd059ed28292ceac3ae4435c3602ff977d6a3ade8a42b0b1",
+    "src/App.jsx": "e7234367080a93940ba91be706ab5aed795ea757bc95a2094e8bb8389a73f91b",
+    "src/scenes.css": "732f77ebdbda80027f6e1c0598705e70ef6ecd4a6f638524616ccdb87e5a768f",
+    "src/tree.css": "38884ad27eaeb6558799a0066d5d281b1a2768cbe2c83ef5a012d49e5c1bdcd4",
+    "src/content/journey.json": "dad48127a6bb77b2fcbb711e83797de14c7d98123710ed54506772fed475baf7"
+  },
+  "tests": {
+    "currentRenderer": 5,
+    "sites": 4,
+    "build": "PASS",
+    "format": "PASS",
+    "quranArchive": "PASS"
+  },
+  "bibleSha256": "2e511358386a40e6ed2efcbd7b70da9db10ac1e4e8711d9bf51a62c84a8b6956"
+}

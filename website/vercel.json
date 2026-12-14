@@ -3,5 +3,9 @@
   "framework": "vite",
   "installCommand": "npm ci",
   "buildCommand": "npm run build",
-  "outputDirectory": "dist/client"
+  "outputDirectory": "dist/client",
+  "rewrites": [
+    { "source": "/tree", "destination": "/index.html" },
+    { "source": "/tree/", "destination": "/index.html" }
+  ]
 }

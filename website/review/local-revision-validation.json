@@ -1,0 +1,3549 @@
+{
+  "schemaVersion": 1,
+  "status": "PASS",
+  "date": "2026-12-14",
+  "scope": "Local browser viewport QA; not physical-device testing or scholarly certification.",
+  "siteDataSha256": "dad48127a6bb77b2fcbb711e83797de14c7d98123710ed54506772fed475baf7",
+  "mobileSceneOpens": 90,
+  "uniqueEvents": 82,
+  "desktopStationOpens": 23,
+  "renderedVerseInstances": 555,
+  "rendererObserved": "software-3d",
+  "rendererLimit": "WebGL is disabled in the in-app browser. The same 3D models were rendered with Canvas projection. GPU path is implemented but not visually verified here.",
+  "sceneModelTests": "82 events at three poses; finite geometry and changing staff, wings and fire.",
+  "scenes": [
+    {
+      "mode": "mobile",
+      "person": "adam",
+      "event": "adam-names",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "2:31",
+          "sha256": "29a15e64718120785beecae9342fbc8548f7eab74e2f079012eab228575c9c74"
+        },
+        {
+          "ref": "2:32",
+          "sha256": "272ea9871106f5792b147b5718d54b826718ec9747ca98f10e961a1acae98b5c"
+        },
+        {
+          "ref": "2:33",
+          "sha256": "8eba91134fb665a9ce1bde0ce98d41568bcd5788894a8a62a73f88768bca5366"
+        },
+        {
+          "ref": "2:34",
+          "sha256": "3bdc429ec1e52d6c11d4ade1755ef1abf968cb6aca475809527ba4a937de4aae"
+        },
+        {
+          "ref": "3:59",
+          "sha256": "e078736255dfbd1ebfd1169e1d83eb4c3bb8e5c7d14c06c2172c501ca7ec4bca"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "idris",
+      "event": "idris-raised",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "19:56",
+          "sha256": "40768d102c99294fdda3414817ed09b2336e74f2e66611d8e240c5da90283af0"
+        },
+        {
+          "ref": "19:57",
+          "sha256": "65166689b499af9b02f07deeadaffaef6f2b62f957a43523ccd2ef04ba781136"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "nuh",
+      "event": "nuh-ark",
+      "correctTitle": true,
+      "durationSeconds": 7,
+      "quotes": [
+        {
+          "ref": "11:37",
+          "sha256": "d01f8a4ecc555c2618d3021e29bec6a91b1c7ddf47f18e84aeea704ee3285074"
+        },
+        {
+          "ref": "11:40",
+          "sha256": "44a6d59183f540d200b71dc1ab28198bf216223750268a41a99bc9087814dd7e"
+        },
+        {
+          "ref": "11:41",
+          "sha256": "ffd6276f607a63cfe9eaa2334606c58cf80fb1c1a5c3623691eb05368cf836cc"
+        },
+        {
+          "ref": "11:42",
+          "sha256": "4b06382a7fbb39332dc55413c00d8fbb412adc98118ff4853200e932341fbe85"
+        },
+        {
+          "ref": "11:44",
+          "sha256": "7dbe31b636ec0e8fd19bb9480f353009a447a049af83862457929b3acd7c66d5"
+        },
+        {
+          "ref": "11:48",
+          "sha256": "8a330164a550168799431e6363d995c7d28690acbe1093a54f6455e20ddc6629"
+        },
+        {
+          "ref": "54:9",
+          "sha256": "5f608a5346650953ee9f9968edd795dab54e9df7bb05a44834f381c3d22662ff"
+        },
+        {
+          "ref": "54:13",
+          "sha256": "d736eabb37b1d47934b2019e58878df7fdfaecdf974922fc69f9ce056a375f1e"
+        },
+        {
+          "ref": "54:14",
+          "sha256": "9d0155b27ac43e163d9e58c58a8653f20d08c3e99b8f5de0ba9aa555834e2035"
+        },
+        {
+          "ref": "54:15",
+          "sha256": "8e43d8049e5b3816a28155e032032482b004fdedf40bcf9f8747351d116e4d4d"
+        },
+        {
+          "ref": "54:10",
+          "sha256": "3875e83b42a1c4220f6fdfa8861fb7c9eda9c1beba2891d254163e9c00db5e6b"
+        },
+        {
+          "ref": "54:11",
+          "sha256": "3c80c8a16e48335995e9f9f6d042858ca287edf4645688799b5b91f697a1ce5c"
+        },
+        {
+          "ref": "54:12",
+          "sha256": "02663eafca35d5909902d25d710114d8092870cd66ef90117bed60866957342e"
+        },
+        {
+          "ref": "23:27",
+          "sha256": "4320f0b0953f998b48a1d15fe0165c5109cf88f9fcac9497214b87de048939b5"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "nuh",
+      "event": "nuh-revealed-future",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "11:36",
+          "sha256": "9c99e91028c81351a0dd62504f395425723540214295ace42d187811e93a82bc"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "hud",
+      "event": "hud-rescue",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "7:65",
+          "sha256": "f2fd8d576665d87d09afed8c8d130ad22031790377fcf9e2e0cbb1d0330d22c9"
+        },
+        {
+          "ref": "11:58",
+          "sha256": "eaac938a1e6845a57525747a4de7b756c14d5696421ba5f8d02e33813baafb56"
+        },
+        {
+          "ref": "46:21",
+          "sha256": "131366e89ef1a4cd84cf96ef1ded483c1adb5280527d0824521a4a7dc1f6a9f3"
+        },
+        {
+          "ref": "46:24",
+          "sha256": "c56f79c55e2bce2fa7da837fbdd03d123076002ddbe941a42bfcd9b692c27283"
+        },
+        {
+          "ref": "46:25",
+          "sha256": "88a0c94d35a8c2c1696c5b4ac59afff0570ed2576f32b6f9bf494440424795f3"
+        },
+        {
+          "ref": "69:6",
+          "sha256": "27687cb004e21f1f18bbbfa8a6ffca726b2d5c5ca787d3f38a6b08da1742d7f4"
+        },
+        {
+          "ref": "69:7",
+          "sha256": "a25c9935a767f3210ea686350736858e60703b6770fb73bd5e2b5b7da1704c3f"
+        },
+        {
+          "ref": "69:8",
+          "sha256": "5267bd23c47f3cf1d7bff8d8a5849a322cd669034fa142243920b2e1257c9fe4"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "salih",
+      "event": "salih-camel",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "7:73",
+          "sha256": "3e3a654a7fb2b545d6b1ba457b280971e0ef4d52fda973d5263392172733c4c5"
+        },
+        {
+          "ref": "11:64",
+          "sha256": "68e49a354400fb83ff82707ed8fbaf37e4ac679b227595c3564c4f769062b3f8"
+        },
+        {
+          "ref": "26:142",
+          "sha256": "a8b4d1f35a5d5c625a946f05281b1591284aac3e0359740aa2d5873fa3d37bc7"
+        },
+        {
+          "ref": "26:155",
+          "sha256": "5626da3c49a1ffb84abb9ee2349dcd6a675436c04c4f45385e4b0e851d194780"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "salih",
+      "event": "salih-punishment",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "7:77",
+          "sha256": "e41d6cff9f8b3cc68b0e592f23ffee30a7470e391a85d33965b71cdc9afe317b"
+        },
+        {
+          "ref": "7:78",
+          "sha256": "486940edd10a0d362add2cd24235777d8e2040bd7b74984849411bc2e36f39ff"
+        },
+        {
+          "ref": "11:65",
+          "sha256": "ab5554c82662dc5e2a91e7d5a441d881a2a3b1a453d801dd658710d01e0a4b73"
+        },
+        {
+          "ref": "11:66",
+          "sha256": "fc664f3eb8eb859be4a9648b4e3fea73802b9260322ffd74d8c297ce33544387"
+        },
+        {
+          "ref": "11:67",
+          "sha256": "9ccf619ed9cc6fe9bbd2f8778a86354a07e06448a881f0f1a496671431f616bd"
+        },
+        {
+          "ref": "51:44",
+          "sha256": "dd9dfb835171c2267a32af20ea59dca5607f6adce20bce6ebc8a18456a0c7af3"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "ibrahim",
+      "event": "ibrahim-fire",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "21:68",
+          "sha256": "00fd77eb587d92cee64d211d03d14f74ffc7757ca45d593a9417ceff5eef967f"
+        },
+        {
+          "ref": "21:69",
+          "sha256": "cd7619eb44614e4862244c393eae090de1b6b436f09e259ba2eedca1ad34bdc9"
+        },
+        {
+          "ref": "21:70",
+          "sha256": "24daa9079e42b47cf2e1ebdbd2a68a4f9deb9d25bc592742b2043ee54b2ae66b"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "ibrahim",
+      "event": "ibrahim-birds",
+      "correctTitle": true,
+      "durationSeconds": 8,
+      "quotes": [
+        {
+          "ref": "2:260",
+          "sha256": "d9f928b53870a2855470df481ce5bf01f3cabb49652e6551938f1bb6ff799ca3"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "ibrahim",
+      "event": "ismail-foundations",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "2:127",
+          "sha256": "e728b89ba5452e68f861cbc673ab0e94072049568bab5ceeb99e77ab3184b24d"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "ibrahim",
+      "event": "ishaq-announced",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "11:69",
+          "sha256": "2ff2af9b3f3eab3ec098e60b29f0e7f18730a99a1f4fa3ec296039ba64a829d3"
+        },
+        {
+          "ref": "11:71",
+          "sha256": "99a50d5bea49a8f483764f3722482d05f59c822659b3897c7f6f9084f1827182"
+        },
+        {
+          "ref": "11:72",
+          "sha256": "71d7a5c6e845869803c903f6b8d50a4d0931c2efd090af259d73b265f28acd2d"
+        },
+        {
+          "ref": "11:73",
+          "sha256": "2ad8def136a4b4a8e0c550c7f2228d29e84a6db871f47df572972a3d435bb441"
+        },
+        {
+          "ref": "37:112",
+          "sha256": "b654394be54f59b44527beef424e823d58f508e533c1c1ab0ec27bb61979eca7"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "ibrahim",
+      "event": "ibrahim-ransom",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "37:100",
+          "sha256": "e95a1c732dde2d6e9b9aa811839446dd1de6bc76c8318bb41023e806da6d45ac"
+        },
+        {
+          "ref": "37:101",
+          "sha256": "eb17d61fe459f085aacdb233ef7f116a9104d2b9e1c7c4f5e95a8c7b8d94948d"
+        },
+        {
+          "ref": "37:102",
+          "sha256": "6b9e45d007e0ca682d612c543b9c17be67e79cf14e2a50d5dbecac3aad2f134f"
+        },
+        {
+          "ref": "37:103",
+          "sha256": "75c773c1ee5d9a8b28c06ef068a0760e9edaa649566877c885ec8c01f56b76aa"
+        },
+        {
+          "ref": "37:104",
+          "sha256": "0f4801b4b74dec6d04bba0c2d26cb266f191c82a77fed12ce1e3e4355df40693"
+        },
+        {
+          "ref": "37:105",
+          "sha256": "67043f5aa7698076a596fa2e4d04fc098e0f363e250e3dbad6ed06aeec3d4984"
+        },
+        {
+          "ref": "37:106",
+          "sha256": "b38ce71855baee90903c4711a86adb42b012cb5d2ccfda043bcf23955a959555"
+        },
+        {
+          "ref": "37:107",
+          "sha256": "4503edf55f59cf5ccac8c84646df16888b6fed92e884e1507b48b946ff8a2dee"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "lut",
+      "event": "lut-rescue",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "29:33",
+          "sha256": "7d3255a6dfc33590d6b3be91943be99706ba72d8b4c0040a411a46ab04bb6a3e"
+        },
+        {
+          "ref": "37:133",
+          "sha256": "ce3c745dd8064fc9f2dab18b41908a310169adb18a203d0c79de3cf7e3421d0d"
+        },
+        {
+          "ref": "37:134",
+          "sha256": "4319a6010cb11ec0c44860d525096a2d92b00a87c187e96c0ba4f21bfce21150"
+        },
+        {
+          "ref": "37:135",
+          "sha256": "a980ad547e959b54d4ee6256492acb3c11c21aee3b48161f1329953e85e795b3"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "lut",
+      "event": "lut-eyes",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "54:33",
+          "sha256": "a0a1952d2dc2250d023044cd82c6f20d859fc5e8b60b580cba4e6f1e1d49fbc7"
+        },
+        {
+          "ref": "54:34",
+          "sha256": "147fbb3c20ce2f4386ee0d582a11b1529107d655c20847addee991248021dad2"
+        },
+        {
+          "ref": "54:35",
+          "sha256": "545d7095a66bcd68d8149cd0128f037786db1470b1d9ab89171d6df6fdfeed59"
+        },
+        {
+          "ref": "54:36",
+          "sha256": "0c4cbe32de79e164c3708d74d7790b90247ba0e7efb49a75f7b0e6244e01dcd0"
+        },
+        {
+          "ref": "54:37",
+          "sha256": "9ad092c8d94c84687aa5bb0c71165bab7258c784aedc9c1c359164237ce9d512"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "lut",
+      "event": "lut-overturn",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "11:81",
+          "sha256": "95ad491a87227e21b8f5e19d18675f5a3ba6c45010ee5ccc4cf21262f7fa3add"
+        },
+        {
+          "ref": "11:82",
+          "sha256": "98e2e526083f55701cf86490ae3037c403bfdbdcde9896477b6f7af58b02f88c"
+        },
+        {
+          "ref": "11:83",
+          "sha256": "212705130ed668f56dc08642023ae08a28263390515d79cb2f3c1289963010a7"
+        },
+        {
+          "ref": "54:34",
+          "sha256": "147fbb3c20ce2f4386ee0d582a11b1529107d655c20847addee991248021dad2"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "shuayb",
+      "event": "shuayb-measures",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "7:85",
+          "sha256": "2e6f329c82bb3264d4a678a05399ceaa622321c69c2622ae1d1a9296a5d41da6"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "shuayb",
+      "event": "shuayb-rescue",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "7:91",
+          "sha256": "486940edd10a0d362add2cd24235777d8e2040bd7b74984849411bc2e36f39ff"
+        },
+        {
+          "ref": "11:94",
+          "sha256": "e84a6c975625572cbd137c7b9a1b42256083eab638073df36253485c8d5737a5"
+        },
+        {
+          "ref": "26:176",
+          "sha256": "51366694ab0a5a8a88d05fdbcd5ca2036cb0126ede1b1a5864be986d78dba3bc"
+        },
+        {
+          "ref": "26:177",
+          "sha256": "42677481c7362d6f15b1ca90c9f6ae21a12d97ad24a99b7b3dcd6e8d09fb28c4"
+        },
+        {
+          "ref": "26:189",
+          "sha256": "8766172218c419e52ebf6e7baf19aaf494d0efdef030665966f27115f0ac4928"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "ismail",
+      "event": "ismail-foundations",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "2:127",
+          "sha256": "e728b89ba5452e68f861cbc673ab0e94072049568bab5ceeb99e77ab3184b24d"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "ishaq",
+      "event": "ishaq-announced",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "11:69",
+          "sha256": "2ff2af9b3f3eab3ec098e60b29f0e7f18730a99a1f4fa3ec296039ba64a829d3"
+        },
+        {
+          "ref": "11:71",
+          "sha256": "99a50d5bea49a8f483764f3722482d05f59c822659b3897c7f6f9084f1827182"
+        },
+        {
+          "ref": "11:72",
+          "sha256": "71d7a5c6e845869803c903f6b8d50a4d0931c2efd090af259d73b265f28acd2d"
+        },
+        {
+          "ref": "11:73",
+          "sha256": "2ad8def136a4b4a8e0c550c7f2228d29e84a6db871f47df572972a3d435bb441"
+        },
+        {
+          "ref": "37:112",
+          "sha256": "b654394be54f59b44527beef424e823d58f508e533c1c1ab0ec27bb61979eca7"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "yaqub",
+      "event": "yusuf-shirt-sight",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "12:68",
+          "sha256": "cd17d6cea7bde020237e4acc0d6ccecc1629dea438236485ef0aa8b174e14ed5"
+        },
+        {
+          "ref": "12:84",
+          "sha256": "81e53c884fa51d38d321c70f8bc957ca02757594f29a218683c9262bd619f375"
+        },
+        {
+          "ref": "12:93",
+          "sha256": "f49be4fda0fb1cee3722f0d0f6d632571b386c931f625812d14fca9fd0a8efc6"
+        },
+        {
+          "ref": "12:94",
+          "sha256": "303d7b15f324e7afca686c8ada9cb8b1ddbf53d345e7835166857e54701822d6"
+        },
+        {
+          "ref": "12:96",
+          "sha256": "dc5aa74dc6031dfafef73627d45c3cfa588165847a2ec18c1ddc7f0df2ae5ba5"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "yaqub",
+      "event": "yaqub-scent",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "12:68",
+          "sha256": "cd17d6cea7bde020237e4acc0d6ccecc1629dea438236485ef0aa8b174e14ed5"
+        },
+        {
+          "ref": "12:94",
+          "sha256": "303d7b15f324e7afca686c8ada9cb8b1ddbf53d345e7835166857e54701822d6"
+        },
+        {
+          "ref": "12:95",
+          "sha256": "7fc1b1661dc584910923a805fa9c5da5d8f99a3353bce6dfb256d1f4e09627cc"
+        },
+        {
+          "ref": "12:96",
+          "sha256": "dc5aa74dc6031dfafef73627d45c3cfa588165847a2ec18c1ddc7f0df2ae5ba5"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "yusuf",
+      "event": "yusuf-shirt-sight",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "12:68",
+          "sha256": "cd17d6cea7bde020237e4acc0d6ccecc1629dea438236485ef0aa8b174e14ed5"
+        },
+        {
+          "ref": "12:84",
+          "sha256": "81e53c884fa51d38d321c70f8bc957ca02757594f29a218683c9262bd619f375"
+        },
+        {
+          "ref": "12:93",
+          "sha256": "f49be4fda0fb1cee3722f0d0f6d632571b386c931f625812d14fca9fd0a8efc6"
+        },
+        {
+          "ref": "12:94",
+          "sha256": "303d7b15f324e7afca686c8ada9cb8b1ddbf53d345e7835166857e54701822d6"
+        },
+        {
+          "ref": "12:96",
+          "sha256": "dc5aa74dc6031dfafef73627d45c3cfa588165847a2ec18c1ddc7f0df2ae5ba5"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "yusuf",
+      "event": "yusuf-interpretation",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "12:4",
+          "sha256": "1807741d9a393c62062d7cf315b9b6cfe3e979604a9de22dd7b512ab853f9118"
+        },
+        {
+          "ref": "12:6",
+          "sha256": "31783fc43342b9b42be146b2bbffecfee5d89cef6c1a68c4f266e4e24786ac9d"
+        },
+        {
+          "ref": "12:40",
+          "sha256": "c1978fe1935832bb84315bed3066d27b565dc8b81185193608acd294242062bd"
+        },
+        {
+          "ref": "12:41",
+          "sha256": "753ca942e65230e18055fcc97fa919725db66a29084d26061a9db034f1597743"
+        },
+        {
+          "ref": "12:42",
+          "sha256": "59ae0a585afc024f16328822c1373bafc1de2a826a75ac9146c472ae8150beec"
+        },
+        {
+          "ref": "12:43",
+          "sha256": "b792e0a1dc9b967dd61d608858256e88013cf3ca75a1975a22fcaaf5e36e3d9b"
+        },
+        {
+          "ref": "12:46",
+          "sha256": "bacdb3f7d994e94669dd246eb5e00faf6b66f7e495655880be93518e3ea8d9db"
+        },
+        {
+          "ref": "12:47",
+          "sha256": "588cb23613a2711c93338d7d724fd10a392c90f47419e4858fc81975da8c0026"
+        },
+        {
+          "ref": "12:48",
+          "sha256": "7af4691d5614039934f2349924994e01df0f5337e710f33cc539d6dee9cca75e"
+        },
+        {
+          "ref": "12:49",
+          "sha256": "3149bdcf1f1243839aa85fac18fbd7f945d2d47e95ed9f3384dddccbce3be945"
+        },
+        {
+          "ref": "12:100",
+          "sha256": "8b0ceb8cc4fb0a3f77b2c88bb2add6ebbe3207aeb9cddcab4968535f9f8c39ed"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "ayyub",
+      "event": "ayyub-relief",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "21:83",
+          "sha256": "33da4127df8eb25f5f1add0b6c4d4e2d6fbfd9471f394ec7300ac798ad0e8b1c"
+        },
+        {
+          "ref": "21:84",
+          "sha256": "e261b859400619cdb180ecc5321a0aeccb99ad225da58900385ea97c408f07eb"
+        },
+        {
+          "ref": "38:41",
+          "sha256": "c881af48d4020fd02033db5a7c5ed597fbf16494a10c31cc67644af5724ad54c"
+        },
+        {
+          "ref": "38:42",
+          "sha256": "71a2c52ceba20f2cfb9d07b2652699ecf1aef3d2f16f7e80e3df7fd90d2f60f1"
+        },
+        {
+          "ref": "38:43",
+          "sha256": "bd855448a3fed773307447cb07e3ffaa76eee8219957e236102dd588bcd369ce"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "ayyub",
+      "event": "ayyub-family",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "21:84",
+          "sha256": "e261b859400619cdb180ecc5321a0aeccb99ad225da58900385ea97c408f07eb"
+        },
+        {
+          "ref": "38:43",
+          "sha256": "bd855448a3fed773307447cb07e3ffaa76eee8219957e236102dd588bcd369ce"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "yunus",
+      "event": "yunus-rescue",
+      "correctTitle": true,
+      "durationSeconds": 7,
+      "quotes": [
+        {
+          "ref": "37:139",
+          "sha256": "a865ae4aa87cd4c6154eaa42916a9e409121ff19279e030f7fdf18f35acb77ad"
+        },
+        {
+          "ref": "37:140",
+          "sha256": "c88879d1bf633ffc66fc7904e98656bafc2a3917c1895b786830458dacb22a5c"
+        },
+        {
+          "ref": "37:141",
+          "sha256": "d287b7569c13c057ec0495ad7e8a3cbd87be4b16deb2f6737b6a2ea36c4142e5"
+        },
+        {
+          "ref": "37:142",
+          "sha256": "7a34d0c164001d37932ae13f391b75dfe791bc0358b7a48ba913bc8975470d50"
+        },
+        {
+          "ref": "37:143",
+          "sha256": "5755547f164886b0130dc1e86ef852798d00585728d2b764c525e19d974e5934"
+        },
+        {
+          "ref": "37:144",
+          "sha256": "916ba93b6146e7b8a159103d75237498404deec78c3ef3db73a6890b0b070e51"
+        },
+        {
+          "ref": "37:145",
+          "sha256": "b5a67e75acae38dd882b1c1a9a5327ba80e307efa8805ce0ecc7462467c94b25"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "yunus",
+      "event": "yunus-gourd",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "37:139",
+          "sha256": "a865ae4aa87cd4c6154eaa42916a9e409121ff19279e030f7fdf18f35acb77ad"
+        },
+        {
+          "ref": "37:145",
+          "sha256": "b5a67e75acae38dd882b1c1a9a5327ba80e307efa8805ce0ecc7462467c94b25"
+        },
+        {
+          "ref": "37:146",
+          "sha256": "e049c55f35344d18d6569dad0f430d6034dd730e7b68cbb2c82d2d3356830074"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "yunus",
+      "event": "yunus-people",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "10:98",
+          "sha256": "be112ced5367d4c1ceb2e71ac8d973fc046a3d60dcb1551069fb773bceeca0d8"
+        },
+        {
+          "ref": "37:147",
+          "sha256": "b44485612f4b9b5ae2ddaa19ddbaaa2a4b2b2bd761d2ff2a18b5dfd7d24fe71f"
+        },
+        {
+          "ref": "37:148",
+          "sha256": "5742fccaa2aa5cd98a338096a415303696b4579d456a228864e97f6344501483"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-staff",
+      "correctTitle": true,
+      "durationSeconds": 9,
+      "quotes": [
+        {
+          "ref": "20:17",
+          "sha256": "02f2d08ea447c831c847361087f5029f52176632e0e73b450716353956fd1aef"
+        },
+        {
+          "ref": "20:18",
+          "sha256": "d0c888e7b647b04380a94c4e3ef2f6b984cd2f0676e432493dd240d7763935d0"
+        },
+        {
+          "ref": "20:19",
+          "sha256": "113ca61ad4fbfb6b5a42a6741bd86c1f0ad18701b13b66dbb588180baaf60fe6"
+        },
+        {
+          "ref": "20:20",
+          "sha256": "ec533faa70a99993e7da55815cf64e25104ad456612242ad094095adac6281b8"
+        },
+        {
+          "ref": "20:21",
+          "sha256": "0293dd814b97d876a88f06d23431b7d7ae19a1a0075de52a0de03a7d686baf0c"
+        },
+        {
+          "ref": "20:23",
+          "sha256": "bbb81e499eef442d1322a014d7f644d1f0f0d3dbe9f74d856b1b5235604ce7e3"
+        },
+        {
+          "ref": "7:107",
+          "sha256": "ca1e9a42b2bb560c3e07f5c3975985e11cbad81314678a2dd0600fee138037bc"
+        },
+        {
+          "ref": "7:117",
+          "sha256": "9c97dc7c023f7429aa60cfaa49ef687190a14613871099b82e1c36c4ecd9d608"
+        },
+        {
+          "ref": "7:118",
+          "sha256": "49efede1a535e62fa3db074ee83c032795385c33b0df132e766a156c689d2fbb"
+        },
+        {
+          "ref": "20:69",
+          "sha256": "0f8a16de306f5e95230ea95af3ea68aa3dc355ee49728d35d54d0c7eae057061"
+        },
+        {
+          "ref": "26:32",
+          "sha256": "ca1e9a42b2bb560c3e07f5c3975985e11cbad81314678a2dd0600fee138037bc"
+        },
+        {
+          "ref": "26:45",
+          "sha256": "e6a5b143273d8935608117e8cb4f32d14970d11c21ffaaa5b6088d5ca4987019"
+        },
+        {
+          "ref": "27:10",
+          "sha256": "82a4adb8d028ab483ea825f2465b3ec1622b079114cb786d427f95d4dc07271f"
+        },
+        {
+          "ref": "28:31",
+          "sha256": "ca2d0d6fe4d7f46daa429f049facbfcf3649ad79c780c534ce6a507b8186f9ae"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-hand",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "20:17",
+          "sha256": "02f2d08ea447c831c847361087f5029f52176632e0e73b450716353956fd1aef"
+        },
+        {
+          "ref": "20:22",
+          "sha256": "0548e9579b77448161c255550dcc319d636b9c5957aa7402e38dedc3b8499db5"
+        },
+        {
+          "ref": "20:23",
+          "sha256": "bbb81e499eef442d1322a014d7f644d1f0f0d3dbe9f74d856b1b5235604ce7e3"
+        },
+        {
+          "ref": "7:108",
+          "sha256": "e8fff9a7116600223b8352fd2eea972161d0f3e034d0147009d01b5e36dd87e5"
+        },
+        {
+          "ref": "26:33",
+          "sha256": "e8fff9a7116600223b8352fd2eea972161d0f3e034d0147009d01b5e36dd87e5"
+        },
+        {
+          "ref": "27:12",
+          "sha256": "5f123d3d1b9b3badcb096de604dd902453884998e2f4a9a8fbcfc9516421a47c"
+        },
+        {
+          "ref": "28:32",
+          "sha256": "d213cb6fffdb14a89797daffb5f54166b9c422d83134cdbc70ba62aa36424d3e"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-sea",
+      "correctTitle": true,
+      "durationSeconds": 8,
+      "quotes": [
+        {
+          "ref": "26:61",
+          "sha256": "2e0632fdf7dfb0534bd8ead8395437e4ca8cc18f7639558f380b01eeb1491f5a"
+        },
+        {
+          "ref": "26:62",
+          "sha256": "1cee792a28512ae5e549d984a895a8e885f52d229c8c91637ba4de89b5a9f095"
+        },
+        {
+          "ref": "26:63",
+          "sha256": "d625b951ef6cc09c09f4ed511252a73583120f6d57c8da9fa880e3a6bd0249d9"
+        },
+        {
+          "ref": "26:64",
+          "sha256": "e3fbe84a1ee8611d031f9ea103ecede03c5c6bf37e7952ade5b2c5f93cbd84ab"
+        },
+        {
+          "ref": "26:65",
+          "sha256": "13e952ebec0715d3a184a3c55b752b609d543920698a333ac890d286219c9ddb"
+        },
+        {
+          "ref": "26:66",
+          "sha256": "b0c9b489f9d8c539e9531b9567c5ef6e8d45cece1f8dfbffd9992a74a0b354f5"
+        },
+        {
+          "ref": "20:77",
+          "sha256": "247ab710bad78ef43818713c5f65e36d299d3e99289b110cac9a52e7b4154757"
+        },
+        {
+          "ref": "20:78",
+          "sha256": "c87ee26bba56871207e7ea10956903c208c16fcd8018c6383ac9beb93e1b3452"
+        },
+        {
+          "ref": "44:24",
+          "sha256": "390e0aa6d483e675d9c5d683c89b748e3980294f2cda1fd2ee712e563d6d768f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-water",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "2:60",
+          "sha256": "80a23c7985d0ed1c882267ae245b8b912190ea7a1d92dc42f74b13d4a2f4c7a6"
+        },
+        {
+          "ref": "7:160",
+          "sha256": "887b6e3f65cda8d61f392e3528ac5b4cd599e7a2f18221d52383a16660616d55"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-harun-furqan",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "21:48",
+          "sha256": "fa1eb03db443449768e7d4a6dafab5b1235df2d972105ad7c7ac279f59db10f4"
+        },
+        {
+          "ref": "37:114",
+          "sha256": "b8ef41db45760c22bfb970378de496c0704847ba0d042cdfeba6cddcecdbd45d"
+        },
+        {
+          "ref": "37:115",
+          "sha256": "ed5e2cb05b0130e144706d9a76ebd597ae23d3b2e0a7183879933e3eb4160618"
+        },
+        {
+          "ref": "37:116",
+          "sha256": "9eb3cb719ff8738a6f62e4e406d0c81d1730e021f089d93c49cc87918bd05655"
+        },
+        {
+          "ref": "37:117",
+          "sha256": "aece7c21305b226d15d560ff0b67e9c0ae64e800e26cfca95e3813c81734ec16"
+        },
+        {
+          "ref": "37:118",
+          "sha256": "ab2698b8359ea401135fa6e5e18dab0307528986d616d5ab1efb2c2211c7344d"
+        },
+        {
+          "ref": "37:119",
+          "sha256": "d48f95b14d5cb467cecdfb3eceb179a7af14915bff018583cdca9194310cb380"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-years",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "7:130",
+          "sha256": "15c94dec33ce082681d693ecb5dea1e85f8debe1fc31b80de8406eaabe4ee67f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-fruits",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "7:130",
+          "sha256": "15c94dec33ce082681d693ecb5dea1e85f8debe1fc31b80de8406eaabe4ee67f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-flood",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "7:133",
+          "sha256": "c1d28fd697e68e6e848a353d707efcd83f8de5c882b907a16d3c15f95709710f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-locusts",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "7:133",
+          "sha256": "c1d28fd697e68e6e848a353d707efcd83f8de5c882b907a16d3c15f95709710f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-qummal",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "7:133",
+          "sha256": "c1d28fd697e68e6e848a353d707efcd83f8de5c882b907a16d3c15f95709710f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-frogs",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "7:133",
+          "sha256": "c1d28fd697e68e6e848a353d707efcd83f8de5c882b907a16d3c15f95709710f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-blood",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "7:133",
+          "sha256": "c1d28fd697e68e6e848a353d707efcd83f8de5c882b907a16d3c15f95709710f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-plague-lifted",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "7:134",
+          "sha256": "85a654dd74a27d6d6f20abf5919c000887d06d1909156d4008704d54c76ee166"
+        },
+        {
+          "ref": "7:135",
+          "sha256": "80b19a829d888f7bc0f970e9ad5b17b6795c43e0d4521725f90a95b5cd8f2428"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-slain-revived",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "2:67",
+          "sha256": "c75831ee28a167fdab5bbe24ff3651a15cdf65030c2e729d18ed167f2e39edb8"
+        },
+        {
+          "ref": "2:71",
+          "sha256": "60553dc07fba766a1f4dfff58da707d2736c48985901efd3c6d076744fc287ff"
+        },
+        {
+          "ref": "2:72",
+          "sha256": "f3b8d00c2a59628cb6c39b7c526f334aded3da45ce150fa99aac5a816126e13b"
+        },
+        {
+          "ref": "2:73",
+          "sha256": "e142d0f32fc549b55300750aba6aa830e7a145524bf82d45b477a8f0b3a631cb"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-lightning-revived",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "2:55",
+          "sha256": "eebb0925969a669dfad527eaae465ee29c39c32487c0ec9bbd41d44b743f43e3"
+        },
+        {
+          "ref": "2:56",
+          "sha256": "18967b2955de0e176c251e2a313da1893b822b95daa1fd08b34fa53ab8e0539a"
+        },
+        {
+          "ref": "7:155",
+          "sha256": "42055f52c68e8599f49cb333d58e1f79098b7f5cf481d3896e237a30858d6b4d"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-mountain-raised",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "2:63",
+          "sha256": "4a8299af9d0b67925715ac06f4db133e78e5508dad910d71079cbd654434203e"
+        },
+        {
+          "ref": "2:93",
+          "sha256": "96d97ecb9d8af5bbda2a5f6ce8b00a0cc40a2dbeb012d2291d7ebc6d6d90eedb"
+        },
+        {
+          "ref": "7:171",
+          "sha256": "c03b2600d20b40db5bc767034da66535603b1474df2ff0543814c4724ed31cbb"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-speech-mountain",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "4:164",
+          "sha256": "f9fce3442705227c900834ab9a01d64cb2c601b416bb74b771d4a51da17ef110"
+        },
+        {
+          "ref": "7:143",
+          "sha256": "742e540d03712fddc17d6354d7a491d8ac8bfdc37180e92582f0e476d1706cd2"
+        },
+        {
+          "ref": "20:11",
+          "sha256": "0ac418eb42033d7cafc82da892864e90eb0afa18d52aa292b8f337e6867229b9"
+        },
+        {
+          "ref": "20:12",
+          "sha256": "653deaca3387f1aeb49e2c958366b567b2eea8f0df23a112a80c413030d87e02"
+        },
+        {
+          "ref": "20:13",
+          "sha256": "939c7ee4803b11c15c1350d121e62b984676171ed65b096f9d17ec2e51acdd8b"
+        },
+        {
+          "ref": "20:14",
+          "sha256": "bd991d94193fa9b07fec04adeb6641bd443e930658964e9135a75eb2dade70cb"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-cloud-food",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "2:57",
+          "sha256": "6b1f535d263bda8ef2eb04fa75cd89e934d68461258b7fedad8a983dec58ec0f"
+        },
+        {
+          "ref": "7:160",
+          "sha256": "887b6e3f65cda8d61f392e3528ac5b4cd599e7a2f18221d52383a16660616d55"
+        },
+        {
+          "ref": "20:80",
+          "sha256": "440dd719c668bde897530a3c5b01a16fbbd0d860356c55f8cd94f7f94e208be0"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-harun-prayer",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "10:75",
+          "sha256": "8add6080f4b2bfebf147793b1d9efd96e9a5d4805207fa5f278d84354480e001"
+        },
+        {
+          "ref": "10:88",
+          "sha256": "cff9b50ba7afeabe1710e4dfbb47d2ed3c5cc99d4d4befced7853ee315689d84"
+        },
+        {
+          "ref": "10:89",
+          "sha256": "32be8a48599c16e2cf86534ac287c7109890eec5c495f800f73c3b35ba10dcd2"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-infant-return",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "28:7",
+          "sha256": "c58d236e842bcb6be46953a324fb4a86fb4d3601aba763178e61198ab0951435"
+        },
+        {
+          "ref": "28:12",
+          "sha256": "3ad10f85a9c6db420e6327f5a0a9780b10718583c0e23236539a96537a27ed50"
+        },
+        {
+          "ref": "28:13",
+          "sha256": "cb458059d40cd4cf5e3a3f2183d31319db6aeb4ae7cf9aa2999fead5c1a52671"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-qarun",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "28:76",
+          "sha256": "278b4260219b053908f857b666a684d09583ca31aef0a856365260b3c32883b8"
+        },
+        {
+          "ref": "28:81",
+          "sha256": "0ede2c7b64593d6680c3ade6c4cc225f5fee0d9a43dfe76de815db56ece45190"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "musa",
+      "event": "musa-fish-journey",
+      "correctTitle": true,
+      "durationSeconds": 7,
+      "quotes": [
+        {
+          "ref": "18:60",
+          "sha256": "d4efb453ffbec4640757d43c1c121a51e606b5221f1d6105692de554eaf421f0"
+        },
+        {
+          "ref": "18:61",
+          "sha256": "11a51b6b53c2653bf66bc5e82e0efee86814aebc445391388318ea89c9888a4a"
+        },
+        {
+          "ref": "18:62",
+          "sha256": "c15aed1c1a4e13d232196df2762fd7d986713ab7e6567e6e9897fa2dd4d27adc"
+        },
+        {
+          "ref": "18:63",
+          "sha256": "bf5601cfd3adfd60e2a594b3d140fffb486dbe9dcc903ab059edbd8848d7d628"
+        },
+        {
+          "ref": "18:64",
+          "sha256": "b108b9c9942a4c380e615558f78a09db577ce729b0b961f90348ea5ffb6b84dd"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "harun",
+      "event": "musa-harun-furqan",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "21:48",
+          "sha256": "fa1eb03db443449768e7d4a6dafab5b1235df2d972105ad7c7ac279f59db10f4"
+        },
+        {
+          "ref": "37:114",
+          "sha256": "b8ef41db45760c22bfb970378de496c0704847ba0d042cdfeba6cddcecdbd45d"
+        },
+        {
+          "ref": "37:115",
+          "sha256": "ed5e2cb05b0130e144706d9a76ebd597ae23d3b2e0a7183879933e3eb4160618"
+        },
+        {
+          "ref": "37:116",
+          "sha256": "9eb3cb719ff8738a6f62e4e406d0c81d1730e021f089d93c49cc87918bd05655"
+        },
+        {
+          "ref": "37:117",
+          "sha256": "aece7c21305b226d15d560ff0b67e9c0ae64e800e26cfca95e3813c81734ec16"
+        },
+        {
+          "ref": "37:118",
+          "sha256": "ab2698b8359ea401135fa6e5e18dab0307528986d616d5ab1efb2c2211c7344d"
+        },
+        {
+          "ref": "37:119",
+          "sha256": "d48f95b14d5cb467cecdfb3eceb179a7af14915bff018583cdca9194310cb380"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "harun",
+      "event": "musa-cloud-food",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "2:57",
+          "sha256": "6b1f535d263bda8ef2eb04fa75cd89e934d68461258b7fedad8a983dec58ec0f"
+        },
+        {
+          "ref": "7:160",
+          "sha256": "887b6e3f65cda8d61f392e3528ac5b4cd599e7a2f18221d52383a16660616d55"
+        },
+        {
+          "ref": "20:80",
+          "sha256": "440dd719c668bde897530a3c5b01a16fbbd0d860356c55f8cd94f7f94e208be0"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "harun",
+      "event": "musa-harun-prayer",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "10:75",
+          "sha256": "8add6080f4b2bfebf147793b1d9efd96e9a5d4805207fa5f278d84354480e001"
+        },
+        {
+          "ref": "10:88",
+          "sha256": "cff9b50ba7afeabe1710e4dfbb47d2ed3c5cc99d4d4befced7853ee315689d84"
+        },
+        {
+          "ref": "10:89",
+          "sha256": "32be8a48599c16e2cf86534ac287c7109890eec5c495f800f73c3b35ba10dcd2"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "ilyas",
+      "event": "ilyas-call",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "37:123",
+          "sha256": "b3ad6b1641f6564e2ad4098ef793dbe1d928400be159fbd5b61ede038ad8619b"
+        },
+        {
+          "ref": "37:124",
+          "sha256": "f249d0f1ddae51ade63baf068f505965061b64ba34e51d74f84573e528f4fd03"
+        },
+        {
+          "ref": "37:125",
+          "sha256": "454d77f83d5dd6df0aa96c771fa9db02340f0714bed1ddb32f370780970fabf0"
+        },
+        {
+          "ref": "37:126",
+          "sha256": "10731efcfafcec08b72e18d92f38e40ad33250fc90aae2df752023094da2376d"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "dawud",
+      "event": "dawud-iron",
+      "correctTitle": true,
+      "durationSeconds": 7,
+      "quotes": [
+        {
+          "ref": "34:10",
+          "sha256": "2e3cf564f352b781f3d6939a3560f0762d5ad0c20a30a891221c55cc09bd3af0"
+        },
+        {
+          "ref": "34:11",
+          "sha256": "7d58e8f3814b08c2a79fffc1adcc9de894d9aed35349d580915241f216a85849"
+        },
+        {
+          "ref": "21:80",
+          "sha256": "05e33c60e0a14a3bc1b32a342daa8bbf53d191b3438cb901dd75e6766077663f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "dawud",
+      "event": "dawud-glorification",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "21:79",
+          "sha256": "712145a0fddc37618c9131b21cdd52863ba5b0bb9d867ecd464c181ad3c29326"
+        },
+        {
+          "ref": "34:10",
+          "sha256": "2e3cf564f352b781f3d6939a3560f0762d5ad0c20a30a891221c55cc09bd3af0"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "dawud",
+      "event": "dawud-zabur-rule",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "4:163",
+          "sha256": "e31964f7b8703c730198fe587407b8b2eaaf72586551ebb1e66474ae2b754c02"
+        },
+        {
+          "ref": "17:55",
+          "sha256": "4b182db68de4039f67457a8b8258e715d04aae2be67f8ee30bb3fec65f142f22"
+        },
+        {
+          "ref": "38:20",
+          "sha256": "00043b4e5449336718c71020cdb91c7e0b3f5b4979640c728d7dda7588c17750"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "dawud",
+      "event": "sulayman-judgment",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "21:78",
+          "sha256": "36cf8b4531013ec094c677af2c741eb3f0ad79cfaf4d488fb82f89da94880474"
+        },
+        {
+          "ref": "21:79",
+          "sha256": "712145a0fddc37618c9131b21cdd52863ba5b0bb9d867ecd464c181ad3c29326"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "sulayman",
+      "event": "sulayman-hoopoe",
+      "correctTitle": true,
+      "durationSeconds": 7,
+      "quotes": [
+        {
+          "ref": "27:16",
+          "sha256": "ee2036945791b636ccc6c8fea3f39c1fa938fac821e7b2929784aba95d6eb5ef"
+        },
+        {
+          "ref": "27:17",
+          "sha256": "562c569fb8ebffcca0923e4e227bef803cc76c4a0efa942260b9ef5f822ca7e3"
+        },
+        {
+          "ref": "27:20",
+          "sha256": "64270e00baa2fc3da38737fb97b5d39e696df1485e4a0feeaa1b391fdd3547ce"
+        },
+        {
+          "ref": "27:21",
+          "sha256": "c00c61a5bbe35d3b5935cc55a12b424565b63ed6cc565321eb0b9c976577e556"
+        },
+        {
+          "ref": "27:22",
+          "sha256": "3be117d92c5b542fd0d2e7473fbe51ac68e5c4946862fdfd26519081112d854a"
+        },
+        {
+          "ref": "27:23",
+          "sha256": "40f338f0f86833a88e56de633e8fb7d796d2e7ec3eb1e6bfb69cb8fec686e375"
+        },
+        {
+          "ref": "27:27",
+          "sha256": "d006f36abc189919cee00106573ead2a664e9832db11ac9711f3bbbb29798e20"
+        },
+        {
+          "ref": "27:28",
+          "sha256": "f478015d1ea1321038d564a4c751d00543ac28aeb452b8885bc0f246644a2056"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "sulayman",
+      "event": "sulayman-wind",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "21:81",
+          "sha256": "576ecba77dc6e8b8839453fa14d8de3f1a8feace4a912d6e70718746a5a61a89"
+        },
+        {
+          "ref": "34:12",
+          "sha256": "498191ea9a95e0fab8a10ab71406ff461d95e19cd07e0c882e3bebd24fce93d4"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "sulayman",
+      "event": "sulayman-ant",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "27:18",
+          "sha256": "254e04eb036f563fd8d1dfad80e150e458a9b4abc89488bba1f89ae3613d2f24"
+        },
+        {
+          "ref": "27:19",
+          "sha256": "569899a31cdd34c316ad791be8a2bd48580418d453af7a35bf8eeb98a2b1ff77"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "sulayman",
+      "event": "sulayman-jinn",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "34:12",
+          "sha256": "498191ea9a95e0fab8a10ab71406ff461d95e19cd07e0c882e3bebd24fce93d4"
+        },
+        {
+          "ref": "21:82",
+          "sha256": "9995c4b34dbb4777f1c823ab50bd4f823f8476f6796929af4d8665f5b63a7da0"
+        },
+        {
+          "ref": "38:37",
+          "sha256": "7974b6af85bbd4de1a0c16c9224161e8f5c609fb93cea6d19738a99ca1cbfaa9"
+        },
+        {
+          "ref": "38:38",
+          "sha256": "e46e8be02820208f7a39bca5598ca4a9e045c38ad6d31f9146aa39a9affda15a"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "sulayman",
+      "event": "sulayman-throne",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "27:38",
+          "sha256": "2c4d658a9a311d6c5fe8efb248e2a490b40426e9b588b99c8125245c81639fcd"
+        },
+        {
+          "ref": "27:39",
+          "sha256": "3a5269137660203caadedacdd4d14db49d647332bc3c68c161e75e86f61255cf"
+        },
+        {
+          "ref": "27:40",
+          "sha256": "e558ca0be73bb90bb4551e9e7f2f995f45efe3fe0675ddfe96afc45669897285"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "sulayman",
+      "event": "sulayman-copper",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "34:12",
+          "sha256": "498191ea9a95e0fab8a10ab71406ff461d95e19cd07e0c882e3bebd24fce93d4"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "sulayman",
+      "event": "sulayman-death",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "34:14",
+          "sha256": "e451babc75cea7bce24871db6b7bd8aeb2226c1913870e10e05a4b87e64417c0"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "sulayman",
+      "event": "sulayman-judgment",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "21:78",
+          "sha256": "36cf8b4531013ec094c677af2c741eb3f0ad79cfaf4d488fb82f89da94880474"
+        },
+        {
+          "ref": "21:79",
+          "sha256": "712145a0fddc37618c9131b21cdd52863ba5b0bb9d867ecd464c181ad3c29326"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "zakariya",
+      "event": "zakariya-sign",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "3:38",
+          "sha256": "828efd55c1db432d1ed6e19feba1839ee5b285692a9bea4d36934150f62564b7"
+        },
+        {
+          "ref": "3:39",
+          "sha256": "638bdc0f60c9119986d27ef4c6a0a1306b3364638bdc7b0972093e72c107fd60"
+        },
+        {
+          "ref": "3:40",
+          "sha256": "ab639e5de774a193d106c593dc7278db84b756cc26031f3c89116cafe80a184e"
+        },
+        {
+          "ref": "3:41",
+          "sha256": "a0a2f5c49e0b8ebd7609c36845064fe1210d14cdc4740c6a1b9f927c9116da8e"
+        },
+        {
+          "ref": "19:7",
+          "sha256": "1c4cffe84f9c9beca532f14d9f887e5148f52c38892324a592fd109326c1eb78"
+        },
+        {
+          "ref": "19:8",
+          "sha256": "1f9a1af9fe85a763192423462f88a1a06ef9b1c4c6fb00acf70caf4ff62d42e4"
+        },
+        {
+          "ref": "19:9",
+          "sha256": "5b7e7d8468278bd109597e3189ec4a7f33d7706dd88b95e864afe56eaf84c73f"
+        },
+        {
+          "ref": "19:10",
+          "sha256": "83f795be06281b5f5e3c246ff87663e33058c18dca3c1a9361dc1d88dc35292c"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "zakariya",
+      "event": "zakariya-yahya-birth",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "3:38",
+          "sha256": "828efd55c1db432d1ed6e19feba1839ee5b285692a9bea4d36934150f62564b7"
+        },
+        {
+          "ref": "3:39",
+          "sha256": "638bdc0f60c9119986d27ef4c6a0a1306b3364638bdc7b0972093e72c107fd60"
+        },
+        {
+          "ref": "3:40",
+          "sha256": "ab639e5de774a193d106c593dc7278db84b756cc26031f3c89116cafe80a184e"
+        },
+        {
+          "ref": "19:7",
+          "sha256": "1c4cffe84f9c9beca532f14d9f887e5148f52c38892324a592fd109326c1eb78"
+        },
+        {
+          "ref": "19:8",
+          "sha256": "1f9a1af9fe85a763192423462f88a1a06ef9b1c4c6fb00acf70caf4ff62d42e4"
+        },
+        {
+          "ref": "19:9",
+          "sha256": "5b7e7d8468278bd109597e3189ec4a7f33d7706dd88b95e864afe56eaf84c73f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "yahya",
+      "event": "yahya-childhood",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "19:12",
+          "sha256": "912aab74059be640c132099159d70fea8aa0cd1a2c1224cb9e5c82dab57f9161"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "yahya",
+      "event": "zakariya-yahya-birth",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "3:38",
+          "sha256": "828efd55c1db432d1ed6e19feba1839ee5b285692a9bea4d36934150f62564b7"
+        },
+        {
+          "ref": "3:39",
+          "sha256": "638bdc0f60c9119986d27ef4c6a0a1306b3364638bdc7b0972093e72c107fd60"
+        },
+        {
+          "ref": "3:40",
+          "sha256": "ab639e5de774a193d106c593dc7278db84b756cc26031f3c89116cafe80a184e"
+        },
+        {
+          "ref": "19:7",
+          "sha256": "1c4cffe84f9c9beca532f14d9f887e5148f52c38892324a592fd109326c1eb78"
+        },
+        {
+          "ref": "19:8",
+          "sha256": "1f9a1af9fe85a763192423462f88a1a06ef9b1c4c6fb00acf70caf4ff62d42e4"
+        },
+        {
+          "ref": "19:9",
+          "sha256": "5b7e7d8468278bd109597e3189ec4a7f33d7706dd88b95e864afe56eaf84c73f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "isa",
+      "event": "isa-cradle",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "19:29",
+          "sha256": "1358a018e6077ee6595f08ca951189596780bd4f12f2241505e6de6f2323886a"
+        },
+        {
+          "ref": "19:30",
+          "sha256": "7409cffcc0f335164a08b5766a74080dbdbf240f2402fe45f9bbd44fd4a5c977"
+        },
+        {
+          "ref": "19:34",
+          "sha256": "71536a9d7b1e340b9cb5182f6a7b992fd57666d8fc1510311c18fcffe393f995"
+        },
+        {
+          "ref": "5:110",
+          "sha256": "9fc3eeeb3ece64dc5cdbaf27697f6d4053fad0566ba83aaba77baaf52e1e161f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "isa",
+      "event": "isa-clay-bird",
+      "correctTitle": true,
+      "durationSeconds": 8,
+      "quotes": [
+        {
+          "ref": "3:49",
+          "sha256": "7049eca591e0ab8cbbd39db75a5fafa7f4a25a6541d14ac7ae45c8241f579d6d"
+        },
+        {
+          "ref": "5:110",
+          "sha256": "9fc3eeeb3ece64dc5cdbaf27697f6d4053fad0566ba83aaba77baaf52e1e161f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "isa",
+      "event": "isa-healing",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "3:49",
+          "sha256": "7049eca591e0ab8cbbd39db75a5fafa7f4a25a6541d14ac7ae45c8241f579d6d"
+        },
+        {
+          "ref": "5:110",
+          "sha256": "9fc3eeeb3ece64dc5cdbaf27697f6d4053fad0566ba83aaba77baaf52e1e161f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "isa",
+      "event": "isa-dead",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "3:49",
+          "sha256": "7049eca591e0ab8cbbd39db75a5fafa7f4a25a6541d14ac7ae45c8241f579d6d"
+        },
+        {
+          "ref": "5:110",
+          "sha256": "9fc3eeeb3ece64dc5cdbaf27697f6d4053fad0566ba83aaba77baaf52e1e161f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "isa",
+      "event": "isa-food",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "3:45",
+          "sha256": "2ed9943e06abdd643d42b37f4b3ff1e0e2596cc34596f53aefaa4ee069fb9753"
+        },
+        {
+          "ref": "3:49",
+          "sha256": "7049eca591e0ab8cbbd39db75a5fafa7f4a25a6541d14ac7ae45c8241f579d6d"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "isa",
+      "event": "isa-birth",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "3:45",
+          "sha256": "2ed9943e06abdd643d42b37f4b3ff1e0e2596cc34596f53aefaa4ee069fb9753"
+        },
+        {
+          "ref": "3:47",
+          "sha256": "2cfc4bd99b5f3ec29814d3cb753bff89265435cb3537563b2a269e925ddfac4a"
+        },
+        {
+          "ref": "3:59",
+          "sha256": "e078736255dfbd1ebfd1169e1d83eb4c3bb8e5c7d14c06c2172c501ca7ec4bca"
+        },
+        {
+          "ref": "19:20",
+          "sha256": "903e949ed4c5d1156713053a82de8fff37f5b2969239a11d65a437f02d015127"
+        },
+        {
+          "ref": "19:21",
+          "sha256": "20e69c7e3a2141d91218c1d45b31e7312ac5b408d795a11c9e71de9561dbb030"
+        },
+        {
+          "ref": "19:22",
+          "sha256": "52f7c4c4a92f00e8f22636a7695035d399f4151d9bc6fa8f86986f9b877fd76c"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "isa",
+      "event": "isa-table",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "5:112",
+          "sha256": "7a4e05a0d1d4688ffe3f1b96db2cac39b93dbb84e5040f03545b579b8b252e61"
+        },
+        {
+          "ref": "5:113",
+          "sha256": "ec1ff6d805e121976f301f2294941b32254b0a97d4cc155f18c4a12edba8fa46"
+        },
+        {
+          "ref": "5:114",
+          "sha256": "733bcef720e58c468437e54ad657ab7bbc1e687667e01c75fec192cb3b246934"
+        },
+        {
+          "ref": "5:115",
+          "sha256": "b9469396032d59666ccea53a2ed404f3ff0a407ce6b5b90cfb64d98635a62d6d"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "isa",
+      "event": "isa-raised",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "4:157",
+          "sha256": "fc004b96808838f7088aa02c92e9e151473fa972c87a58c96b5748945340be38"
+        },
+        {
+          "ref": "4:158",
+          "sha256": "f77243533ad6cc9e21107b71dc7ac6dc984b418daa6613f51592187395ea3691"
+        },
+        {
+          "ref": "3:55",
+          "sha256": "03cf57ab9f30073e556b9fb60b5e276c616c36b3f8b9ca85a0c814f0395f3055"
+        },
+        {
+          "ref": "5:110",
+          "sha256": "9fc3eeeb3ece64dc5cdbaf27697f6d4053fad0566ba83aaba77baaf52e1e161f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "isa",
+      "event": "isa-spirit-teaching",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "2:87",
+          "sha256": "e171f18372555a57961966932d85a99ec3044804594bc7d0168dd15f0df9f2f2"
+        },
+        {
+          "ref": "2:253",
+          "sha256": "f9f853b411546e4de9588d9f1e0d1490a82075d0cee225686c0a3bfd9c0c08cd"
+        },
+        {
+          "ref": "3:48",
+          "sha256": "e8ed996a7feb6e7acd0a27dae7dacff8d3acf08922572edec544faefedd6db35"
+        },
+        {
+          "ref": "5:110",
+          "sha256": "9fc3eeeb3ece64dc5cdbaf27697f6d4053fad0566ba83aaba77baaf52e1e161f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "muhammad",
+      "event": "muhammad-quran",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "47:2",
+          "sha256": "7f2c76e371ff6b6b09eb58c2541e0c5c7209471c1aa315cc52663cd655dfe010"
+        },
+        {
+          "ref": "29:50",
+          "sha256": "cf6e79dff886879b822a8b0fcc49cdcbb8edf2d5cd5ea182411cef9736f22a35"
+        },
+        {
+          "ref": "29:51",
+          "sha256": "1ed2d0205b89fb26ff9a9c92ec6cf681c10de2773bf4f240e84bf90b9e543bdc"
+        },
+        {
+          "ref": "17:88",
+          "sha256": "52ee87570cb2680db44564a37e692bb5d0e954d670c61d8be96a0334ac6dd2bd"
+        },
+        {
+          "ref": "2:23",
+          "sha256": "b4c8b940928b19f3359ef3f0eeb883161e03f1b4cedd240a408469547bab79aa"
+        },
+        {
+          "ref": "10:38",
+          "sha256": "fd418b18c8ae08b0ef909ae51adc9150a5582c6f4e75dd8b09f1b0ef9556d069"
+        },
+        {
+          "ref": "11:13",
+          "sha256": "04c8e2a8b1bf6f6ee90b979e13b183f8df723f4431762ba08d92928c6f10fb52"
+        },
+        {
+          "ref": "29:48",
+          "sha256": "340033666a20d35050903feb8c3db0612730d41f56dabb4e0b1a6fbae5732826"
+        },
+        {
+          "ref": "11:49",
+          "sha256": "87eb6e9028bce70f097c54fc60ddf1554754b32507f72ed0b40cf16f0a118f99"
+        },
+        {
+          "ref": "12:102",
+          "sha256": "2e49bb19033c713ade503d9f31a8b2f9775523f8ca70ed3001e8b8d83d21e91d"
+        },
+        {
+          "ref": "15:9",
+          "sha256": "cfa6371977fee9d42be59d95a0231196e0068b3161ba28a341bf011b4b7667ca"
+        },
+        {
+          "ref": "75:16",
+          "sha256": "e84aa63b35afa2a613f29788c73ccdfb51c166cf2d25c3b49c54d3b4e8c24a41"
+        },
+        {
+          "ref": "75:17",
+          "sha256": "d82fd9744304f472f0753e22a39cbaedc1ab9fbc74bc8f1466607e2ce2043cac"
+        },
+        {
+          "ref": "75:18",
+          "sha256": "a8489ae341aa3c6f162fe358a2633beb83d5d74e80d3435abf199bf02b171273"
+        },
+        {
+          "ref": "75:19",
+          "sha256": "737f11422b3d0a1e64d4abb5f1ef8ee8b4f322ed52e95c1ce087e753e14f3ca8"
+        },
+        {
+          "ref": "87:6",
+          "sha256": "fbe87de86ad895f51166fd0127b5da6b77b56ee5810ae623a96f9f2d1737fb69"
+        },
+        {
+          "ref": "87:7",
+          "sha256": "b917300efab7f5143b6df83ef0ddb011420461ced0fef1cc7f642ee14d05c06c"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "muhammad",
+      "event": "muhammad-isra",
+      "correctTitle": true,
+      "durationSeconds": 7,
+      "quotes": [
+        {
+          "ref": "17:1",
+          "sha256": "c9e9883f16a7df2751369a86af9907aba6a9bba52d43a50d31a48d1b3676d51a"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "muhammad",
+      "event": "muhammad-major-vision",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "53:13",
+          "sha256": "91d11e564f9c2de791a559164a8c1a80af8278f9fa8777d81e27a2b6ffba68b2"
+        },
+        {
+          "ref": "53:14",
+          "sha256": "91dd077ad8f8a3ba7a89f022a60f69b916051b596976100d89601abde0b4cf26"
+        },
+        {
+          "ref": "53:15",
+          "sha256": "fb6e5ed608d26d0a473a444d77f512c1b1031775dbc3fbefc617343a6fc4ec29"
+        },
+        {
+          "ref": "53:16",
+          "sha256": "da26c17676153fa3f3298cb4cfe237ec17cf378e0110591ee8fd1f94e9b8b551"
+        },
+        {
+          "ref": "53:17",
+          "sha256": "a12dfbb9f83ca20e9072f5dff47a7f0c186cc127b4f04359e062c4892a06cc59"
+        },
+        {
+          "ref": "53:18",
+          "sha256": "1a82591bee7e3989ebbf3b00e5f9b51c7ca6f09e02ae35ba2a0de95f970e8608"
+        },
+        {
+          "ref": "53:5",
+          "sha256": "58f235bb64ee4b5fd1d34e2a475c8a5931fe4e64d629a8f25e7e812959b1cdb4"
+        },
+        {
+          "ref": "53:6",
+          "sha256": "fef544f0347301d02d05f3d7f5be164c84ce37f37fb8b169fe40e8329ad52e01"
+        },
+        {
+          "ref": "53:7",
+          "sha256": "ec1d105877cbe64b932679ec613d2c8a80572b95aa5aada70743ec289963c1dd"
+        },
+        {
+          "ref": "53:8",
+          "sha256": "1794b8d565f377b10ca4285fbdcebdab3c25bec0544ced5c897350152d600fcc"
+        },
+        {
+          "ref": "53:9",
+          "sha256": "e7a0a50366b97283b36a317518989849fa2b9ea40ef59963eeaf27a646f238f5"
+        },
+        {
+          "ref": "53:10",
+          "sha256": "4279b6b8f8eae5f10c1cb4a44bb5a65554d0157c1110064e46a389364e97b2bf"
+        },
+        {
+          "ref": "53:11",
+          "sha256": "9740c3aacb5da1fcf273ea49f4cf362dcaad8b6d364b91ccdc4830e35940aa58"
+        },
+        {
+          "ref": "53:12",
+          "sha256": "067e675d90ce15248eb5daee64ce1447b90b8e86caf17aebbcbdbedfc02b649d"
+        },
+        {
+          "ref": "81:19",
+          "sha256": "79a96a3c29638818efea7b2c0603c27017c50d6d321bbb10df654e32ab95b50a"
+        },
+        {
+          "ref": "81:20",
+          "sha256": "de1126bd36f097a76a68d8fc605dc20c6817e1abd8d884fa93c6d7205cd160ef"
+        },
+        {
+          "ref": "81:21",
+          "sha256": "32ec38c218ec11c15533cbb7876c99fa4f120c702ca74d62fbbd2e0cfd19fca3"
+        },
+        {
+          "ref": "81:22",
+          "sha256": "4ba99f42f9515b90d83200b99aae749b83b78ef7c7d4fa2f1c7c3c5c9ae608b7"
+        },
+        {
+          "ref": "81:23",
+          "sha256": "dbd02ce769e143d9e82157fa825b922363e480ede19e13672f64e24615ae8145"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "muhammad",
+      "event": "muhammad-moon",
+      "correctTitle": true,
+      "durationSeconds": 7,
+      "quotes": [
+        {
+          "ref": "54:1",
+          "sha256": "40c498727046b1cae34933903c1c92fd750e51bd2253a87a9bf26aa40ab362fb"
+        },
+        {
+          "ref": "54:2",
+          "sha256": "0c0f7b148d08e2f8f8983df0d00079bfd1e859deffdf1887b80d58c8f543c5c2"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "muhammad",
+      "event": "muhammad-romans",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "30:2",
+          "sha256": "67b7027dcb2e5d2ab79f2c422604f3a8cf2549966a3f1fefac5436a053ec8f8b"
+        },
+        {
+          "ref": "30:3",
+          "sha256": "b103fef06fb9006fc0fabdcf1dd2b5cc3dbd2d997458d262e5c57a36b9e8c305"
+        },
+        {
+          "ref": "30:4",
+          "sha256": "d86f3ed54f2cb00d93e97cc64c6f6c8234df1b50290792474d6040c672f0937b"
+        },
+        {
+          "ref": "30:5",
+          "sha256": "4a2ddcefdc3cc4c930973744a641534fcbc154f78d5999ff658c5fee0097a10e"
+        },
+        {
+          "ref": "30:6",
+          "sha256": "8bb84ceb83291c6531dd66bc7e3bf7b9891bc6bd6a56d44a0b6d552403701f5c"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "muhammad",
+      "event": "muhammad-dream",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "48:27",
+          "sha256": "fcd44da2ba20c5aa731f570efe489d0fdc3579f37a2d856601b380b32f9a09ff"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "muhammad",
+      "event": "muhammad-defeat",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "54:45",
+          "sha256": "85c1d02f4fe96640756154cf93327c0ddff75d975ad4aa680395f584cd11fc93"
+        },
+        {
+          "ref": "3:123",
+          "sha256": "dc631bb33ba94470c6f6241027c22fe49c31a0b94b850d977802a989a6c901af"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "muhammad",
+      "event": "muhammad-secret",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "66:3",
+          "sha256": "116e13249bd54c2e3bb6aa1113dfb38093fe0987ab6dda318d0eff89858acec8"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "muhammad",
+      "event": "muhammad-badr",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "3:123",
+          "sha256": "dc631bb33ba94470c6f6241027c22fe49c31a0b94b850d977802a989a6c901af"
+        },
+        {
+          "ref": "3:124",
+          "sha256": "176b3a14aa2caeeebcbfa89bfaa11084710ed37fa6f5eeea3edaca9e3aa18aec"
+        },
+        {
+          "ref": "3:125",
+          "sha256": "fb843607b4c58b647f0700cc3ff0c87da0430e8fd8e7bf882590e6eb7e8371a6"
+        },
+        {
+          "ref": "3:126",
+          "sha256": "844be88d6a3d05d5a6cb7ed6c80bbb4d1e92cc764714af2c2a292e56993f0840"
+        },
+        {
+          "ref": "8:9",
+          "sha256": "651cdce7210e39d730f9d5a396bf520e9545998b6fb6674eadf73d1c96d7fb6d"
+        },
+        {
+          "ref": "8:10",
+          "sha256": "ee04c9a3dcbe028106d1d398112aace4fcd453daf88873e81e4d02f199fdc774"
+        },
+        {
+          "ref": "8:11",
+          "sha256": "d0481d0d7070b7475bafabebe5ca09c0425d344a43725229a11a1ff76c33de2a"
+        },
+        {
+          "ref": "8:12",
+          "sha256": "e14fa5701caa6ceafcc4ab4cd5e97d189aaf94a479783364c0f8b25ac0f56800"
+        },
+        {
+          "ref": "8:17",
+          "sha256": "fc2fb0392d98e44e6f1fda08abfa4bb1ee1260d99c39ccc5c04643994c47a0cd"
+        },
+        {
+          "ref": "8:43",
+          "sha256": "d035a6bfddf045cbc74cadc81d473ab24d4201ab217d8b2970eaf222184681ee"
+        },
+        {
+          "ref": "8:44",
+          "sha256": "80756d581ea456fd6dd0c79b518b3a6bd93e0707987d4b1ea29eda9a219e1be2"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "muhammad",
+      "event": "muhammad-support",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "9:25",
+          "sha256": "27ceb05d499089b44db960ad13aca988c34f24e9acfbbfcf3fb33db647e9ce67"
+        },
+        {
+          "ref": "9:26",
+          "sha256": "c7c61ec8ec7d5894749a6c650f63bbcfec9c34d875de9dd0537b80216684aeb3"
+        },
+        {
+          "ref": "9:40",
+          "sha256": "ba9f1916c5855565db40346c0ea4ef1a883e9542c2e91168bcc3fd166dc69357"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "mobile",
+      "person": "muhammad",
+      "event": "muhammad-jinn",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "46:29",
+          "sha256": "c920a2b92fd59c6edbb09f1e8848b1960a647e19caf7a777244502644e418780"
+        },
+        {
+          "ref": "46:30",
+          "sha256": "a2d618f2d52d85f5f1b3eba16c4fd3169eba433718b870b0bfd4b866a1715632"
+        },
+        {
+          "ref": "46:31",
+          "sha256": "05d8ed99281fb9d88aa63257b41201c4c117091b1f02a892f7df58cfd87d1259"
+        },
+        {
+          "ref": "46:32",
+          "sha256": "401508617c5cf9c2a8893c13e04d408cd96da92e661b6f93b785e05caedf313d"
+        },
+        {
+          "ref": "72:1",
+          "sha256": "b21e6b514812fc05a4ff046865b0f7128d3763bf3338ae3cd07acbf0a6d4d7d2"
+        },
+        {
+          "ref": "72:2",
+          "sha256": "ca9db6910f4f8c6bf41575dc1c8594dd6fc91f246e819698ad263fe8094928bc"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "adam",
+      "event": "adam-names",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "2:31",
+          "sha256": "29a15e64718120785beecae9342fbc8548f7eab74e2f079012eab228575c9c74"
+        },
+        {
+          "ref": "2:32",
+          "sha256": "272ea9871106f5792b147b5718d54b826718ec9747ca98f10e961a1acae98b5c"
+        },
+        {
+          "ref": "2:33",
+          "sha256": "8eba91134fb665a9ce1bde0ce98d41568bcd5788894a8a62a73f88768bca5366"
+        },
+        {
+          "ref": "2:34",
+          "sha256": "3bdc429ec1e52d6c11d4ade1755ef1abf968cb6aca475809527ba4a937de4aae"
+        },
+        {
+          "ref": "3:59",
+          "sha256": "e078736255dfbd1ebfd1169e1d83eb4c3bb8e5c7d14c06c2172c501ca7ec4bca"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "idris",
+      "event": "idris-raised",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "19:56",
+          "sha256": "40768d102c99294fdda3414817ed09b2336e74f2e66611d8e240c5da90283af0"
+        },
+        {
+          "ref": "19:57",
+          "sha256": "65166689b499af9b02f07deeadaffaef6f2b62f957a43523ccd2ef04ba781136"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "nuh",
+      "event": "nuh-ark",
+      "correctTitle": true,
+      "durationSeconds": 7,
+      "quotes": [
+        {
+          "ref": "11:37",
+          "sha256": "d01f8a4ecc555c2618d3021e29bec6a91b1c7ddf47f18e84aeea704ee3285074"
+        },
+        {
+          "ref": "11:40",
+          "sha256": "44a6d59183f540d200b71dc1ab28198bf216223750268a41a99bc9087814dd7e"
+        },
+        {
+          "ref": "11:41",
+          "sha256": "ffd6276f607a63cfe9eaa2334606c58cf80fb1c1a5c3623691eb05368cf836cc"
+        },
+        {
+          "ref": "11:42",
+          "sha256": "4b06382a7fbb39332dc55413c00d8fbb412adc98118ff4853200e932341fbe85"
+        },
+        {
+          "ref": "11:44",
+          "sha256": "7dbe31b636ec0e8fd19bb9480f353009a447a049af83862457929b3acd7c66d5"
+        },
+        {
+          "ref": "11:48",
+          "sha256": "8a330164a550168799431e6363d995c7d28690acbe1093a54f6455e20ddc6629"
+        },
+        {
+          "ref": "54:9",
+          "sha256": "5f608a5346650953ee9f9968edd795dab54e9df7bb05a44834f381c3d22662ff"
+        },
+        {
+          "ref": "54:13",
+          "sha256": "d736eabb37b1d47934b2019e58878df7fdfaecdf974922fc69f9ce056a375f1e"
+        },
+        {
+          "ref": "54:14",
+          "sha256": "9d0155b27ac43e163d9e58c58a8653f20d08c3e99b8f5de0ba9aa555834e2035"
+        },
+        {
+          "ref": "54:15",
+          "sha256": "8e43d8049e5b3816a28155e032032482b004fdedf40bcf9f8747351d116e4d4d"
+        },
+        {
+          "ref": "54:10",
+          "sha256": "3875e83b42a1c4220f6fdfa8861fb7c9eda9c1beba2891d254163e9c00db5e6b"
+        },
+        {
+          "ref": "54:11",
+          "sha256": "3c80c8a16e48335995e9f9f6d042858ca287edf4645688799b5b91f697a1ce5c"
+        },
+        {
+          "ref": "54:12",
+          "sha256": "02663eafca35d5909902d25d710114d8092870cd66ef90117bed60866957342e"
+        },
+        {
+          "ref": "23:27",
+          "sha256": "4320f0b0953f998b48a1d15fe0165c5109cf88f9fcac9497214b87de048939b5"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "hud",
+      "event": "hud-rescue",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "7:65",
+          "sha256": "f2fd8d576665d87d09afed8c8d130ad22031790377fcf9e2e0cbb1d0330d22c9"
+        },
+        {
+          "ref": "11:58",
+          "sha256": "eaac938a1e6845a57525747a4de7b756c14d5696421ba5f8d02e33813baafb56"
+        },
+        {
+          "ref": "46:21",
+          "sha256": "131366e89ef1a4cd84cf96ef1ded483c1adb5280527d0824521a4a7dc1f6a9f3"
+        },
+        {
+          "ref": "46:24",
+          "sha256": "c56f79c55e2bce2fa7da837fbdd03d123076002ddbe941a42bfcd9b692c27283"
+        },
+        {
+          "ref": "46:25",
+          "sha256": "88a0c94d35a8c2c1696c5b4ac59afff0570ed2576f32b6f9bf494440424795f3"
+        },
+        {
+          "ref": "69:6",
+          "sha256": "27687cb004e21f1f18bbbfa8a6ffca726b2d5c5ca787d3f38a6b08da1742d7f4"
+        },
+        {
+          "ref": "69:7",
+          "sha256": "a25c9935a767f3210ea686350736858e60703b6770fb73bd5e2b5b7da1704c3f"
+        },
+        {
+          "ref": "69:8",
+          "sha256": "5267bd23c47f3cf1d7bff8d8a5849a322cd669034fa142243920b2e1257c9fe4"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "salih",
+      "event": "salih-camel",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "7:73",
+          "sha256": "3e3a654a7fb2b545d6b1ba457b280971e0ef4d52fda973d5263392172733c4c5"
+        },
+        {
+          "ref": "11:64",
+          "sha256": "68e49a354400fb83ff82707ed8fbaf37e4ac679b227595c3564c4f769062b3f8"
+        },
+        {
+          "ref": "26:142",
+          "sha256": "a8b4d1f35a5d5c625a946f05281b1591284aac3e0359740aa2d5873fa3d37bc7"
+        },
+        {
+          "ref": "26:155",
+          "sha256": "5626da3c49a1ffb84abb9ee2349dcd6a675436c04c4f45385e4b0e851d194780"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "ibrahim",
+      "event": "ibrahim-fire",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "21:68",
+          "sha256": "00fd77eb587d92cee64d211d03d14f74ffc7757ca45d593a9417ceff5eef967f"
+        },
+        {
+          "ref": "21:69",
+          "sha256": "cd7619eb44614e4862244c393eae090de1b6b436f09e259ba2eedca1ad34bdc9"
+        },
+        {
+          "ref": "21:70",
+          "sha256": "24daa9079e42b47cf2e1ebdbd2a68a4f9deb9d25bc592742b2043ee54b2ae66b"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "lut",
+      "event": "lut-rescue",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "29:33",
+          "sha256": "7d3255a6dfc33590d6b3be91943be99706ba72d8b4c0040a411a46ab04bb6a3e"
+        },
+        {
+          "ref": "37:133",
+          "sha256": "ce3c745dd8064fc9f2dab18b41908a310169adb18a203d0c79de3cf7e3421d0d"
+        },
+        {
+          "ref": "37:134",
+          "sha256": "4319a6010cb11ec0c44860d525096a2d92b00a87c187e96c0ba4f21bfce21150"
+        },
+        {
+          "ref": "37:135",
+          "sha256": "a980ad547e959b54d4ee6256492acb3c11c21aee3b48161f1329953e85e795b3"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "shuayb",
+      "event": "shuayb-measures",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "7:85",
+          "sha256": "2e6f329c82bb3264d4a678a05399ceaa622321c69c2622ae1d1a9296a5d41da6"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "ismail",
+      "event": "ismail-foundations",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "2:127",
+          "sha256": "e728b89ba5452e68f861cbc673ab0e94072049568bab5ceeb99e77ab3184b24d"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "ishaq",
+      "event": "ishaq-announced",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "11:69",
+          "sha256": "2ff2af9b3f3eab3ec098e60b29f0e7f18730a99a1f4fa3ec296039ba64a829d3"
+        },
+        {
+          "ref": "11:71",
+          "sha256": "99a50d5bea49a8f483764f3722482d05f59c822659b3897c7f6f9084f1827182"
+        },
+        {
+          "ref": "11:72",
+          "sha256": "71d7a5c6e845869803c903f6b8d50a4d0931c2efd090af259d73b265f28acd2d"
+        },
+        {
+          "ref": "11:73",
+          "sha256": "2ad8def136a4b4a8e0c550c7f2228d29e84a6db871f47df572972a3d435bb441"
+        },
+        {
+          "ref": "37:112",
+          "sha256": "b654394be54f59b44527beef424e823d58f508e533c1c1ab0ec27bb61979eca7"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "yaqub",
+      "event": "yusuf-shirt-sight",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "12:68",
+          "sha256": "cd17d6cea7bde020237e4acc0d6ccecc1629dea438236485ef0aa8b174e14ed5"
+        },
+        {
+          "ref": "12:84",
+          "sha256": "81e53c884fa51d38d321c70f8bc957ca02757594f29a218683c9262bd619f375"
+        },
+        {
+          "ref": "12:93",
+          "sha256": "f49be4fda0fb1cee3722f0d0f6d632571b386c931f625812d14fca9fd0a8efc6"
+        },
+        {
+          "ref": "12:94",
+          "sha256": "303d7b15f324e7afca686c8ada9cb8b1ddbf53d345e7835166857e54701822d6"
+        },
+        {
+          "ref": "12:96",
+          "sha256": "dc5aa74dc6031dfafef73627d45c3cfa588165847a2ec18c1ddc7f0df2ae5ba5"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "yusuf",
+      "event": "yusuf-shirt-sight",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "12:68",
+          "sha256": "cd17d6cea7bde020237e4acc0d6ccecc1629dea438236485ef0aa8b174e14ed5"
+        },
+        {
+          "ref": "12:84",
+          "sha256": "81e53c884fa51d38d321c70f8bc957ca02757594f29a218683c9262bd619f375"
+        },
+        {
+          "ref": "12:93",
+          "sha256": "f49be4fda0fb1cee3722f0d0f6d632571b386c931f625812d14fca9fd0a8efc6"
+        },
+        {
+          "ref": "12:94",
+          "sha256": "303d7b15f324e7afca686c8ada9cb8b1ddbf53d345e7835166857e54701822d6"
+        },
+        {
+          "ref": "12:96",
+          "sha256": "dc5aa74dc6031dfafef73627d45c3cfa588165847a2ec18c1ddc7f0df2ae5ba5"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "ayyub",
+      "event": "ayyub-relief",
+      "correctTitle": true,
+      "durationSeconds": 6,
+      "quotes": [
+        {
+          "ref": "21:83",
+          "sha256": "33da4127df8eb25f5f1add0b6c4d4e2d6fbfd9471f394ec7300ac798ad0e8b1c"
+        },
+        {
+          "ref": "21:84",
+          "sha256": "e261b859400619cdb180ecc5321a0aeccb99ad225da58900385ea97c408f07eb"
+        },
+        {
+          "ref": "38:41",
+          "sha256": "c881af48d4020fd02033db5a7c5ed597fbf16494a10c31cc67644af5724ad54c"
+        },
+        {
+          "ref": "38:42",
+          "sha256": "71a2c52ceba20f2cfb9d07b2652699ecf1aef3d2f16f7e80e3df7fd90d2f60f1"
+        },
+        {
+          "ref": "38:43",
+          "sha256": "bd855448a3fed773307447cb07e3ffaa76eee8219957e236102dd588bcd369ce"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "yunus",
+      "event": "yunus-rescue",
+      "correctTitle": true,
+      "durationSeconds": 7,
+      "quotes": [
+        {
+          "ref": "37:139",
+          "sha256": "a865ae4aa87cd4c6154eaa42916a9e409121ff19279e030f7fdf18f35acb77ad"
+        },
+        {
+          "ref": "37:140",
+          "sha256": "c88879d1bf633ffc66fc7904e98656bafc2a3917c1895b786830458dacb22a5c"
+        },
+        {
+          "ref": "37:141",
+          "sha256": "d287b7569c13c057ec0495ad7e8a3cbd87be4b16deb2f6737b6a2ea36c4142e5"
+        },
+        {
+          "ref": "37:142",
+          "sha256": "7a34d0c164001d37932ae13f391b75dfe791bc0358b7a48ba913bc8975470d50"
+        },
+        {
+          "ref": "37:143",
+          "sha256": "5755547f164886b0130dc1e86ef852798d00585728d2b764c525e19d974e5934"
+        },
+        {
+          "ref": "37:144",
+          "sha256": "916ba93b6146e7b8a159103d75237498404deec78c3ef3db73a6890b0b070e51"
+        },
+        {
+          "ref": "37:145",
+          "sha256": "b5a67e75acae38dd882b1c1a9a5327ba80e307efa8805ce0ecc7462467c94b25"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "musa",
+      "event": "musa-staff",
+      "correctTitle": true,
+      "durationSeconds": 9,
+      "quotes": [
+        {
+          "ref": "20:17",
+          "sha256": "02f2d08ea447c831c847361087f5029f52176632e0e73b450716353956fd1aef"
+        },
+        {
+          "ref": "20:18",
+          "sha256": "d0c888e7b647b04380a94c4e3ef2f6b984cd2f0676e432493dd240d7763935d0"
+        },
+        {
+          "ref": "20:19",
+          "sha256": "113ca61ad4fbfb6b5a42a6741bd86c1f0ad18701b13b66dbb588180baaf60fe6"
+        },
+        {
+          "ref": "20:20",
+          "sha256": "ec533faa70a99993e7da55815cf64e25104ad456612242ad094095adac6281b8"
+        },
+        {
+          "ref": "20:21",
+          "sha256": "0293dd814b97d876a88f06d23431b7d7ae19a1a0075de52a0de03a7d686baf0c"
+        },
+        {
+          "ref": "20:23",
+          "sha256": "bbb81e499eef442d1322a014d7f644d1f0f0d3dbe9f74d856b1b5235604ce7e3"
+        },
+        {
+          "ref": "7:107",
+          "sha256": "ca1e9a42b2bb560c3e07f5c3975985e11cbad81314678a2dd0600fee138037bc"
+        },
+        {
+          "ref": "7:117",
+          "sha256": "9c97dc7c023f7429aa60cfaa49ef687190a14613871099b82e1c36c4ecd9d608"
+        },
+        {
+          "ref": "7:118",
+          "sha256": "49efede1a535e62fa3db074ee83c032795385c33b0df132e766a156c689d2fbb"
+        },
+        {
+          "ref": "20:69",
+          "sha256": "0f8a16de306f5e95230ea95af3ea68aa3dc355ee49728d35d54d0c7eae057061"
+        },
+        {
+          "ref": "26:32",
+          "sha256": "ca1e9a42b2bb560c3e07f5c3975985e11cbad81314678a2dd0600fee138037bc"
+        },
+        {
+          "ref": "26:45",
+          "sha256": "e6a5b143273d8935608117e8cb4f32d14970d11c21ffaaa5b6088d5ca4987019"
+        },
+        {
+          "ref": "27:10",
+          "sha256": "82a4adb8d028ab483ea825f2465b3ec1622b079114cb786d427f95d4dc07271f"
+        },
+        {
+          "ref": "28:31",
+          "sha256": "ca2d0d6fe4d7f46daa429f049facbfcf3649ad79c780c534ce6a507b8186f9ae"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "harun",
+      "event": "musa-harun-furqan",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "21:48",
+          "sha256": "fa1eb03db443449768e7d4a6dafab5b1235df2d972105ad7c7ac279f59db10f4"
+        },
+        {
+          "ref": "37:114",
+          "sha256": "b8ef41db45760c22bfb970378de496c0704847ba0d042cdfeba6cddcecdbd45d"
+        },
+        {
+          "ref": "37:115",
+          "sha256": "ed5e2cb05b0130e144706d9a76ebd597ae23d3b2e0a7183879933e3eb4160618"
+        },
+        {
+          "ref": "37:116",
+          "sha256": "9eb3cb719ff8738a6f62e4e406d0c81d1730e021f089d93c49cc87918bd05655"
+        },
+        {
+          "ref": "37:117",
+          "sha256": "aece7c21305b226d15d560ff0b67e9c0ae64e800e26cfca95e3813c81734ec16"
+        },
+        {
+          "ref": "37:118",
+          "sha256": "ab2698b8359ea401135fa6e5e18dab0307528986d616d5ab1efb2c2211c7344d"
+        },
+        {
+          "ref": "37:119",
+          "sha256": "d48f95b14d5cb467cecdfb3eceb179a7af14915bff018583cdca9194310cb380"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "ilyas",
+      "event": "ilyas-call",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "37:123",
+          "sha256": "b3ad6b1641f6564e2ad4098ef793dbe1d928400be159fbd5b61ede038ad8619b"
+        },
+        {
+          "ref": "37:124",
+          "sha256": "f249d0f1ddae51ade63baf068f505965061b64ba34e51d74f84573e528f4fd03"
+        },
+        {
+          "ref": "37:125",
+          "sha256": "454d77f83d5dd6df0aa96c771fa9db02340f0714bed1ddb32f370780970fabf0"
+        },
+        {
+          "ref": "37:126",
+          "sha256": "10731efcfafcec08b72e18d92f38e40ad33250fc90aae2df752023094da2376d"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "dawud",
+      "event": "dawud-iron",
+      "correctTitle": true,
+      "durationSeconds": 7,
+      "quotes": [
+        {
+          "ref": "34:10",
+          "sha256": "2e3cf564f352b781f3d6939a3560f0762d5ad0c20a30a891221c55cc09bd3af0"
+        },
+        {
+          "ref": "34:11",
+          "sha256": "7d58e8f3814b08c2a79fffc1adcc9de894d9aed35349d580915241f216a85849"
+        },
+        {
+          "ref": "21:80",
+          "sha256": "05e33c60e0a14a3bc1b32a342daa8bbf53d191b3438cb901dd75e6766077663f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "sulayman",
+      "event": "sulayman-hoopoe",
+      "correctTitle": true,
+      "durationSeconds": 7,
+      "quotes": [
+        {
+          "ref": "27:16",
+          "sha256": "ee2036945791b636ccc6c8fea3f39c1fa938fac821e7b2929784aba95d6eb5ef"
+        },
+        {
+          "ref": "27:17",
+          "sha256": "562c569fb8ebffcca0923e4e227bef803cc76c4a0efa942260b9ef5f822ca7e3"
+        },
+        {
+          "ref": "27:20",
+          "sha256": "64270e00baa2fc3da38737fb97b5d39e696df1485e4a0feeaa1b391fdd3547ce"
+        },
+        {
+          "ref": "27:21",
+          "sha256": "c00c61a5bbe35d3b5935cc55a12b424565b63ed6cc565321eb0b9c976577e556"
+        },
+        {
+          "ref": "27:22",
+          "sha256": "3be117d92c5b542fd0d2e7473fbe51ac68e5c4946862fdfd26519081112d854a"
+        },
+        {
+          "ref": "27:23",
+          "sha256": "40f338f0f86833a88e56de633e8fb7d796d2e7ec3eb1e6bfb69cb8fec686e375"
+        },
+        {
+          "ref": "27:27",
+          "sha256": "d006f36abc189919cee00106573ead2a664e9832db11ac9711f3bbbb29798e20"
+        },
+        {
+          "ref": "27:28",
+          "sha256": "f478015d1ea1321038d564a4c751d00543ac28aeb452b8885bc0f246644a2056"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "zakariya",
+      "event": "zakariya-sign",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "3:38",
+          "sha256": "828efd55c1db432d1ed6e19feba1839ee5b285692a9bea4d36934150f62564b7"
+        },
+        {
+          "ref": "3:39",
+          "sha256": "638bdc0f60c9119986d27ef4c6a0a1306b3364638bdc7b0972093e72c107fd60"
+        },
+        {
+          "ref": "3:40",
+          "sha256": "ab639e5de774a193d106c593dc7278db84b756cc26031f3c89116cafe80a184e"
+        },
+        {
+          "ref": "3:41",
+          "sha256": "a0a2f5c49e0b8ebd7609c36845064fe1210d14cdc4740c6a1b9f927c9116da8e"
+        },
+        {
+          "ref": "19:7",
+          "sha256": "1c4cffe84f9c9beca532f14d9f887e5148f52c38892324a592fd109326c1eb78"
+        },
+        {
+          "ref": "19:8",
+          "sha256": "1f9a1af9fe85a763192423462f88a1a06ef9b1c4c6fb00acf70caf4ff62d42e4"
+        },
+        {
+          "ref": "19:9",
+          "sha256": "5b7e7d8468278bd109597e3189ec4a7f33d7706dd88b95e864afe56eaf84c73f"
+        },
+        {
+          "ref": "19:10",
+          "sha256": "83f795be06281b5f5e3c246ff87663e33058c18dca3c1a9361dc1d88dc35292c"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "yahya",
+      "event": "yahya-childhood",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "19:12",
+          "sha256": "912aab74059be640c132099159d70fea8aa0cd1a2c1224cb9e5c82dab57f9161"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "isa",
+      "event": "isa-cradle",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "19:29",
+          "sha256": "1358a018e6077ee6595f08ca951189596780bd4f12f2241505e6de6f2323886a"
+        },
+        {
+          "ref": "19:30",
+          "sha256": "7409cffcc0f335164a08b5766a74080dbdbf240f2402fe45f9bbd44fd4a5c977"
+        },
+        {
+          "ref": "19:34",
+          "sha256": "71536a9d7b1e340b9cb5182f6a7b992fd57666d8fc1510311c18fcffe393f995"
+        },
+        {
+          "ref": "5:110",
+          "sha256": "9fc3eeeb3ece64dc5cdbaf27697f6d4053fad0566ba83aaba77baaf52e1e161f"
+        }
+      ],
+      "backgroundRunning": 0
+    },
+    {
+      "mode": "desktop",
+      "person": "muhammad",
+      "event": "muhammad-quran",
+      "correctTitle": true,
+      "durationSeconds": 5,
+      "quotes": [
+        {
+          "ref": "47:2",
+          "sha256": "7f2c76e371ff6b6b09eb58c2541e0c5c7209471c1aa315cc52663cd655dfe010"
+        },
+        {
+          "ref": "29:50",
+          "sha256": "cf6e79dff886879b822a8b0fcc49cdcbb8edf2d5cd5ea182411cef9736f22a35"
+        },
+        {
+          "ref": "29:51",
+          "sha256": "1ed2d0205b89fb26ff9a9c92ec6cf681c10de2773bf4f240e84bf90b9e543bdc"
+        },
+        {
+          "ref": "17:88",
+          "sha256": "52ee87570cb2680db44564a37e692bb5d0e954d670c61d8be96a0334ac6dd2bd"
+        },
+        {
+          "ref": "2:23",
+          "sha256": "b4c8b940928b19f3359ef3f0eeb883161e03f1b4cedd240a408469547bab79aa"
+        },
+        {
+          "ref": "10:38",
+          "sha256": "fd418b18c8ae08b0ef909ae51adc9150a5582c6f4e75dd8b09f1b0ef9556d069"
+        },
+        {
+          "ref": "11:13",
+          "sha256": "04c8e2a8b1bf6f6ee90b979e13b183f8df723f4431762ba08d92928c6f10fb52"
+        },
+        {
+          "ref": "29:48",
+          "sha256": "340033666a20d35050903feb8c3db0612730d41f56dabb4e0b1a6fbae5732826"
+        },
+        {
+          "ref": "11:49",
+          "sha256": "87eb6e9028bce70f097c54fc60ddf1554754b32507f72ed0b40cf16f0a118f99"
+        },
+        {
+          "ref": "12:102",
+          "sha256": "2e49bb19033c713ade503d9f31a8b2f9775523f8ca70ed3001e8b8d83d21e91d"
+        },
+        {
+          "ref": "15:9",
+          "sha256": "cfa6371977fee9d42be59d95a0231196e0068b3161ba28a341bf011b4b7667ca"
+        },
+        {
+          "ref": "75:16",
+          "sha256": "e84aa63b35afa2a613f29788c73ccdfb51c166cf2d25c3b49c54d3b4e8c24a41"
+        },
+        {
+          "ref": "75:17",
+          "sha256": "d82fd9744304f472f0753e22a39cbaedc1ab9fbc74bc8f1466607e2ce2043cac"
+        },
+        {
+          "ref": "75:18",
+          "sha256": "a8489ae341aa3c6f162fe358a2633beb83d5d74e80d3435abf199bf02b171273"
+        },
+        {
+          "ref": "75:19",
+          "sha256": "737f11422b3d0a1e64d4abb5f1ef8ee8b4f322ed52e95c1ce087e753e14f3ca8"
+        },
+        {
+          "ref": "87:6",
+          "sha256": "fbe87de86ad895f51166fd0127b5da6b77b56ee5810ae623a96f9f2d1737fb69"
+        },
+        {
+          "ref": "87:7",
+          "sha256": "b917300efab7f5143b6df83ef0ddb011420461ced0fef1cc7f642ee14d05c06c"
+        }
+      ],
+      "backgroundRunning": 0
+    }
+  ],
+  "tree": [
+    {
+      "label": "بنوة بدلالة سياق الهبة على الكبر",
+      "quotes": [
+        {
+          "ref": "14:35",
+          "sha256": "78089c7280c70cdb0d909b425d73efdcaf113ed83a2ee1ec25267c1c43ca61f7"
+        },
+        {
+          "ref": "14:39",
+          "sha256": "a2920239b54c1b9d2a29c9db2b02d3ad29441193e29d4610e27e58c9d664c99b"
+        }
+      ],
+      "supplementLinks": []
+    },
+    {
+      "label": "بنوة بسياق البشارة والولادة",
+      "quotes": [
+        {
+          "ref": "11:69",
+          "sha256": "2ff2af9b3f3eab3ec098e60b29f0e7f18730a99a1f4fa3ec296039ba64a829d3"
+        },
+        {
+          "ref": "11:71",
+          "sha256": "99a50d5bea49a8f483764f3722482d05f59c822659b3897c7f6f9084f1827182"
+        },
+        {
+          "ref": "11:72",
+          "sha256": "71d7a5c6e845869803c903f6b8d50a4d0931c2efd090af259d73b265f28acd2d"
+        },
+        {
+          "ref": "14:39",
+          "sha256": "a2920239b54c1b9d2a29c9db2b02d3ad29441193e29d4610e27e58c9d664c99b"
+        }
+      ],
+      "supplementLinks": []
+    },
+    {
+      "label": "بنوة ثابتة في السنة",
+      "quotes": [
+        {
+          "ref": "11:71",
+          "sha256": "99a50d5bea49a8f483764f3722482d05f59c822659b3897c7f6f9084f1827182"
+        },
+        {
+          "ref": "21:72",
+          "sha256": "2a36e6cc09940784b1af499844ec0f2e619fab1d747bc21ca7101c80cfcc9598"
+        }
+      ],
+      "supplementLinks": [
+        "https://sunnah.com/bukhari:3382"
+      ]
+    },
+    {
+      "label": "الأبوة صريحة والاسم معين بجمع القصة",
+      "quotes": [
+        {
+          "ref": "12:4",
+          "sha256": "1807741d9a393c62062d7cf315b9b6cfe3e979604a9de22dd7b512ab853f9118"
+        },
+        {
+          "ref": "12:38",
+          "sha256": "75c568d130de8dc316b95410304b34a2859969128b83114da3cfe9f118a1ee0b"
+        },
+        {
+          "ref": "12:68",
+          "sha256": "cd17d6cea7bde020237e4acc0d6ccecc1629dea438236485ef0aa8b174e14ed5"
+        },
+        {
+          "ref": "12:83",
+          "sha256": "478f7b2d5687aa4a1b64ed8c35bdbc251f00504545dce493abcbd49ac87e9fc0"
+        },
+        {
+          "ref": "12:84",
+          "sha256": "81e53c884fa51d38d321c70f8bc957ca02757594f29a218683c9262bd619f375"
+        },
+        {
+          "ref": "12:99",
+          "sha256": "3c1d25465c102e6df107091c941fc50a6ad3579aa606894dcb04fa30ec013dc5"
+        },
+        {
+          "ref": "12:100",
+          "sha256": "8b0ceb8cc4fb0a3f77b2c88bb2add6ebbe3207aeb9cddcab4968535f9f8c39ed"
+        }
+      ],
+      "supplementLinks": []
+    },
+    {
+      "label": "بنوة في التفسير الإسلامي",
+      "quotes": [
+        {
+          "ref": "38:30",
+          "sha256": "de22454e42067c40ed644500936133f517c5e3b663829eee2f30378de55fc4de"
+        },
+        {
+          "ref": "27:16",
+          "sha256": "ee2036945791b636ccc6c8fea3f39c1fa938fac821e7b2929784aba95d6eb5ef"
+        }
+      ],
+      "supplementLinks": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura38-aya30.html"
+      ]
+    },
+    {
+      "label": "بنوة بسياق دعاء الذرية والبشارة بالغلام",
+      "quotes": [
+        {
+          "ref": "3:38",
+          "sha256": "828efd55c1db432d1ed6e19feba1839ee5b285692a9bea4d36934150f62564b7"
+        },
+        {
+          "ref": "3:39",
+          "sha256": "638bdc0f60c9119986d27ef4c6a0a1306b3364638bdc7b0972093e72c107fd60"
+        },
+        {
+          "ref": "3:40",
+          "sha256": "ab639e5de774a193d106c593dc7278db84b756cc26031f3c89116cafe80a184e"
+        },
+        {
+          "ref": "19:7",
+          "sha256": "1c4cffe84f9c9beca532f14d9f887e5148f52c38892324a592fd109326c1eb78"
+        },
+        {
+          "ref": "19:8",
+          "sha256": "1f9a1af9fe85a763192423462f88a1a06ef9b1c4c6fb00acf70caf4ff62d42e4"
+        },
+        {
+          "ref": "21:89",
+          "sha256": "4564447317797e1d9c32978443508ce05d12be47c96a1227e12681d2e9e543c0"
+        },
+        {
+          "ref": "21:90",
+          "sha256": "5d47861329d28432f3e5c8bd5d584096c03a51d6c56a20e5866f88df87724497"
+        }
+      ],
+      "supplementLinks": []
+    },
+    {
+      "label": "أخوّة؛ ليست رابط أبوة",
+      "quotes": [
+        {
+          "ref": "19:53",
+          "sha256": "1672ed287dac93df3c174282faf8db4d12ee13772b22c884eb85928fe0a4fe63"
+        },
+        {
+          "ref": "20:29",
+          "sha256": "bc3ea436f4676fd9248d4cdfac326e5eb4e1255c74b44b01cfc76774f02d43c2"
+        },
+        {
+          "ref": "20:30",
+          "sha256": "7fa02efa47e4f842a46dd1464f71c4f15f0dc04bc843ee07cd89493e35dcdf86"
+        },
+        {
+          "ref": "28:34",
+          "sha256": "8bb7fb741b075bf1145f383c1c322d3aa8d8bc2533dd62310bc94a9dbb139655"
+        }
+      ],
+      "supplementLinks": []
+    },
+    {
+      "label": "مريم ابنة عمران",
+      "quotes": [
+        {
+          "ref": "66:12",
+          "sha256": "bea8f44345273f5048245bdf09f76414644e413fe858df0632588c0d97b0cb08"
+        },
+        {
+          "ref": "3:35",
+          "sha256": "ee7e3039dcc0635455aa2e18157890a0c4ac5e0429dceb6747d76d3aa1d0706a"
+        },
+        {
+          "ref": "3:36",
+          "sha256": "f88014f6d545aa5640d1cc1b379ebf7c20bbf90fe6c394859d4425477da99538"
+        }
+      ],
+      "supplementLinks": []
+    },
+    {
+      "label": "عيسى ابن مريم",
+      "quotes": [
+        {
+          "ref": "3:45",
+          "sha256": "2ed9943e06abdd643d42b37f4b3ff1e0e2596cc34596f53aefaa4ee069fb9753"
+        },
+        {
+          "ref": "19:20",
+          "sha256": "903e949ed4c5d1156713053a82de8fff37f5b2969239a11d65a437f02d015127"
+        },
+        {
+          "ref": "19:22",
+          "sha256": "52f7c4c4a92f00e8f22636a7695035d399f4151d9bc6fa8f86986f9b877fd76c"
+        },
+        {
+          "ref": "19:34",
+          "sha256": "71536a9d7b1e340b9cb5182f6a7b992fd57666d8fc1510311c18fcffe393f995"
+        }
+      ],
+      "supplementLinks": []
+    }
+  ],
+  "temporal": [
+    {
+      "hadithCount": 1,
+      "name": "نوحعليه السلام",
+      "quotes": [
+        {
+          "ref": "6:84",
+          "sha256": "8669bf87551ec555b7b8fc36b8270d542d7e71db85712fa6bde08ec11e52b076"
+        }
+      ]
+    },
+    {
+      "hadithCount": 0,
+      "name": "إدريسعليه السلام",
+      "quotes": [
+        {
+          "ref": "19:56",
+          "sha256": "40768d102c99294fdda3414817ed09b2336e74f2e66611d8e240c5da90283af0"
+        },
+        {
+          "ref": "19:57",
+          "sha256": "65166689b499af9b02f07deeadaffaef6f2b62f957a43523ccd2ef04ba781136"
+        }
+      ]
+    },
+    {
+      "hadithCount": 0,
+      "name": "ذو الكفلعليه السلام",
+      "quotes": [
+        {
+          "ref": "21:85",
+          "sha256": "83617f8fea56e4d88c64bff89e1fbb9279e36db0014308c1a333d1ff744023fe"
+        },
+        {
+          "ref": "21:86",
+          "sha256": "3e5a6106d6099e7f4792fdf57be7584d7c90ccd1866c95523e1d14f53efb9d5b"
+        },
+        {
+          "ref": "38:48",
+          "sha256": "62277eb6a9db3ac584c2f567210c79e14898e82674e9cf79d13ec96e40a436ce"
+        }
+      ]
+    },
+    {
+      "hadithCount": 1,
+      "name": "محمدصلى الله عليه وسلم",
+      "quotes": [
+        {
+          "ref": "33:40",
+          "sha256": "e55b78c55ff8a2f92cd3e505106607332242dc8519a57f120a0d038da5e894e8"
+        },
+        {
+          "ref": "61:6",
+          "sha256": "03a82513e399c58bbe503b5f3046f96dc76f728d86950ae51a98be1a1c16bc4e"
+        }
+      ]
+    }
+  ],
+  "responsive": [
+    {
+      "failures": [],
+      "overflow": false,
+      "page": "journey",
+      "width": 320
+    },
+    {
+      "failures": [],
+      "overflow": false,
+      "page": "journey",
+      "width": 390
+    },
+    {
+      "failures": [],
+      "overflow": false,
+      "page": "journey",
+      "width": 768
+    },
+    {
+      "failures": [],
+      "overflow": false,
+      "page": "journey",
+      "width": 1440
+    },
+    {
+      "failures": [],
+      "overflow": false,
+      "page": "tree",
+      "width": 320
+    },
+    {
+      "failures": [],
+      "overflow": false,
+      "page": "tree",
+      "width": 390
+    },
+    {
+      "failures": [],
+      "overflow": false,
+      "page": "tree",
+      "width": 768
+    },
+    {
+      "failures": [],
+      "overflow": false,
+      "page": "tree",
+      "width": 1440
+    }
+  ],
+  "playback": [
+    {
+      "at": 1797268616084,
+      "event": "sulayman-wind",
+      "phase": "show",
+      "playing": "true",
+      "renderer": "software-3d",
+      "seconds": "6",
+      "time": "1.80"
+    },
+    {
+      "at": 1797268645644,
+      "event": "sulayman-hoopoe",
+      "phase": "show",
+      "playing": "true",
+      "seconds": "7",
+      "time": "0.00"
+    },
+    {
+      "at": 1797268689382,
+      "event": "musa-staff",
+      "phase": "show",
+      "playing": "true",
+      "seconds": "9",
+      "time": "0.00"
+    }
+  ],
+  "timing": {
+    "hoopoeActionMs": 7108,
+    "fadeOutMs": 577,
+    "staffActionMs": 9027
+  },
+  "dialogPause": {
+    "activeCanvases": 0,
+    "dialog": true,
+    "event": "musa-water"
+  },
+  "escapeReturn": {
+    "closed": true,
+    "focusReturned": true
+  },
+  "offscreen": {
+    "visibleCanvasCount": 1,
+    "offscreenRunningCount": 0,
+    "afterRouteChangeCanvasCount": 0
+  },
+  "consoleErrors": []
+}

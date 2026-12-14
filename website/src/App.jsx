@@ -7,79 +7,22 @@ import {
   CaretDown,
   Check,
   Seal as EightPointedStar,
-  Fire,
-  FlowerLotus,
-  Feather,
-  MoonStars,
-  Mountains,
-  MusicNotes,
-  Plant,
-  Shield,
-  Sparkle,
-  Sun,
-  Waves,
-  Wind,
   X,
-  Bird,
-  Fish,
-  ShirtFolded,
-  CloudRain,
-  Shapes,
-  Wall,
-  Scales,
-  Drop,
-  List,
-  Armchair,
 } from "@phosphor-icons/react";
 import journey from "./content/journey.json";
 import { IconLoader2 } from "@tabler/icons-react";
 import { NameLockup } from "./NameLockup.jsx";
+import { ScenePlayer } from "./ScenePlayer.jsx";
+import { SymbolArt } from "./SymbolArt.jsx";
+import { MotionToggle } from "./MotionPreference.jsx";
 import "@fontsource/amiri/400.css";
 import "@fontsource/amiri/700.css";
 import "@fontsource/noto-naskh-arabic/400.css";
 import "@fontsource/noto-naskh-arabic/600.css";
 
-const icons = {
-  learning: Shapes,
-  foundation: Wall,
-  scales: Scales,
-  water: Drop,
-  three_marks: List,
-  chair: Armchair,
-  fire: Fire,
-  bird: Bird,
-  fish: Fish,
-  shirt: ShirtFolded,
-  rain: CloudRain,
-  waves: Waves,
-  wind: Wind,
-  mountain: Mountains,
-  mountains: Mountains,
-  moon: MoonStars,
-  moon_stars: MoonStars,
-  plant: Plant,
-  flower: FlowerLotus,
-  feather: Feather,
-  book: BookOpen,
-  sun: Sun,
-  shield: Shield,
-  music: MusicNotes,
-  sparkle: Sparkle,
-};
 const honor = (p) => (p.name === "محمد" ? "صلى الله عليه وسلم" : "عليه السلام");
 
-function SymbolArt({ sign, size = 66 }) {
-  if (
-    ["ship", "hoopoe", "staff", "camel", "cradle", "metal"].includes(sign.icon)
-  )
-    return (
-      <img src={`/assets/${sign.icon}.png`} alt="" width="112" height="102" />
-    );
-  if (!sign.icon) return null;
-  const Icon = icons[sign.icon] || BookOpen;
-  return <Icon size={size} weight="thin" aria-hidden="true" />;
-}
-function Verse({ verse }) {
+export function Verse({ verse }) {
   return (
     <figure className="verse">
       <blockquote lang="ar">{verse.text}</blockquote>
@@ -92,7 +35,14 @@ function Verse({ verse }) {
     </figure>
   );
 }
-function Modal({ open, onClose, title, children, className = "", contentKey }) {
+export function Modal({
+  open,
+  onClose,
+  title,
+  children,
+  className = "",
+  contentKey,
+}) {
   const ref = useRef(null);
   useEffect(() => {
     const node = ref.current;
@@ -234,8 +184,11 @@ export function App() {
           <span />
         </div>
         <nav aria-label="القائمة الرئيسية">
-          <a className="nav-link" href="#journey">
+          <a className="nav-link" href="/" aria-current="page">
             الرحلة
+          </a>
+          <a className="nav-link" href="/tree">
+            شجرة الأنبياء
           </a>
           <button
             className="nav-link index-trigger"
@@ -251,8 +204,11 @@ export function App() {
       </header>
       <main id="journey">
         <div className="journey-intro">
+          <span className="tradition-tag">في ضوء القرآن والسنة</span>
+          <br />
           <span className="eyebrow">رحلة في الآيات</span>
           <p>من آدم عليه السلام إلى محمد ﷺ</p>
+          <MotionToggle />
           <a
             href={`#${people[0].id}`}
             className="intro-down"
@@ -313,22 +269,12 @@ export function App() {
                 aria-hidden="true"
               />
               <NameLockup person={p} />
-              {p.symbolSign && (
-                <button
-                  className="symbol-control reveal-item"
-                  onClick={() => openDetail(p, p.symbolSign)}
-                  aria-label={`${p.symbolSign.title} — افتح الدليل`}
-                >
-                  <span className="symbol-disc">
-                    <SymbolArt sign={p.symbolSign} />
-                  </span>
-                  <span className="symbol-label">{p.symbolSign.title}</span>
-                  <span className="symbol-kind">{p.symbolSign.kind}</span>
-                  <span className="symbol-action">
-                    الرمز ودليله
-                    <ArrowLeft size={14} weight="light" />
-                  </span>
-                </button>
+              {!!p.signs.length && (
+                <ScenePlayer
+                  person={p}
+                  blocked={!!detail || indexOpen || methodOpen}
+                  onEvidence={(s) => openDetail(p, s)}
+                />
               )}
             </div>
             <div className="station-copy reveal-item">
@@ -341,6 +287,16 @@ export function App() {
                 تأمّل الآيات
                 <ArrowLeft size={16} weight="light" />
               </button>
+              <details className="order-note">
+                <summary>
+                  {p.chronology.status === "ثابت بالنص"
+                    ? "علاقته بمن قبله وبعده"
+                    : `موضعه الزمني: ${p.chronology.status}`}
+                </summary>
+                <p>{p.chronology.relation}</p>
+                <p>{p.chronology.limits}</p>
+                <a href={`/tree#${p.id}`}>الأدلة في صفحة الشجرة</a>
+              </details>
             </div>
             {i < people.length - 1 && (
               <button
@@ -359,7 +315,8 @@ export function App() {
           <EightPointedStar size={27} weight="thin" aria-hidden="true" />
           <p>رحلة للتعرّف والتأمّل في الآيات</p>
           <p className="footer-note">
-            ترتيب المحطات للسرد والتصفح؛ لا يمثّل شجرة نسب أو تأريخًا قطعيًا.
+            مصادر الرحلة إسلامية. مواضع الخلاف ظاهرة؛ مسار التصفح لا يمثل نسبًا
+            أو تأريخًا قطعيًا لكل اسم.
           </p>
           <div className="footer-links">
             <button className="text-button" onClick={() => setMethodOpen(true)}>
@@ -380,7 +337,7 @@ export function App() {
         contentKey={`${detail?.personId}:${detail?.signId || ""}`}
         onClose={() => setDetail(null)}
         title={
-          currentSign ? "الرمز ودليله" : `في آيات ${currentPerson?.name || ""}`
+          currentSign ? "المشهد ودليله" : `في آيات ${currentPerson?.name || ""}`
         }
       >
         {currentPerson && (
@@ -408,6 +365,24 @@ export function App() {
                 </div>
                 {currentSign.note && (
                   <p className="context-note">{currentSign.note}</p>
+                )}
+                <p className="visual-note">{currentSign.visualNote}</p>
+                {!!currentSign.commentarySources?.length && (
+                  <div
+                    className="commentary-links"
+                    aria-label="مراجع شرح المعنى"
+                  >
+                    <span>شرح المعنى:</span>
+                    {currentSign.commentarySources.map((s, i) => (
+                      <a key={i} href={s.url} target="_blank" rel="noreferrer">
+                        {{
+                          saadi: "السعدي",
+                          katheer: "ابن كثير",
+                          tabary: "الطبري",
+                        }[s.title] || s.title}
+                      </a>
+                    ))}
+                  </div>
                 )}
               </>
             ) : (
@@ -508,14 +483,17 @@ export function App() {
       >
         <div className="method-content">
           <p>
-            تعرض الرحلة بطاقات الأسماء والأدلة التي أُعدّت في دراسة المشروع من
-            القرآن الكريم. ترتيب العرض تحريري، يبدأ بآدم ويختتم بمحمد صلى الله
-            عليه وسلم، ولا يثبت ترتيبًا زمنيًا لكل المحطات.
+            تعتمد الرحلة والشجرة المصادر الإسلامية وحدها: القرآن الكريم والسنة
+            الصحيحة ومراجعات علماء الإسلام. مادة المسيحية منفصلة، ولا تستعمل
+            لإثبات ترتيب أو نسب أو معجزة هنا. يبدأ العرض بآدم ويختتم بمحمد صلى
+            الله عليه وسلم، وتبيّن حدود العلاقات ومواضع الخلاف؛ ليس ترتيبًا قطعيًا
+            لجميع الأسماء.
           </p>
           <p>
-            تدل الرموز على المعجزات أو الأحداث والنعم المذكورة في أدلتها، ويُبيّن
-            نوع كل منها عند فتحها. الرمز وسيلة للتصفح، وليس تصويرًا تاريخيًا
-            للحدث.
+            تدل المشاهد على المعجزات أو الأحداث والنعم المذكورة في أدلتها، ويُبيّن
+            نوع كل منها. الرسوم المتحركة ذات المظهر المجسّم تصورات رمزية للأشياء،
+            وليست توثيقًا لهيئتها التاريخية أو تصويرًا للأنبياء. يستغرق كل مشهد من
+            3 إلى 9 ثوانٍ، ويمكن إيقافه أو التنقل يدويًا.
           </p>
           <p>
             النص القرآني بالرسم العثماني، برواية حفص عن عاصم، من مشروع تنزيل،

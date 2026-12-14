@@ -8,11 +8,12 @@
     "build": "vite build && node scripts/prepare-sites-build.mjs",
     "preview": "vite preview",
     "test:sites": "node --test tests/sites-worker.test.mjs",
+    "test:scenes": "node --test tests/illustrations.test.mjs",
     "content:sync": "python tools/sync_content.py",
     "content:check": "python tools/sync_content.py --check",
     "check": "python tools/check_checkout.py",
-    "format:check": "prettier --check \"src/*.{jsx,css}\"",
-    "format": "prettier --write \"src/*.{jsx,css}\""
+    "format:check": "prettier --check \"src/*.{jsx,css}\" \"src/scenes/*.js\" tests/illustrations.test.mjs tests/scene-models.test.mjs",
+    "format": "prettier --write \"src/*.{jsx,css}\" \"src/scenes/*.js\" tests/illustrations.test.mjs tests/scene-models.test.mjs"
   },
   "dependencies": {
     "@fontsource/amiri": "^5.3.1",
@@ -22,6 +23,7 @@
     "@vitejs/plugin-react": "5.0.4",
     "react": "19.2.0",
     "react-dom": "19.2.0",
+    "three": "0.187.0",
     "vite": "6.4.2"
   },
   "devDependencies": {

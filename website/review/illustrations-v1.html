@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>مراجعة مشاهد الرحلة</title>
+  <style>
+    body {
+      background: #faf7ee;
+      color: #184a3b;
+      font-family: Tahoma, sans-serif;
+      margin: 0 auto;
+      padding: 22px;
+      max-width: 1320px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    h1 {
+      font-size: 24px;
+    }
+    button {
+      font: inherit;
+      color: white;
+      background: #205541;
+      border: 0;
+      border-radius: 30px;
+      padding: 9px 18px;
+      cursor: pointer;
+    }
+    main {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: 15px;
+    }
+    article {
+      text-align: center;
+      background: #fffcf5;
+      border: 1px solid #dfd4bb;
+      border-radius: 18px;
+      padding: 15px;
+      line-height: 1.65;
+    }
+    small {
+      color: #795a2e;
+    }
+    canvas {
+      display: block;
+      margin: 8px auto;
+      border-radius: 50%;
+      width: 100%;
+      max-width: 210px;
+      aspect-ratio: 210/194;
+      background: radial-gradient(#fffdf7, #eee7d7);
+    }
+    h2 {
+      font-size: 15px;
+      margin: 0;
+      font-weight: 500;
+    }
+    p {
+      line-height: 1.8;
+    }
+  </style>
+  <header>
+    <h1>مشاهد رحلة الأنبياء</h1>
+    <button></button>
+  </header>
+  <p>
+    نسخة محلية للمراجعة الفنية. الرموز تصورات فنية، ولا توثّق الهيئة التاريخية.
+    اضغط على أي مشهد لفتح محطة النبي في الرحلة.
+  </p>
+  <main></main>
+  <script type="module">
+    import data from "../src/content/journey.json";
+    import { createScene } from "../src/scenes/illustrations.js";
+    import { createScene as camel } from "../src/scenes/camelWalk.js";
+    const active = new Map(),
+      signs = new Map(),
+      btn = document.querySelector("button");
+    let paused = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function refresh() {
+      btn.textContent = paused ? "تشغيل الحركة" : "إيقاف الحركة";
+      for (const item of active.values())
+        item.setPlaying(!paused && !document.hidden, paused);
+      clearInterval(replay);
+      if (!paused && !document.hidden && active.size)
+        replay = setInterval(restartFinished, 150);
+    }
+    btn.onclick = () => {
+      paused = !paused;
+      refresh();
+    };
+    document.addEventListener("visibilitychange", refresh);
+    function start(canvas) {
+      const sign = signs.get(canvas);
+      const render = sign.scene === "camel" ? camel : createScene;
+      const item = render(canvas, sign, () => (canvas.dataset.failed = "true"));
+      if (item) {
+        active.set(canvas, item);
+        item.setPlaying(!paused && !document.hidden, paused);
+      }
+    }
+    let replay;
+    function restartFinished() {
+      if (paused || document.hidden) return;
+      for (const [canvas, item] of active) {
+        if (item.getElapsed() >= signs.get(canvas).durationSeconds) {
+          item.dispose();
+          start(canvas);
+        }
+      }
+    }
+    const observer = new IntersectionObserver((entries) => {
+      for (const { target, isIntersecting } of entries) {
+        if (!isIntersecting) {
+          active.get(target)?.dispose();
+          active.delete(target);
+          continue;
+        }
+        start(target);
+      }
+      refresh();
+    });
+    const seen = new Set();
+    for (const p of data.profiles)
+      for (const s of p.signs) {
+        if (seen.has(s.id)) continue;
+        seen.add(s.id);
+        const card = document.createElement("article"),
+          label = document.createElement("small"),
+          title = document.createElement("h2"),
+          canvas = document.createElement("canvas"),
+          link = document.createElement("a");
+        label.textContent = p.name + " · " + s.kind;
+        title.textContent = s.title;
+        link.href = "/#" + p.id;
+        link.setAttribute("aria-label", "محطة " + p.name);
+        link.append(canvas);
+        card.append(label, link, title);
+        document.querySelector("main").append(card);
+        signs.set(canvas, s);
+        observer.observe(canvas);
+      }
+    refresh();
+  </script>
+</html>
